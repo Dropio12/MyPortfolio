@@ -21,7 +21,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: "You've built something start to finish",
-				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with a 10-person team he co-led, reaching 20M+ users.",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
 				item: 'shopify-visual-search',
 			},
 		],
@@ -63,7 +63,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Expertise in React, TypeScript, Python, Go, and other modern programming languages',
-				did: "Wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 1,500+ monthly users.",
+				did: "Wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 		],
@@ -126,7 +126,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'LLM APIs, eval frameworks, RAG, or agent frameworks (LangChain, MCP, or similar)',
-				did: "Built the agent harness for Cherry Blossom's AI agent on LangChain and CrewAI, with GraphRAG and vector search over Pinecone; 1,500+ monthly users.",
+				did: "Built the agent harness for Cherry Blossom's AI agent on LangChain and CrewAI, with GraphRAG and vector search over Pinecone; 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 		],
@@ -200,7 +200,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'Built and shipped at least one project in JavaScript or TypeScript',
-				did: "Wrote Cherry Blossom's TypeScript backend on Convex; its AI agent designs circuit boards from plain English for 1,500+ monthly users, with 10,000+ boards built.",
+				did: "Wrote Cherry Blossom's TypeScript backend on Convex; its AI agent designs circuit boards from plain English for 2,000+ monthly users, with 10,000+ boards built.",
 				item: 'cherry-blossom',
 			},
 			{
@@ -242,7 +242,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'Take ownership of features from design through deployment',
-				did: "Co-led Shop App's photo search from design docs to launch in 6 weeks, rolled out behind feature flags and an A/B test to 20M+ users.",
+				did: "Took Shop App's photo search from design docs to launch in 6 weeks, rolled out behind feature flags and an A/B test to 20M+ users.",
 				item: 'shopify-visual-search',
 			},
 			{
@@ -252,7 +252,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Exposure to agentic AI systems, autonomous agents',
-				did: "Built the agent harness for Cherry Blossom's AI agent on LangChain and CrewAI; it designs circuit boards from plain English for 1,500+ monthly users.",
+				did: "Built the agent harness for Cherry Blossom's AI agent on LangChain and CrewAI; it designs circuit boards from plain English for 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 		],
@@ -431,7 +431,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'develop, design and implement internal/external web-based application features',
-				did: 'Wrote the TypeScript backend on Convex and designed the data schema for Cherry Blossom, a web app with 1,500+ monthly users.',
+				did: 'Wrote the TypeScript backend on Convex and designed the data schema for Cherry Blossom, a web app with 2,000+ monthly users.',
 				item: 'cherry-blossom',
 			},
 			{
@@ -483,7 +483,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'hardware-adjacent development',
-				did: 'He built Cherry Blossom, an AI circuit-board design tool with 1,500+ monthly users that checks every AI edit before export, and 94% of its boards work on the first manufacturing run.',
+				did: 'He built Cherry Blossom, an AI circuit-board design tool with 2,000+ monthly users that checks every AI edit before export, and 94% of its boards work on the first manufacturing run.',
 				item: 'cherry-blossom',
 			},
 		],
@@ -515,7 +515,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'Owning and driving end-to-end features with Product and Design',
-				did: "He took Shop App's photo search from his hackathon win to 20M+ users, co-leading a 10-person team with PMs and designers.",
+				did: "He took Shop App's photo search from his hackathon win to 20M+ users, working with PMs, designers and 10 experienced engineers.",
 				item: 'shopify-visual-search',
 			},
 			{
@@ -583,7 +583,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Experience with modern web frameworks (e.g., React) and typed languages like TypeScript',
-				did: "He wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 1,500+ monthly users.",
+				did: "He wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 			{
@@ -667,7 +667,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Experience building with JavaScript or TypeScript and React',
-				did: "He wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 1,500+ monthly users.",
+				did: "He wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 			{
@@ -767,12 +767,12 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'Own UI features from design handoff through production',
-				did: "He co-led a 10-person team with PMs and designers that shipped Shop App's photo search on iOS and Android, behind feature flags with an A/B test, to 20M+ users.",
+				did: "He worked with PMs, designers and 10 experienced engineers to ship Shop App's photo search on iOS and Android, behind feature flags with an A/B test, to 20M+ users.",
 				item: 'shopify-visual-search',
 			},
 			{
 				asked: 'TypeScript, React Native, SQL, and AWS are relevant to what we build',
-				did: 'He built Cherry Blossom on React and TypeScript, with a TypeScript backend on Convex, SQL and AWS; it has 1,500+ monthly users.',
+				did: 'He built Cherry Blossom on React and TypeScript, with a TypeScript backend on Convex, SQL and AWS; it has 2,000+ monthly users.',
 				item: 'cherry-blossom',
 			},
 			{
@@ -798,7 +798,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Most importantly, curiosity, a desire to learn, and being part of a team',
-				did: "He co-led a 10-person team with PMs and designers that took Shop App's photo search from his hackathon win to 20M+ users.",
+				did: "He worked with PMs, designers and 10 experienced engineers to take Shop App's photo search from his hackathon win to 20M+ users.",
 				item: 'shopify-visual-search',
 			},
 		],
@@ -1071,7 +1071,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'agent and tool-use systems',
-				did: "Built the agent harness for Cherry Blossom's AI agent on LangChain and CrewAI, with a research step that searches Pinecone embeddings; 1,500+ monthly users.",
+				did: "Built the agent harness for Cherry Blossom's AI agent on LangChain and CrewAI, with a research step that searches Pinecone embeddings; 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 		],
@@ -1103,7 +1103,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'orchestration frameworks (LangGraph, LangChain)',
-				did: "He built the agent harness for Cherry Blossom's AI agent with LangChain and CrewAI, and the tool has 1,500+ monthly users.",
+				did: "He built the agent harness for Cherry Blossom's AI agent with LangChain and CrewAI, and the tool has 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 			{
@@ -1208,7 +1208,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'agentic frameworks (LangChain, LangGraph, CrewAI, AutoGen, or custom orchestration layers)',
-				did: "He built the agent harness for Cherry Blossom's AI agent on LangChain and CrewAI, with GraphRAG and vector search over Pinecone; it has 1,500+ monthly users.",
+				did: "He built the agent harness for Cherry Blossom's AI agent on LangChain and CrewAI, with GraphRAG and vector search over Pinecone; it has 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 			{
@@ -1239,7 +1239,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Help implement architectural guardrails',
-				did: "Cherry Blossom's AI agent designs circuit boards from plain English, and a verification step checks every AI edit before a board goes to manufacturing; it has 1,500+ monthly users.",
+				did: "Cherry Blossom's AI agent designs circuit boards from plain English, and a verification step checks every AI edit before a board goes to manufacturing; it has 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 		],
@@ -1292,12 +1292,12 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'Coursework, projects, or prior experience building end-to-end applications',
-				did: 'He built Cherry Blossom on the open-source tscircuit stack, writing its TypeScript backend on Convex for a React app where an AI agent designs circuit boards for 1,500+ monthly users.',
+				did: 'He built Cherry Blossom on the open-source tscircuit stack, writing its TypeScript backend on Convex for a React app where an AI agent designs circuit boards for 2,000+ monthly users.',
 				item: 'cherry-blossom',
 			},
 			{
 				asked: 'collaborate with engineers, designers, and product managers',
-				did: "He co-led a 10-person team with PMs and designers that took Shop App's photo search from his hackathon win to 20M+ users on iOS and Android.",
+				did: "He worked with PMs, designers and 10 experienced engineers to take Shop App's photo search from his hackathon win to 20M+ users on iOS and Android.",
 				item: 'shopify-visual-search',
 			},
 			{
@@ -1334,7 +1334,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'Writing code in Typescript in Node.js to support front-end features',
-				did: "He wrote Cherry Blossom's backend logic in TypeScript on Convex for its React web app, where an AI agent designs circuit boards for 1,500+ monthly users.",
+				did: "He wrote Cherry Blossom's backend logic in TypeScript on Convex for its React web app, where an AI agent designs circuit boards for 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 			{
@@ -1365,7 +1365,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Familiarity with PyTorch, Tensorflow, and/or LangChain frameworks',
-				did: "Built the agent harness for Cherry Blossom's AI agent on LangChain and CrewAI, with a step that checks every AI edit before a board goes to manufacturing; 1,500+ monthly users.",
+				did: "Built the agent harness for Cherry Blossom's AI agent on LangChain and CrewAI, with a step that checks every AI edit before a board goes to manufacturing; 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 		],
@@ -1423,7 +1423,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Sound interest in designing and developing user interfaces and Single Page Apps',
-				did: 'He built Cherry Blossom, a React and TypeScript web app where an AI agent designs circuit boards from plain English, now with 1,500+ monthly users.',
+				did: 'He built Cherry Blossom, a React and TypeScript web app where an AI agent designs circuit boards from plain English, now with 2,000+ monthly users.',
 				item: 'cherry-blossom',
 			},
 			{
@@ -1439,12 +1439,12 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'working closely with engineers, product managers, designers, and data scientists to bring your project to life',
-				did: "He co-led a 10-person team with PMs and designers that took Shop App's photo search from his hackathon win to 20M+ users on iOS and Android in 6 weeks.",
+				did: "He worked with PMs, designers and 10 experienced engineers to take Shop App's photo search from his hackathon win to 20M+ users on iOS and Android in 6 weeks.",
 				item: 'shopify-visual-search',
 			},
 			{
 				asked: 'Proficiency in one or more programming languages such as Python, Swift, Kotlin, or TypeScript.',
-				did: "He wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 1,500+ monthly users.",
+				did: "He wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 			{
@@ -1481,12 +1481,12 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'Build and ship features that leverage LLMs and agentic systems',
-				did: "He built the agent harness for Cherry Blossom's AI agent with LangChain and CrewAI, with a research step using vector search and GraphRAG, for 1,500+ monthly users.",
+				did: "He built the agent harness for Cherry Blossom's AI agent with LangChain and CrewAI, with a research step using vector search and GraphRAG, for 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 			{
 				asked: 'A track record of shipping features or projects',
-				did: "He took Shop App's photo search from his hackathon win to launch in 6 weeks with a 10-person team he co-led, reaching 20M+ users.",
+				did: "He took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
 				item: 'shopify-visual-search',
 			},
 			{
@@ -1570,7 +1570,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Portfolio evidence of building, deploying, or open-sourcing software or AI applications',
-				did: 'Built Cherry Blossom, an AI agent that designs circuit boards from plain English, now live with 1,500+ monthly users and 10,000+ boards built.',
+				did: 'Built Cherry Blossom, an AI agent that designs circuit boards from plain English, now live with 2,000+ monthly users and 10,000+ boards built.',
 				item: 'cherry-blossom',
 			},
 			{
@@ -1617,7 +1617,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Participate in new product concepts and create proof-of-concept prototypes',
-				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks, co-leading a 10-person team, and it reached 20M+ users on iOS and Android.",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks, with help from 10 experienced engineers, and it reached 20M+ users on iOS and Android.",
 				item: 'shopify-visual-search',
 			},
 		],
@@ -1649,12 +1649,12 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'You have proficiency in TypeScript, or similar languages (TypeScript preferred)',
-				did: "He wrote Cherry Blossom's backend logic in TypeScript on Convex and built its AI agent's harness, for 1,500+ monthly users and 10,000+ boards built.",
+				did: "He wrote Cherry Blossom's backend logic in TypeScript on Convex and built its AI agent's harness, for 2,000+ monthly users and 10,000+ boards built.",
 				item: 'cherry-blossom',
 			},
 			{
 				asked: 'collaborating with cross-functional teams, including product managers, to translate requirements into technical solutions',
-				did: 'At Shopify he co-led a 10-person team with PMs and designers and wrote the design docs, taking photo search from his hackathon win to 20M+ users in 6 weeks.',
+				did: 'At Shopify he worked with PMs, designers and 10 experienced engineers and wrote the design docs, taking photo search from his hackathon win to 20M+ users in 6 weeks.',
 				item: 'shopify-visual-search',
 			},
 			{
@@ -1775,7 +1775,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'Experience building modern web applications using React',
-				did: "He wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 1,500+ monthly users.",
+				did: "He wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 			{
@@ -1806,7 +1806,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Experience with JavaScript/TypeScript and a frontend framework such as React/Vue/Svelte',
-				did: "He wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 1,500+ monthly users.",
+				did: "He wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 		],
@@ -1859,7 +1859,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'Build, test, and maintain features across frontend applications and backend services',
-				did: "He wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 1,500+ monthly users.",
+				did: "He wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 			{
@@ -1869,7 +1869,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Clear communication, a collaborative mindset, and the initiative to take ownership',
-				did: "He and another intern co-led a 10-person team with PMs and designers, taking Shop App's photo search from his hackathon win to 20M+ users in 6 weeks.",
+				did: "He and another intern worked with PMs, designers and 10 experienced engineers, taking Shop App's photo search from his hackathon win to 20M+ users in 6 weeks.",
 				item: 'shopify-visual-search',
 			},
 		],
@@ -1906,7 +1906,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Design and build agentic workflows where AI systems',
-				did: "He built the harness for Sakura, Cherry Blossom's AI agent, with LangChain and CrewAI, plus a research step that searches embeddings in Pinecone; Cherry Blossom has 1,500+ monthly users.",
+				did: "He built the harness for Sakura, Cherry Blossom's AI agent, with LangChain and CrewAI, plus a research step that searches embeddings in Pinecone; Cherry Blossom has 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 			{
@@ -1969,7 +1969,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'building multi-agent AI systems with LangChain',
-				did: "Built the agent harness for Cherry Blossom's AI agent on LangChain and CrewAI, with GraphRAG and vector search over Pinecone; 1,500+ monthly users.",
+				did: "Built the agent harness for Cherry Blossom's AI agent on LangChain and CrewAI, with GraphRAG and vector search over Pinecone; 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 			{
@@ -2074,7 +2074,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Genuine curiosity about AI, IoT, and the intersection of software and hardware',
-				did: 'He built Cherry Blossom, an AI agent that designs circuit boards from plain English and flags mistakes before manufacturing; it has 1,500+ monthly users.',
+				did: 'He built Cherry Blossom, an AI agent that designs circuit boards from plain English and flags mistakes before manufacturing; it has 2,000+ monthly users.',
 				item: 'cherry-blossom',
 			},
 			{
@@ -2100,7 +2100,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Quick learner and able to solve problems creatively and analytically.',
-				did: 'Built Cherry Blossom, an AI agent that designs circuit boards from plain English for 1,500+ monthly users, and 94% of its boards work on the first manufacturing run.',
+				did: 'Built Cherry Blossom, an AI agent that designs circuit boards from plain English for 2,000+ monthly users, and 94% of its boards work on the first manufacturing run.',
 				item: 'cherry-blossom',
 			},
 		],
@@ -2179,7 +2179,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Work with cross-functional teams to define product requirements',
-				did: 'At Shopify he co-led a 10-person team with PMs and designers, wrote the design docs at the start, and shipped photo search in 6 weeks behind feature flags with an A/B test.',
+				did: 'At Shopify he worked with PMs, designers and 10 experienced engineers, wrote the design docs at the start, and shipped photo search in 6 weeks behind feature flags with an A/B test.',
 				item: 'shopify-visual-search',
 			},
 			{
@@ -2284,7 +2284,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Hands-on experience building interactive web applications and user interfaces using React',
-				did: "He wrote the TypeScript backend on Convex for Cherry Blossom's React app, where an AI agent designs circuit boards for 1,500+ monthly users.",
+				did: "He wrote the TypeScript backend on Convex for Cherry Blossom's React app, where an AI agent designs circuit boards for 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 			{
@@ -2300,12 +2300,12 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'Have you participated in a hackathon?',
-				did: "His Shopify hackathon prototype became Shop App's photo search, which he co-led with PMs and designers in a 10-person team and shipped to 20M+ users.",
+				did: "His Shopify hackathon prototype became Shop App's photo search, which he built with PMs, designers and 10 experienced engineers and shipped to 20M+ users.",
 				item: 'shopify-visual-search',
 			},
 			{
 				asked: 'Develop new features for our web using React',
-				did: 'He built Cherry Blossom, a React and TypeScript web app where an AI agent designs circuit boards from plain English, used by 1,500+ people a month.',
+				did: 'He built Cherry Blossom, a React and TypeScript web app where an AI agent designs circuit boards from plain English, used by 2,000+ people a month.',
 				item: 'cherry-blossom',
 			},
 			{
@@ -2415,7 +2415,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'built inside their own stack, in production in weeks',
-				did: "He took Shop App's photo search from his hackathon win to launch in 6 weeks with a 10-person team he co-led, reaching 20M+ users.",
+				did: "He took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
 				item: 'shopify-visual-search',
 			},
 		],
@@ -2447,7 +2447,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'Proficiency in React, TypeScript, and modern JavaScript (ES6+)',
-				did: "He wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 1,500+ monthly users.",
+				did: "He wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 			{
@@ -2662,12 +2662,12 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Familiarity with software development lifecycle fundamentals',
-				did: "He co-led Shop App's photo search from design docs to launch in 6 weeks, rolled out behind feature flags and an A/B test to 20M+ users.",
+				did: "He took Shop App's photo search from design docs to launch in 6 weeks, rolled out behind feature flags and an A/B test to 20M+ users.",
 				item: 'shopify-visual-search',
 			},
 			{
 				asked: 'passion for software/application development and a working knowledge of development fundamentals',
-				did: "He wrote Cherry Blossom's TypeScript backend on Convex; its AI agent designs circuit boards from plain English for 1,500+ monthly users, with 10,000+ boards built.",
+				did: "He wrote Cherry Blossom's TypeScript backend on Convex; its AI agent designs circuit boards from plain English for 2,000+ monthly users, with 10,000+ boards built.",
 				item: 'cherry-blossom',
 			},
 		],
@@ -2793,7 +2793,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'You act like your name is on the door',
-				did: 'He built Cherry Blossom, an AI agent that designs circuit boards from plain English; it has 1,500+ monthly users and 10,000+ boards built.',
+				did: 'He built Cherry Blossom, an AI agent that designs circuit boards from plain English; it has 2,000+ monthly users and 10,000+ boards built.',
 				item: 'cherry-blossom',
 			},
 		],
@@ -2888,7 +2888,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'first-pass and last-pass yield',
-				did: 'Built Cherry Blossom, where 94% of the boards designed with it work on the first manufacturing run, for 1,500+ monthly users.',
+				did: 'Built Cherry Blossom, where 94% of the boards designed with it work on the first manufacturing run, for 2,000+ monthly users.',
 				item: 'cherry-blossom',
 			},
 			{
@@ -2977,7 +2977,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Brainstorm, prototype, and evaluate new game ideas in close collaboration with designers and fellow engineers.',
-				did: "His Shopify hackathon prototype became Shop App's photo search, which he co-led with PMs and designers in a 10-person team and shipped to 20M+ users.",
+				did: "His Shopify hackathon prototype became Shop App's photo search, which he built with PMs, designers and 10 experienced engineers and shipped to 20M+ users.",
 				item: 'shopify-visual-search',
 			},
 			{
@@ -3019,7 +3019,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'contribute to active product work alongside product, design, and engineering',
-				did: "Co-led a 10-person team with PMs and designers that took Shop App's photo search from his hackathon win to 20M+ users in 6 weeks.",
+				did: "Worked with PMs, designers and 10 experienced engineers to take Shop App's photo search from his hackathon win to 20M+ users in 6 weeks.",
 				item: 'shopify-visual-search',
 			},
 			{
@@ -3061,12 +3061,12 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'working with engineering and design to scope, prioritize, build, and launch a feature',
-				did: "Co-led a 10-person team with PMs and designers, wrote the design docs, and shipped Shop App's photo search in 6 weeks behind feature flags with an A/B test.",
+				did: "Worked with PMs, designers and 10 experienced engineers, wrote the design docs, and shipped Shop App's photo search in 6 weeks behind feature flags with an A/B test.",
 				item: 'shopify-visual-search',
 			},
 			{
 				asked: 'Excitement about working in a hard-tech environment where software meets physical vehicles and real operations',
-				did: 'Built Cherry Blossom, an AI agent that designs circuit boards from plain English for 1,500+ monthly users, and 94% of its boards work on the first manufacturing run.',
+				did: 'Built Cherry Blossom, an AI agent that designs circuit boards from plain English for 2,000+ monthly users, and 94% of its boards work on the first manufacturing run.',
 				item: 'cherry-blossom',
 			},
 		],
@@ -3098,7 +3098,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'Proficiency in Swift or Objective-C.',
-				did: "Shop App's photo search, which he co-led, shipped on iOS and Android to 20M+ users, built with SwiftUI, Xcode and Android Studio.",
+				did: "Shop App's photo search, which he co-built, shipped on iOS and Android to 20M+ users, built with SwiftUI, Xcode and Android Studio.",
 				item: 'shopify-visual-search',
 			},
 			{
@@ -3108,7 +3108,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Knowledge of cloud platforms (AWS, GCP, Azure).',
-				did: 'Cherry Blossom, his circuit-board design app with 1,500+ monthly users, runs on Vercel, Convex Cloud, AWS and Azure.',
+				did: 'Cherry Blossom, his circuit-board design app with 2,000+ monthly users, runs on Vercel, Convex Cloud, AWS and Azure.',
 				item: 'cherry-blossom',
 			},
 		],
@@ -3124,7 +3124,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Collaborate with managers, project leads, peers, and cross-functional partners',
-				did: "He co-led a 10-person team with PMs and designers that took Shop App's photo search from his hackathon win to 20M+ users in 6 weeks.",
+				did: "He worked with PMs, designers and 10 experienced engineers to take Shop App's photo search from his hackathon win to 20M+ users in 6 weeks.",
 				item: 'shopify-visual-search',
 			},
 			{
@@ -3150,7 +3150,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Built LLM-powered products before',
-				did: 'He built Cherry Blossom, an AI agent that designs circuit boards from plain English: 1,500+ monthly users, 10,000+ boards built, and 94% of the boards work on the first manufacturing run.',
+				did: 'He built Cherry Blossom, an AI agent that designs circuit boards from plain English: 2,000+ monthly users, 10,000+ boards built, and 94% of the boards work on the first manufacturing run.',
 				item: 'cherry-blossom',
 			},
 		],
@@ -3208,7 +3208,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'A builder with public work to show.',
-				did: 'He built Cherry Blossom, where an AI agent designs circuit boards from plain English and every AI edit is checked: 1,500+ monthly users, 10,000+ boards built, and 94% of boards work on the first manufacturing run.',
+				did: 'He built Cherry Blossom, where an AI agent designs circuit boards from plain English and every AI edit is checked: 2,000+ monthly users, 10,000+ boards built, and 94% of boards work on the first manufacturing run.',
 				item: 'cherry-blossom',
 			},
 			{
@@ -3255,7 +3255,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'A risk-tolerant, entrepreneurial mindset with a strong drive for ownership.',
-				did: "He turned his Shopify hackathon win into Shop App's photo search, co-leading a 10-person team from design docs to launch in 6 weeks and on to 20M+ users.",
+				did: "He turned his Shopify hackathon win into Shop App's photo search, from design docs to launch in 6 weeks with help from 10 experienced engineers, and on to 20M+ users.",
 				item: 'shopify-visual-search',
 			},
 		],
@@ -3371,12 +3371,12 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'Collaborate directly with the UX Design Intern and design team to translate mockups into working interfaces',
-				did: "At Shopify he co-led a 10-person team with PMs and designers, taking Shop App's photo search from his hackathon win to 20M+ users.",
+				did: "At Shopify he worked with PMs, designers and 10 experienced engineers, taking Shop App's photo search from his hackathon win to 20M+ users.",
 				item: 'shopify-visual-search',
 			},
 			{
 				asked: 'Coursework, personal projects, or a portfolio demonstrating relevant skills',
-				did: "He wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards from plain English for 1,500+ monthly users.",
+				did: "He wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards from plain English for 2,000+ monthly users.",
 				item: 'cherry-blossom',
 			},
 			{
@@ -3518,7 +3518,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'Built something real: a team project, hackathon, internship, or open-source work',
-				did: "His Shopify hackathon prototype became Shop App's photo search, which he and another intern took to 20M+ users, co-leading a 10-person team.",
+				did: "His Shopify hackathon prototype became Shop App's photo search, which he and another intern took to 20M+ users with help from 10 experienced engineers.",
 				item: 'shopify-visual-search',
 			},
 			{
@@ -3565,7 +3565,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: 'Scope requirements and partner on designs and builds with Engineering and Design',
-				did: "Co-led a 10-person team with PMs and designers, wrote the design docs at the start, and shipped Shop App's photo search in 6 weeks to 20M+ users.",
+				did: "Worked with PMs, designers and 10 experienced engineers, wrote the design docs at the start, and shipped Shop App's photo search in 6 weeks to 20M+ users.",
 				item: 'shopify-visual-search',
 			},
 			{
@@ -3581,7 +3581,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'Partner with product managers and developers to gather feedback during beta releases and refine user features',
-				did: "He and another intern co-led a 10-person team with PMs and designers and shipped Shop App's photo search behind feature flags with an A/B test, rolling it out to millions of users step by step.",
+				did: "He and another intern, with help from 10 experienced engineers, shipped Shop App's photo search behind feature flags with an A/B test, rolling it out to millions of users step by step.",
 				item: 'shopify-visual-search',
 			},
 			{
@@ -3644,7 +3644,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: "Contribuer au développement d'interfaces Web graphiques riches et dynamiques.",
-				did: 'He built Cherry Blossom, a React and TypeScript web app where an AI agent designs circuit boards from plain English, used by 1,500+ people a month.',
+				did: 'He built Cherry Blossom, a React and TypeScript web app where an AI agent designs circuit boards from plain English, used by 2,000+ people a month.',
 				item: 'cherry-blossom',
 			},
 			{
@@ -3654,7 +3654,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 			{
 				asked: "Collaborer avec le spécialiste de l'expérience utilisateur (UX), l'analyste fonctionnel et le responsable de produit",
-				did: "At Shopify he co-led a 10-person team with PMs and designers and wrote the design docs at the start of Shop App's photo search.",
+				did: "At Shopify he worked with PMs, designers and 10 experienced engineers and wrote the design docs at the start of Shop App's photo search.",
 				item: 'shopify-visual-search',
 			},
 		],
@@ -3665,7 +3665,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		matches: [
 			{
 				asked: 'Work closely with our engineers and designers to build product features into our app.',
-				did: "He co-led a 10-person team with PMs and designers to take Shop App's photo search from his hackathon win to 20M+ users.",
+				did: "He worked with PMs, designers and 10 experienced engineers to take Shop App's photo search from his hackathon win to 20M+ users.",
 				item: 'shopify-visual-search',
 			},
 			{
@@ -3698,6 +3698,195 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 				asked: 'Experience using AI coding assistants (e.g. Cursor, GitHub Copilot)',
 				did: "He used Claude Code while building Shop App's photo search and ran a team of AI agents that tested approaches overnight, hitting the under-3-second target in 1 week instead of 3.",
 				item: 'shopify-visual-search',
+			},
+		],
+	},
+	winklevoss: {
+		short: "Software Engineering Intern",
+		questions: ["What has he owned from idea to production?", "How does he handle security and reliability?"],
+		matches: [
+			{
+				asked: "Own a meaningful project for the summer, from ideation to shipping to production",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, shipping it in 6 weeks.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Help shape the product end to end, including the user experience, so complex technology feels simple",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, now used by 2,000+ people a month, including people at Tesla, Microsoft, LEGO and Plaid.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Build and ship features hands-on across the stack, moving quickly without cutting corners on security or reliability",
+				did: "At Shopify he fixed a firewall misconfiguration affecting 75+ Google Cloud resources and cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	asana: {
+		short: "Software Engineer Intern",
+		questions: ["What features has he shipped to real users?", "Has he built with React and on mobile?"],
+		matches: [
+			{
+				asked: "from user research to beta testing new features",
+				did: "He shipped Shop App's photo search on iOS and Android to 20M+ users, behind feature flags with an A/B test, rolling it out step by step.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Passion for creating a user-friendly experience, down to those little details that matter",
+				did: "He built Cherry Blossom in TypeScript and React, an AI agent that designs circuit boards from plain English, and it has 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Appreciate productivity and care deeply about helping teams collaborate more effectively and efficiently, including your own",
+				did: "He built an app that fills immigration forms for law firms; 10+ firms use it, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
+	'intuit-toronto': {
+		short: "Software Developer 1",
+		questions: ["Has he built full-stack web apps with React?", "How does he use AI coding tools in his work?"],
+		matches: [
+			{
+				asked: "Develop and maintain full-stack web application code",
+				did: "Wrote the FastAPI services and the multilingual questionnaire app for a tool that fills Canadian and Quebec immigration forms, used by 10+ law firms with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "using AI developer tools and assistants appropriately for scaffolding, rapid experimentation, and hypothesis generation",
+				did: "Ran a team of AI agents that tested approaches overnight in a sandbox, which hit Shop App's under-3-second photo search target in 1 week instead of the expected 3.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Monitor post-launch features using telemetry, logs, data-driven analytics, and AI-driven insights",
+				did: "Shipped Shop App's photo search behind feature flags with an A/B test, and wired 300+ telemetry signals into 9 Grafana dashboards and 50+ alerts, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	neurohire: {
+		short: "AI Application Developer",
+		questions: ["Which LLM APIs has he worked with?", "Has he built RAG with a vector database?"],
+		matches: [
+			{
+				asked: "Develop backend services and RESTful APIs to support AI application functionality.",
+				did: "He wrote the FastAPI services behind an app that has Google Gemini explain and fill each immigration form field; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Build AI-powered features such as chatbots, intelligent assistants, and automated workflows.",
+				did: "He built a voice AI agent for Hotel Jaro's front desk that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Integrate vector databases and embedding models for semantic search and retrieval-augmented generation (RAG).",
+				did: "He built the agent harness for Sakura, Cherry Blossom's AI agent, with LangChain and CrewAI, plus a research step that searches embeddings in Pinecone using vector search and GraphRAG.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	idemia: {
+		short: "Full Stack Engineering Intern",
+		questions: ["What has he built on AWS?", "How did he automate the immigration forms?"],
+		matches: [
+			{
+				asked: "Write clean, maintainable, and efficient code in TypeScript/Node.js, Python, and/or Java to enhance data and task automation.",
+				did: "Wrote the Python and FastAPI code of an app that reads immigration forms and fills them automatically: 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Familiarity with cloud platforms (preferably AWS) and building or consuming REST APIs.",
+				did: "Built Hotel Jaro's front-desk voice agent with Twilio, Whisper, AWS and Redis; it has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Help maintain CI/CD pipelines (e.g., GitLab) and follow infrastructure-as-code practices (AWS CDK).",
+				did: "On Shopify's Infrastructure Security team, wrote Terraform to manage infrastructure as code and cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	'microsoft-engops': {
+		short: "EngOps Software Engineer",
+		questions: ["What AI agents has he built?", "Has he built monitoring and on-call runbooks?"],
+		matches: [
+			{
+				asked: "Build proactive systems (automated validators, release gates, monitoring)",
+				did: "He launched Shop App's photo search behind feature flags with an A/B test, and wired 300+ telemetry signals into 9 Grafana dashboards and 50+ alerts across 10 Shop App products, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "building intelligent agents, LLM-powered workflows, and AI-assisted coding tools",
+				did: "He built a voice AI agent for Hotel Jaro's front desk that has handled 1,000+ guest calls, about 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "identify solutions and mitigations to simple issues impacting performance or functionality of Live Site services",
+				did: "At Shopify he cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	'internet-brands': {
+		short: "Associate AI Software Engineer",
+		questions: ["How does he use coding agents like Claude Code?", "What AI agents has he built for businesses?"],
+		matches: [
+			{
+				asked: "Develop internal and client facing solutions, leveraging Agentic AI to produce highly automated systems",
+				did: "He built an app that reads official immigration PDF forms, has Google Gemini explain every field and pre-fill answers, then fills the forms with Puppeteer; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "complex workflows through AI reasoning, acting, observing, planning, and self-refining",
+				did: "He built AgentGym, which logs every step of an agent's runs and learns from its failures; task success rose 38% over the base agent, measured on 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Experience with coding agents, such as Claude Code, Cursor, Windsurf, and Gemini CLI.",
+				did: "He used Claude Code while building Shop App's photo search and ran a team of AI agents that tested approaches overnight, hitting the under-3-second target in 1 week instead of 3.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	oracle: {
+		short: "Application Software Engineer",
+		questions: ["Has he worked with SQL and relational databases?", "How does he use AI coding tools and still check the code?"],
+		matches: [
+			{
+				asked: "Working knowledge of SQL, relational databases, and basic data modeling concepts.",
+				did: "At iA Financial Group he rebuilt payroll processing as an automated pipeline in Python and C#, working with SQL and MongoDB data, and cut payroll processing time 87% for 17,000+ weekly salaries.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Understanding of software development fundamentals, including version control, unit testing, and debugging.",
+				did: "At Scale AI he reviewed AI-written code in 4 languages (Python, JavaScript/React, Java, C++), catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+			{
+				asked: "contributing to the development, enhancement, and maintenance of business applications, reporting solutions, and data integrations",
+				did: "He wrote the form-reading and filling code, with FastAPI and asyncio, for an app that fills immigration forms for law firms; 10+ firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
+	'amazon-robotics': {
+		short: "Robotics SDE",
+		questions: ["Has he worked on robots or hardware?", "How strong is his C++?"],
+		matches: [
+			{
+				asked: "perception, computer vision",
+				did: "At Shopify he built the image-matching engine behind Shop App's photo search, using image embeddings and vector search to search 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience in optimization such as bin packing, linear programming or combinatorial optimization",
+				did: "He built FlightO in C++: Held-Karp dynamic programming picks the cheapest city order and flight dates for a multi-city trip, in about 20 ms for 8 cities over a 90-day window.",
+				item: "flighto",
+			},
+			{
+				asked: "Experience using AI-assisted development tools in academic or professional settings",
+				did: "At Shopify he ran a team of AI agents that tested approaches overnight in a sandbox, which hit photo search's under-3-second target in 1 week instead of the expected 3.",
+				item: "shopify-visual-search",
 			},
 		],
 	},

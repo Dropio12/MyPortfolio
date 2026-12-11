@@ -490,7 +490,7 @@ export const deep: Record<string, Deep> = {
     overview: [
       "Cherry Blossom is a circuit-board design tool: you describe a board in plain English and Sakura, its AI agent, designs it in the browser or in the desktop app. It is for hardware engineers, makers and students who want a checked board without deep design-tool experience.",
       "Sakura finds real parts, reads datasheets and draws the schematic, then asks before it places and routes the board. Every AI edit is checked, and a Checks panel runs design-rule checks before export. The board exports as Gerbers, drill files, a BOM, pick-and-place files, a STEP model, an editable KiCad project or open Circuit JSON, ready for any board house. Other AI apps, like Claude or Cursor, can use the same design tools through its MCP server.",
-      "Cherry Blossom is a project Anass built on the open-source tscircuit stack: he wrote its backend logic in TypeScript on Convex, designed its data schema, and built Sakura's agent harness with LangChain and CrewAI, with a research step that searches embeddings in Pinecone using vector search and GraphRAG. It has 1,500+ monthly users and 10,000+ boards built, and 94% of the boards work on the first manufacturing run.",
+      "Cherry Blossom is a project Anass built on the open-source tscircuit stack: he wrote its backend logic in TypeScript on Convex, designed its data schema, and built Sakura's agent harness with LangChain and CrewAI, with a research step that searches embeddings in Pinecone using vector search and GraphRAG. It has 2,000+ monthly users, including people at Tesla, Microsoft, LEGO and Plaid, and 10,000+ boards built, and 94% of the boards work on the first manufacturing run.",
     ],
     languages: [
       {
@@ -824,7 +824,7 @@ export const deep: Record<string, Deep> = {
     overview: [
       "Cherry Hardware Agent is the board agent inside Cherry Blossom: it edits, simulates and checks a circuit board before anyone pays to manufacture it.",
       "It started from kicad-happy, an open-source (MIT) set of KiCad review scripts by Andrew Klofas that read schematics and layouts, trace every net and run detectors for common mistakes. On top of that base, the agent can now edit everything KiCad can, including multi-layer boards, buses and vias, and design on other materials such as glass, following the physical rules of each material. It runs Falstad circuit simulations and electrical, design-rule, thermal and EMC checks built on real-world data and PCB research papers from arXiv. Before it designs or fixes a board, it searches a vector database of 15,000 past circuits to see how similar boards were built. It also compares part prices, so a designer can ask it for cheaper or better parts, or parts with the right license.",
-      "Anass built these additions for Cherry Blossom, where the agent runs for its 1,500+ monthly users. That version is private, so there is no public code to link.",
+      "Anass built these additions for Cherry Blossom, where the agent runs for its 2,000+ monthly users. That version is private, so there is no public code to link.",
     ],
     languages: [
       {
@@ -2298,7 +2298,7 @@ export const deep: Record<string, Deep> = {
     overview: [
       "Photo search in Shopify's Shop App: a shopper snaps a photo and sees products that look like it. It shipped on iOS and Android to 20M+ Shop App users, and it is also on the shop.com front page.",
       'The photo is turned into an image embedding (a list of numbers that describes what it looks like), and vector search finds the most similar products across 55M+ images in under 3 seconds. A self-hosted LLM also looks at the photo and writes 7 search queries, from very precise to very broad (as broad as just "book"). To hit the speed target, the team accepted a 5% drop in matching precision and split the image library by category and color with a first AI pass.',
-      "It began as his Shopify hackathon win: he and another intern co-led a 10-person team, wrote the design docs at the start, and shipped it in 6 weeks, behind feature flags with an A/B test, rolling it out to millions of users step by step while watching for problems. He built the image-matching engine and the AI query step, and ran a team of AI agents that tested approaches overnight in a sandbox, which hit the under-3-second target in 1 week instead of the expected 3. He also built the observability: 300+ telemetry signals wired through Prometheus into 9 Grafana dashboards and 50+ alerts across 10 Shop App products, with runbooks for on-call engineers.",
+      "It began as his Shopify hackathon win: he and another intern built it with help from 10 experienced engineers, wrote the design docs at the start, and shipped it in 6 weeks, behind feature flags with an A/B test, rolling it out to millions of users step by step while watching for problems. He built the image-matching engine and the AI query step, and ran a team of AI agents that tested approaches overnight in a sandbox, which hit the under-3-second target in 1 week instead of the expected 3. He also built the observability: 300+ telemetry signals wired through Prometheus into 9 Grafana dashboards and 50+ alerts across 10 Shop App products, with runbooks for on-call engineers.",
     ],
     languages: [
       {
