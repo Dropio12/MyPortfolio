@@ -4877,4 +4877,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	truelogic: {
+		short: "Junior Back-End Engineer",
+		questions: ["How did he use C# at iA Financial?","What did he change moving services from HTTP/1 to gRPC?"],
+		matches: [
+			{
+				asked: "Foundational knowledge of C# and .NET",
+				did: "At iA Financial Group he cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Basic knowledge of SQL and relational databases",
+				did: "At iA Financial Group he found a critical privacy flaw in a database review and helped fix it, protecting 10,000+ clients' data.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Familiarity with web applications, HTTP, and REST APIs",
+				did: "At Shopify he cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
 }
