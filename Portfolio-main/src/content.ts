@@ -2234,6 +2234,55 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["shopify-infra-security","shopify-visual-search","architecture-rag-agent","cherry-blossom"],
 		why: [fit.infra, fit.shopSpeed, fit.product],
 	},
+	hpe: {
+		company: "HPE",
+		role: "Software Development Intern, AI-Assisted Development (Summer 2027)",
+		roles: ["platform","ai"],
+		pinned: ["scale-ai","shopify-infra-security","used-car-deal-finder","agentgym"],
+		why: [fit.review, fit.redpanda, fit.agents],
+	},
+	homedepot: {
+		company: "The Home Depot",
+		role: "2027 Summer Internship - Software Engineering",
+		roles: ["fullstack","frontend"],
+		pinned: ["shopify-visual-search","cherry-blossom","law-firm-workflow","used-car-deal-finder"],
+		why: [fit.product, fit.shop, fit.clients],
+	},
+	'hpe-cloud': {
+		company: "HPE",
+		role: "Cloud Developer Intern",
+		roles: ["backend","ai"],
+		pinned: ["shopify-infra-security","linea","shopify-visual-search","agentgym"],
+		why: [fit.infra, fit.redpanda, fit.shopOps],
+	},
+	netic: {
+		company: "Netic",
+		role: "Forward Deployed Engineer (New Grad)",
+		roles: ["fde","ai"],
+		pinned: ["hotel-jaro-voice","law-firm-workflow","architecture-rag-agent","shopify-visual-search"],
+		why: [fit.voice, fit.clients, fit.shopOps],
+	},
+	'netic-product': {
+		company: "Netic",
+		role: "Software Engineer, Product (New Grad)",
+		roles: ["fullstack","ai"],
+		pinned: ["cherry-blossom","shopify-visual-search","architecture-rag-agent","hotel-jaro-voice"],
+		why: [fit.product, fit.clients, fit.shop],
+	},
+	festfoods: {
+		company: "Festival Foods",
+		role: "Junior Software Engineer",
+		roles: ["fullstack","backend"],
+		pinned: ["ia-financial","shopify-visual-search","cherry-blossom","shopify-infra-security"],
+		why: [fit.payroll, fit.shop, fit.product],
+	},
+	alliedconsultants: {
+		company: "Allied Consultants",
+		role: "Junior Developer",
+		roles: ["backend","platform"],
+		pinned: ["ia-financial","law-firm-workflow","cherry-blossom","shopify-visual-search"],
+		why: [fit.payroll, fit.clients, fit.agents],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 
