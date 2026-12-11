@@ -4856,4 +4856,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'bnsf-railway': {
+		short: "Full Stack Software Engineer",
+		questions: ["How did he build the Grafana dashboards and alerts?","Has he shipped full-stack products to real users?"],
+		matches: [
+			{
+				asked: "Familiarity with observability stacks (e.g., Prometheus, Grafana, OpenTelemetry)",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience with secure coding practices",
+				did: "Fixed a firewall misconfiguration affecting 75+ Google Cloud resources and got a security-feature PR merged into Redpanda's open-source C++ code.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Familiarity with frameworks like React, Angular, Node.js, Spring Boot",
+				did: "Built Cherry Blossom in TypeScript and React, with a Convex backend: 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
 }
