@@ -4814,4 +4814,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	tiktok: {
+		short: "ML Engineer Intern",
+		questions: ["How did he measure the 38% gain in AgentGym?","How did he keep photo search under 3 seconds at 55M+ images?"],
+		matches: [
+			{
+				asked: "Experience in and good theoretical grounding in machine learning concepts and techniques.",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Experience in one or more of the following frameworks: Tensorflow/PyTorch/MXNet, etc",
+				did: "Built NeuroVision, a multimodal PyTorch pipeline that handles 20,000+ neural response signals per second.",
+				item: "neurovision",
+			},
+			{
+				asked: "Familiar with Ads system, recommendation, searching, ranking, etc.",
+				did: "Built photo search for Shop App that matches each photo across 55M+ images in under 3 seconds, using image embeddings and vector search.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'planet-labs': {
+		short: "Enterprise AI Intern",
+		questions: ["What AI agents has he built and shipped?","How does he measure whether an agent works?"],
+		matches: [
+			{
+				asked: "design, build, and deploy production-ready intelligent agents used daily by hundreds of colleagues across the company",
+				did: "Built a voice AI agent for Hotel Jaro's front desk that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Design automated evaluation benchmarks to assess response accuracy, hallucination rates, and prompt injection resilience.",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Partner with business teams, IT, and SWE's to gather requirements, iterate on agent outputs, and conduct user testing.",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
 }

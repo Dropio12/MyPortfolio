@@ -2283,6 +2283,20 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["ia-financial","law-firm-workflow","cherry-blossom","shopify-visual-search"],
 		why: [fit.payroll, fit.clients, fit.agents],
 	},
+	tiktok: {
+		company: "TikTok",
+		role: "Machine Learning Engineer - Project Intern (Global Monetization Product and Technology) - 2027 Start",
+		roles: ["ai","backend"],
+		pinned: ["agentgym","neurovision","shopify-visual-search","scale-ai"],
+		why: [fit.shopSpeed, fit.agents, fit.multimodal],
+	},
+	'planet-labs': {
+		company: "Planet Labs",
+		role: "Intern, Software Engineer - Enterprise AI",
+		roles: ["ai","backend"],
+		pinned: ["hotel-jaro-voice","agentgym","architecture-rag-agent","shopify-visual-search"],
+		why: [fit.agents, fit.shop, fit.clients],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 
