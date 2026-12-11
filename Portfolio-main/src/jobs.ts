@@ -5003,4 +5003,67 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	tennr: {
+		short: "Associate FDE",
+		questions: ["How did he build the law-firm workflow?","Has he worked directly with customers?"],
+		matches: [
+			{
+				asked: "Motivated by solving real-world operational challenges, not just writing code",
+				did: "Built an AI document workflow for immigration law firms that 10+ firms use, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Comfortable asking questions, working cross-functionally, and engaging externally with customers",
+				did: "Scoped a building-code agent with an architecture firm, visited their office to see how architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "You should be able to ramp quickly on complex systems and adapt as new tools are introduced",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	rescale: {
+		short: "Agent Platform Intern",
+		questions: ["How does he use AI agents when building software?","Has he measured how well an agent works?"],
+		matches: [
+			{
+				asked: "Coursework or outside projects where you developed a substantial software system with AI agents assisting in the process",
+				did: "Built Shop App's photo search for 20M+ users in 6 weeks, running a team of AI agents that tested approaches overnight in a sandbox.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "You are already using AI to solve hard technical problems and have a strong working knowledge of agentic workflows",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Familiarity with Go, Java or Python",
+				did: "Rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers; it has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
+	'tmobile-summer-site': {
+		short: "SRE Intern",
+		questions: ["How has he built dashboards and alerts?","Has he worked on production reliability?"],
+		matches: [
+			{
+				asked: "Build and enhance observability capabilities, including dashboards, alerts, health indicators, and actionable reliability insights.",
+				did: "Built 9 Grafana dashboards and 50+ alerts from 300+ telemetry signals at Shopify, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Develop automation and AI-enabled SRE solutions that reduce operational toil",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline at iA Financial Group.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Prototype intelligent remediation and self-healing capabilities to accelerate incident detection, diagnosis, and recovery.",
+				did: "Built AgentGym, a self-improving agent framework that logs every step of every run and learns from failures, raising task success 38% over the base agent.",
+				item: "agentgym",
+			},
+		],
+	},
 }
