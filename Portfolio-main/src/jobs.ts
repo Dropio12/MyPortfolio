@@ -4961,4 +4961,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'bland-ai': {
+		short: "Internal platform engineer",
+		questions: ["Has he built internal tools that replaced a manual process?","Does he work in TypeScript and Python?"],
+		matches: [
+			{
+				asked: "Integrate internal and external systems, automate workflows, and eliminate repetitive manual work.",
+				did: "At iA Financial Group he cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "You're comfortable building APIs, backend services, and applications, and working with databases.",
+				did: "At Shopify he cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "You've shipped: You have 1+ years of professional software engineering experience, or equivalent experience building, deploying, and maintaining substantial technical projects.",
+				did: "He built a document workflow used by 10+ law firms, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
+	'neurohire-ai': {
+		short: "Software Engineer",
+		questions: ["Has he built and run backend services at scale?","Is he finishing his M.Sc. while working full-time?"],
+		matches: [
+			{
+				asked: "Proficiency in at least one programming language such as Python, Java, JavaScript, C++, or C#.",
+				did: "Built 200+ coding tasks as AI training data and reviewed AI-written code in 4 languages: Python, JavaScript/React, Java, C++.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Develop and maintain backend services, APIs, and application components.",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Optimize application performance, reliability, and scalability.",
+				did: "Built photo search over 55M+ images in under 3 seconds and took it from his hackathon win to 20M+ Shop App users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
