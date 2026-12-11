@@ -4898,4 +4898,67 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'zotec-partners': {
+		short: "Software Engineer I",
+		questions: ["Has he used C# and .NET at work?","How did he work with other engineers at Shopify?"],
+		matches: [
+			{
+				asked: "Harness big data to provide insights and make healthcare billing easier to understand",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "developed solutions in C#, Python or Java",
+				did: "Built 200+ coding tasks as AI training data and reviewed AI-written code in 4 languages: Python, JavaScript/React, Java, C++.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Collaborate with other engineers to learn and share knowledge of modern development techniques",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	alayacare: {
+		short: "Fullstack Developer Intern",
+		questions: ["Has he built Python web services?","Has he shipped full-stack products to real users?"],
+		matches: [
+			{
+				asked: "Familiarity with at least one programming language (e.g., Python, TypeScript, JavaScript, or similar).",
+				did: "Wrote the Python and FastAPI services behind an AI form workflow that 10+ law firms use, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Interest in developing yourself as a full stack developer as you’ll implement in both Front-End and Back-End code.",
+				did: "Built Cherry Blossom in TypeScript and React, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Highly motivated to learn development tools and workflows such as Git, CI/CD pipelines, and Docker.",
+				did: "At iA Financial Group he built CI/CD pipelines with Buildkite and Yarn, so changes were built, tested and shipped automatically.",
+				item: "ia-financial",
+			},
+		],
+	},
+	'entrust-ai-1': {
+		short: "AI Software Developer",
+		questions: ["How did he build the MCP server?","Has he built multi-agent systems?"],
+		matches: [
+			{
+				asked: "Create backend scripts utilizing MCP to support data-driven functionalities",
+				did: "Built an MCP server that searches 500K+ building-code and permit nodes with GraphRAG and vector search.",
+				item: "linea",
+			},
+			{
+				asked: "Design AI workflows incorporating both single-agent, multi-agent and agentic architectures",
+				did: "Built AgentGym, a self-improving agent framework that works with AutoGen and CrewAI and raised task success 38% over the base agent.",
+				item: "agentgym",
+			},
+			{
+				asked: "Strong experience with Python, C#, Typescript",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline at iA Financial Group, and built Cherry Blossom in TypeScript and React.",
+				item: "ia-financial",
+			},
+		],
+	},
 }
