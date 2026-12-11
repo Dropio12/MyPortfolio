@@ -3890,4 +3890,781 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	accenture: {
+		short: "Java Application Developer",
+		questions: ["Has he worked in Java?","How does he test his code?"],
+		matches: [
+			{
+				asked: "Experience with Java Programming Language",
+				did: "Reviewed AI-written code in 4 languages, including Java, at Scale AI, catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Identify and resolve common technical issues independently, escalating complex challenges when necessary.",
+				did: "At Shopify he fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Experience with Python Programming Language",
+				did: "At iA Financial Group he cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+		],
+	},
+	agentdynamics: {
+		short: "Forward Deployed Engineer",
+		questions: ["What has he deployed for customers?","How does he use AI tools every day?"],
+		matches: [
+			{
+				asked: "Own customer launches: Take new dealerships from setup through integration, testing, and go-live",
+				did: "Built a voice AI agent that answers guest calls at Hotel Jaro's front desk: 1,000+ calls handled, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Work on site: Sit with dealership staff, find what is broken or missing, and build the fix",
+				did: "Scoped a building-code agent with an architecture firm, visited their office to see how architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Ship to production: Build features and fixes that reach customers, starting in your first week",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'amazon-fde-aws': {
+		short: "Forward Deployed Engineer",
+		questions: ["What has he built and deployed for customers?","Has he built agents with RAG?"],
+		matches: [
+			{
+				asked: "Work directly in customer environments to design, build and deploy generative AI solutions.",
+				did: "Built a voice AI agent for Hotel Jaro's front desk that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "building and deploying AI-powered applications, such as LLM-based agents, retrieval-augmented generation (RAG) or prompt engineering",
+				did: "Built an AI agent that uses RAG over tens of thousands of building-code rules and answers an architect's question in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "partnering directly with customers or end users to deliver technical solutions in a fast-paced environment",
+				did: "Built AI tools end to end for 4 business clients, including a document workflow now used by 10+ immigration law firms.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
+	'amazon-robotics-toronto': {
+		short: "Robotics software intern",
+		questions: ["Has he built computer vision systems that ran at scale?","How does he use AI coding tools and still own the quality?"],
+		matches: [
+			{
+				asked: "Demonstrated experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript",
+				did: "At Scale AI he built 200+ coding tasks as AI training data and reviewed AI-written code in 4 languages.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Leverage and contribute to the development of GenAI and AI-powered tools to enhance development productivity while staying current with emerging technologies",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Experience within Robotics, Computer Vision, Machine Learning, Optimization, Manipulation, Perception, Motion Planning and Controls, Movement, Autonomous Navigation, Path Planning, or related",
+				did: "Built photo search over 55M+ images that answers in under 3 seconds, using image embeddings, vector search and a self-hosted LLM.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	ancestry: {
+		short: "Agentic Personalization Co-op",
+		questions: ["How did he make agents learn from their own failed runs?","Has he built search over embeddings at scale?"],
+		matches: [
+			{
+				asked: "Develop hybrid agentic recommendation systems where LLM agents orchestrate retrieval, ranking, and personalization models",
+				did: "Built Shop App's photo search over 55M+ images in under 3 seconds, using image embeddings, vector search and a self-hosted LLM, and took it to 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Develop and evaluate agent-based and simulated-user frameworks for testing multi-step personalization and recommendation quality",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Proficient in Python, SQL, and PyTorch, with experience building and evaluating ML systems",
+				did: "Built NeuroVision, a PyTorch pipeline over 20,000+ neural response signals per second that predicts how an audience responds to a video.",
+				item: "neurovision",
+			},
+		],
+	},
+	bytedance: {
+		short: "GPU resource efficiency",
+		questions: ["Has he worked with Kubernetes in production?","What GPU or inference work has he done?"],
+		matches: [
+			{
+				asked: "Design, implement, and test Kubernetes-based components for GPU scheduling, capacity allocation, and resource sharing across clusters.",
+				did: "At Shopify he cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Hands-on experience building or improving a systems component or tool through coursework, research, internships, or personal projects.",
+				did: "His security-feature PR was merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Experience using benchmarks, workload traces, or performance profiling to identify compute, memory, or communication bottlenecks and measure the impact of a change.",
+				did: "At Shopify he built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	caterpillar: {
+		short: "Physical AI Software Engineer",
+		questions: ["Has he worked on anything that touches hardware or simulation?","How did he measure the 38% gain in AgentGym?"],
+		matches: [
+			{
+				asked: "Applying AI/ML, computer vision, data analytics, or cloud-based tools to solve engineering problems",
+				did: "Built photo matching at Shopify over 55M+ images in under 3 seconds, using image embeddings, vector search and a self-hosted LLM.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Debugging complex hardware/software systems and move prototypes toward reliable, production-ready solutions",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards and checks them before manufacturing; it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Agentic AI",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
+	'dfx5-ai': {
+		short: "AI Engineer",
+		questions: ["Has he built AI agents that call tools?","Has he worked with AWS?"],
+		matches: [
+			{
+				asked: "Build AI agents capable of executing tasks, invoking tools, retrieving information, and interacting with enterprise systems.",
+				did: "He built a voice AI agent for Hotel Jaro's front desk with Whisper, Twilio, AWS and Redis; it handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Implement Retrieval-Augmented Generation (RAG) architectures, embeddings, and vector-based retrieval.",
+				did: "He built an agent for an architecture firm that checks building designs against the building code, using RAG over tens of thousands of rules and answering in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Develop evaluation datasets and automated tests to measure accuracy, reliability, safety, and response quality.",
+				did: "AgentGym, his self-improving agent framework, raised task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
+	'dfx5-aws-entry': {
+		short: "AWS Developer",
+		questions: ["Which AWS services has he used?","Has he set up infrastructure as code and CI/CD?"],
+		matches: [
+			{
+				asked: "Develop containerized applications using Docker, Amazon ECS, and AWS Fargate.",
+				did: "At Shopify he moved internal services from HTTP/1 to gRPC, which cut internal request latency 10x, and worked with Kubernetes, Terraform and Linux.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Integrate applications with Amazon Connect and third-party platforms.",
+				did: "Built a voice AI agent for Hotel Jaro's front desk with Whisper, Twilio, AWS and Redis, which has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "A GitHub portfolio or independently deployed AWS application.",
+				did: "Built Cherry Blossom with TypeScript, React, Convex and AWS; an AI agent that designs circuit boards from plain English, it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	'dfx5-aws': {
+		short: "AWS Developer Intern",
+		questions: ["Has he used AWS?","What backend services has he built?"],
+		matches: [
+			{
+				asked: "Assist in developing serverless applications using AWS Lambda and Amazon API Gateway.",
+				did: "Built a voice AI agent for Hotel Jaro's front desk with Whisper, Twilio, AWS and Redis that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Support the development of backend services, REST APIs, and system integrations.",
+				did: "Wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Assist in application monitoring and troubleshooting using Amazon CloudWatch.",
+				did: "Turned 300+ telemetry signals into 9 Grafana dashboards and 50+ alerts at Shopify, and wrote runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	dfx5: {
+		short: "AI Engineer Intern",
+		questions: ["Has he built RAG over documents?","What AI agents has he shipped to real users?"],
+		matches: [
+			{
+				asked: "Support the development of AI agents, tool integrations, and automated workflows.",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Assist in implementing Retrieval-Augmented Generation (RAG) solutions and document-based knowledge bases.",
+				did: "Built an AI agent that uses RAG over tens of thousands of building-code rules and answers an architect's question in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Contribute to AI-powered customer experience solutions integrated with Amazon Connect.",
+				did: "Built a voice AI agent for Hotel Jaro's front desk that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+		],
+	},
+	entrust: {
+		short: "Software Developer",
+		questions: ["Has he worked in C++, Java or C# at work?","Has he built anything that reads images with computer vision?"],
+		matches: [
+			{
+				asked: "Experience with Java, C++ and/or C# software development",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline at iA Financial Group.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Use AI-assisted tools to improve productivity in coding, test creation and documentation, while validating all output through code review and unit testing",
+				did: "At Scale AI he built 200+ coding tasks as AI training data and reviewed AI-written code in 4 languages.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Exposure to computer vision techniques, such as image classification, defect detection or OCR, applied to print quality or card inspection.",
+				did: "Built photo search over 55M+ images that answers in under 3 seconds, using image embeddings, vector search and a self-hosted LLM.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	formfactor: {
+		short: "Automation Software Engineer Intern",
+		questions: ["Has he written C# before?","What did he build with LLMs?"],
+		matches: [
+			{
+				asked: "Strong programming skills in at least one object-oriented language (C# or Python).",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline at iA Financial Group.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Interest in using LLM APIs to build practical engineering tools.",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English and flags mistakes before manufacturing, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Strong analytical, debugging and problem-solving skills.",
+				did: "Measured 24,000 agent traces in AgentGym and raised task success 38% over the base agent.",
+				item: "agentgym",
+			},
+		],
+	},
+	'forward-networks': {
+		short: "Java Backend Intern",
+		questions: ["Has he worked with Java and SQL databases?","What has he shipped to real users?"],
+		matches: [
+			{
+				asked: "Proficiency and experience in at least one of the following programming languages: Java, C++, or Python, with a preference for Java.",
+				did: "At Scale AI he audited AI-written code in 4 languages, including Java, catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Familiarity with relational databases and SQL.",
+				did: "At iA Financial Group he rebuilt payroll processing as a Python/C# pipeline over SQL and MongoDB data, cutting processing time 87% for 17,000+ weekly salaries.",
+				item: "ia-financial",
+			},
+			{
+				asked: "contribute to meaningful, production-ready features",
+				did: "At Shopify he took Shop App's photo search from his hackathon win into the app, with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'global-lending-services': {
+		short: "Software Developer",
+		questions: ["Has he worked with SQL and C# in a financial setting?","Has he built monitoring and alerts for production systems?"],
+		matches: [
+			{
+				asked: "Develop server-side code for high-volume web-based applications",
+				did: "At Shopify he built the image-matching engine behind Shop App's photo search, which searches 55M+ images in under 3 seconds, and shipped the feature to 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Use object-oriented programming languages (Python, C#, Java, etc.) to create robust, scalable, automation solutions to save time and resources and/or increase profitability",
+				did: "At iA Financial Group he rebuilt payroll processing as an automated pipeline in Python and C#, and cut payroll processing time 87% for 17,000+ weekly salaries.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Develop performance monitoring tools, troubleshoot, and debug existing systems",
+				did: "At Shopify he built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	goaly: {
+		short: "Applied AI Engineer Intern",
+		questions: ["Has he trained or fine-tuned models, or only used them?","How does he measure whether an AI agent is working?"],
+		matches: [
+			{
+				asked: "Create agentic systems and applications, including agent harnesses, tool use, workflows, memory, and multi-step execution.",
+				did: "He built AgentGym, which logs every step of an agent's runs and learns from its failures; task success rose 38% over the base agent, measured on 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Design evaluations, datasets, and feedback loops to measure model and agent performance, diagnose failures, and guide iteration.",
+				did: "At Scale AI he built 200+ coding tasks as AI training data, writing problems and ranking model answers, and reviewed AI-written code in 4 languages.",
+				item: "scale-ai",
+			},
+			{
+				asked: "A track record of turning ideas into working systems quickly, measuring results, and iterating.",
+				did: "He built Cherry Blossom, an AI agent that designs circuit boards from plain English and flags mistakes before manufacturing, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	hitachi: {
+		short: "Software Analyst Intern",
+		questions: ["Has he written C++?","Has he found and fixed bugs in other people's code?"],
+		matches: [
+			{
+				asked: "Implement real-time systems in C and C++.",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Analyze defect reports, implement corrections, and review resolutions.",
+				did: "Reviewed AI-written code in 4 languages, including C++, catching bugs, test gaps and Git issues at Scale AI.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Develop scripts using various programming languages, such as Perl and Python.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries at iA Financial Group, with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+		],
+	},
+	hypercubic: {
+		short: "Backend Engineer Intern",
+		questions: ["What has he built with AI agents?","Has he written production backend code?"],
+		matches: [
+			{
+				asked: "Ship AI-driven features end to end, from model interaction to user-facing workflows.",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with a TypeScript backend on Convex; it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "You have built complex agentic products or infrastructure.",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "You have a bias for action and a track record of working in fast-paced environments with urgency.",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	intact: {
+		short: "Rating Systems Programmer",
+		questions: ["How did he price used cars against similar listings?","Has he worked on payroll or finance systems?"],
+		matches: [
+			{
+				asked: "programming, modifying and debugging algorithms related to pricing and underwriting",
+				did: "Built the Used-Car Deal Finder, which prices each listing against similar local ones to find underpriced cars; it has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+			{
+				asked: "ensure data is accurate and valid",
+				did: "At iA Financial Group he cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline, and found a critical privacy flaw in a database review.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Engage in every phase of the project to guarantee its successful completion by working closely with users",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
+	'intel-app-dev': {
+		short: "Software Application Engineer",
+		questions: ["Has he built internal tools used by non-engineers?","What C# and SQL work has he done?"],
+		matches: [
+			{
+				asked: "Experience or coursework in C#, React, and SQL development",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline at iA Financial Group.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Design, develop, test, and debug software applications across the full application stack",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, with help from 10 experienced engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Collaborate with internal customers and partners to gather requirements, identify business needs, and analyze existing processes.",
+				did: "Built a document workflow app used by 10+ immigration law firms, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
+	intelliguard: {
+		short: "Full-Stack Engineer",
+		questions: ["Has he worked with C# and databases?","What has he shipped to real users?"],
+		matches: [
+			{
+				asked: "A working knowledge of C# or a similar object-oriented language (Java, Kotlin, TypeScript).",
+				did: "At iA Financial Group he cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Exposure to a frontend framework (Angular preferred; React or Vue experience counts too).",
+				did: "He built Cherry Blossom, a React and TypeScript web app where an AI agent designs circuit boards from plain English, with 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Professional experience, an internship, or substantial project work building full-stack applications.",
+				did: "Took Shop App's photo search from his Shopify hackathon win to 20M+ users, with help from 10 experienced engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	keysight: {
+		short: "Machine Learning Engineer Intern",
+		questions: ["How did he measure the 38% gain in AgentGym?","What C++ work has he shipped?"],
+		matches: [
+			{
+				asked: "Develop, train, and evaluate deep learning models for Keysight design, test, and measurement applications.",
+				did: "Built NeuroVision, a PyTorch pipeline over 20,000+ neural response signals per second that predicts how an audience responds to a video.",
+				item: "neurovision",
+			},
+			{
+				asked: "Hands-on experience training and evaluating deep learning models in PyTorch.",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Proficiency in Python and C++ with solid software engineering practices (Git, testing, modular design).",
+				did: "His security-feature PR was merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	'liberty-university': {
+		short: "Software Developer",
+		questions: ["Has he worked in C# or Java?","What has he built that real users depend on?"],
+		matches: [
+			{
+				asked: "Internship or coursework experience in software development is required.",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, searching 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "at least one programming language (e.g., C# or Java)",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Write clean, efficient code and participate in code reviews to ensure quality standards are maintained",
+				did: "Built 200+ coding tasks as AI training data and reviewed AI-written code in 4 languages.",
+				item: "scale-ai",
+			},
+		],
+	},
+	'mackenzie-quant': {
+		short: "Quant Developer Intern",
+		questions: ["What data pipelines has he built in Python?","Does he have any finance or trading experience?"],
+		matches: [
+			{
+				asked: "Active programming proficiency, with fluency in Python",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries by rebuilding it as an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Help monitor, troubleshoot, and improve live production processes, gaining exposure to real-world systems at scale",
+				did: "At Shopify he built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Participate actively in a modern software development environment, including version control, testing, and code review",
+				did: "At Scale AI he built 200+ coding tasks as AI training data and reviewed AI-written code in 4 languages for bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+		],
+	},
+	'motorola-gatineau': {
+		short: "Software Engineer Co-op",
+		questions: ["Has he built dashboards and alerts?","What CI/CD tools has he used?"],
+		matches: [
+			{
+				asked: "implement dashboards",
+				did: "Turned 300+ telemetry signals into 9 Grafana dashboards and 50+ alerts at Shopify, and wrote runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience of working in a CI/CD environment (Continuous Integration/Continuous Delivery).",
+				did: "Built CI/CD pipelines with Buildkite and Yarn at iA Financial Group, so changes were built, tested and shipped automatically.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Basic networking understanding.",
+				did: "Moved Shopify's internal services from HTTP/1 to gRPC, cutting internal request latency 10x, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	multiverse: {
+		short: "Machine Learning Intern",
+		questions: ["Has he trained or fine-tuned models himself?","How strong is his Python and PyTorch?"],
+		matches: [
+			{
+				asked: "Background in machine learning, both theoretical and practical.",
+				did: "His AgentGym framework, built on Hindsight Experience Replay and DPO, raised task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Tackle high value open problems from industry.",
+				did: "At Shopify he built the image-matching engine behind Shop App's photo search, using image embeddings and vector search over 55M+ images in under 3 seconds; the feature reached 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Collaborate with quantum experts to design and implement new machine learning models.",
+				did: "He built NeuroVision, a multimodal PyTorch pipeline that handles 20,000+ neural response signals per second to predict how an audience responds to a video.",
+				item: "neurovision",
+			},
+		],
+	},
+	'rbc-ml': {
+		short: "Machine Learning Software Engineer co-op",
+		questions: ["Has he trained or shipped machine learning models, and in what frameworks?","Has he worked with large datasets or distributed tools like Spark?"],
+		matches: [
+			{
+				asked: "Extending prototypes into fully functional, polished solutions ready for internal and/or external use",
+				did: "He took Shop App's photo search from his hackathon win into the app, reaching 20M+ users, with help from 10 experienced engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience with Deep Learning packages such as Tensorflow, Theano, Keras and PyTorch is an asset",
+				did: "He built NeuroVision, a multimodal PyTorch pipeline that runs over 20,000+ neural response signals per second to predict how an audience responds to a video.",
+				item: "neurovision",
+			},
+			{
+				asked: "Building machine learning-based software solutions for solving important problems",
+				did: "He built AgentGym, a self-improving agent framework that raised task success 38% over the base agent, measured on 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
+	'rbc-montreal': {
+		short: "Software Developer Co-op",
+		questions: ["What has he shipped on iOS and Android?","How does he test his code?"],
+		matches: [
+			{
+				asked: "develop, troubleshoot, enhance, and document components",
+				did: "On Shopify's Infrastructure Security team he cut internal request latency 10x by moving services to gRPC and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Create and review technical design documents",
+				did: "At Shopify he and another intern wrote the design docs at the start of photo search, then shipped it in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Conduct thorough unit testing, often developing and leveraging automated unit testing frameworks",
+				did: "He rebuilt the Used-Car Deal Finder (2,000+ users) as a Go crawler and a Rust pricing engine on Cloudflare Workers, with tests in Go and Rust.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
+	'rbc-wealth': {
+		short: "Summer Technology/Developer",
+		questions: ["Has he worked on banking or finance systems?","How much Java and SQL has he used?"],
+		matches: [
+			{
+				asked: "Experience in SQL, C#, Java, NodeJS, Python, and Microsoft technologies can be beneficial",
+				did: "At iA Financial Group he rebuilt payroll processing as an automated Python/C# pipeline and found a critical privacy flaw in a database review, cutting payroll processing time 87% for 17,000+ weekly salaries.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Contribute to the development and enhancement of new and existing web applications.",
+				did: "He built Cherry Blossom, an AI agent that designs circuit boards from plain English with a TypeScript backend on Convex, and it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Monitoring and improving the availability of our software solutions and data integration batch jobs.",
+				did: "At Shopify he turned 300+ telemetry signals into 9 Grafana dashboards and 50+ alerts, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	roche: {
+		short: "Sequencing Software Intern",
+		questions: ["Has he worked on services that talk to each other?","What Java has he written?"],
+		matches: [
+			{
+				asked: "Experience with micro-services architecture, messaging, multi-threading.",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC at Shopify, and got a security-feature PR merged into Redpanda's open-source C++ code for the data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Familiarity with database management using Postgres or other relational database.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline at iA Financial Group.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Participate in design and code reviews to ensure adherence to architecture, coding standards and best practices.",
+				did: "Reviewed AI-written code in 4 languages at Scale AI, and built 200+ coding tasks as AI training data.",
+				item: "scale-ai",
+			},
+		],
+	},
+	'tools-for-humanity': {
+		short: "Software Engineering Fellow",
+		questions: ["What has he shipped to millions of users?","Can he work on-site in San Francisco full-time?"],
+		matches: [
+			{
+				asked: "take on real responsibility",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, with help from 10 experienced engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "contribute to products at global scale",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, now at 2,000+ monthly users including people at Tesla, Microsoft, LEGO and Plaid.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "builders early in their careers",
+				did: "Built the Used-Car Deal Finder as a Go crawler and a Rust pricing engine on Cloudflare Workers, now at 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
+	'topline-pro': {
+		short: "Associate Software Engineer",
+		questions: ["What has he built with LLMs and AI agents?","Has he worked in React and TypeScript?"],
+		matches: [
+			{
+				asked: "You've built and shipped something end to end",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English: 2,000+ monthly users, including people at Tesla, Microsoft, LEGO and Plaid, and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "You've built something that calls a model API, or you want to learn how to make AI features reliable.",
+				did: "Built a voice AI agent for Hotel Jaro's front desk that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "You'll ship real features to thousands of service pros",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'western-alliance': {
+		short: "Software Engineer",
+		questions: ["Has he worked with C# and SQL?","How does he handle monitoring and on-call?"],
+		matches: [
+			{
+				asked: "Design, develop, test, and maintain reliable and secure applications using C#, ASP.NET, the .NET framework, SQL Server, APIs, Playwright, and Angular.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline at iA Financial Group.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Implement observability using logs, metrics, traces, alerts, and business telemetry so system health, failed transactions, deployment outcomes, and application performance can be measured and acted upon.",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals at Shopify, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Working knowledge of Angular or React, TypeScript, REST, HTML, CSS, and JavaScript.",
+				did: "Built Cherry Blossom in TypeScript and React, with a TypeScript backend on Convex: 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	squarepoint: {
+		short: "Software Developer Intern",
+		questions: ["Has he written C++ or Rust?","What did he do with Linux at Shopify?"],
+		matches: [
+			{
+				asked: "Independent programming projects in Python or C++",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Knowledge of Unix systems",
+				did: "Worked in Linux and Bash every day at Shopify, finding files, writing scripts, and using kubectl to get into Kubernetes pods.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "a project that has a visible impact on the business",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries at iA Financial Group, with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+		],
+	},
+	'td-ai': {
+		short: "Associate Software Engineer",
+		questions: ["What AI agents has he built and shipped?","Has he worked with Angular and Azure?"],
+		matches: [
+			{
+				asked: "AI-powered solutions across Procurement, Human Resources, and Legal technology platforms",
+				did: "Built an AI document workflow used by 10+ law firms, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Generative AI, prompt engineering, AI agents, and intelligent automation",
+				did: "Built a voice AI agent for Hotel Jaro's front desk that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Working across Python, React, Angular, REST APIs, cloud services, and Generative AI technologies",
+				did: "Built Cherry Blossom, an AI agent on TypeScript and React with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	mouser: {
+		short: "Software Engineer Intern",
+		questions: ["Has he worked on an ecommerce product at scale?","What testing has he done on real projects?"],
+		matches: [
+			{
+				asked: "Collaboratively design and develop solutions, applications, and services which drive Mouser’s ecommerce platform.",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users at Shopify, matching each photo across 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Knowledge of web front-end technologies such as JavaScript, React, HTML5, CSS, LESS/SASS, or Bootstrap.",
+				did: "Built Cherry Blossom in TypeScript and React, where an AI agent designs circuit boards from plain English for 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Understanding of RESTful service design, APIs, and microservice architecture.",
+				did: "Cut internal request latency 10x at Shopify by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	sinclair: {
+		short: "Associate Engineer",
+		questions: ["Has he built and run cloud services with Terraform?","What AI features has he shipped to real users?"],
+		matches: [
+			{
+				asked: "Build and operate cloud services using CI/CD and Infrastructure-as-Code (IaC) practices.",
+				did: "At Shopify he moved internal services from HTTP/1 to gRPC, which cut internal request latency 10x, and wrote Terraform to manage infrastructure as code.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Design and build proof-of-concepts (POCs) for new content-delivery methods, including AI-assisted features such as automated content tagging, summarization, search, and personalization.",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, matching each photo across 55M+ images in under 3 seconds with image embeddings, vector search and a self-hosted LLM.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Hands-on experience with AI/ML concepts or tools — for example, calling LLM APIs (OpenAI, Anthropic, etc.), retrieval-augmented generation (RAG), vector databases, prompt engineering, or basic ML model integration.",
+				did: "Built an AI agent that uses RAG over tens of thousands of building-code rules and answers an architect's question in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+		],
+	},
 }
