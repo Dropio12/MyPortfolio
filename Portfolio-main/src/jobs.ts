@@ -5759,4 +5759,130 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	savvy: {
+		short: "Forward Deployed Engineer",
+		questions: ["What has he built for clients?","Has he fixed live production issues?"],
+		matches: [
+			{
+				asked: "Embed with external firms and clients to understand their existing systems and workflows",
+				did: "Built an AI workflow for immigration law firms, one of the AI tools he built end to end for 4 business clients; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Comfort debugging production issues across an unfamiliar stack",
+				did: "At Shopify he found and fixed a firewall misconfiguration affecting 75+ Google Cloud resources, including systems supporting the CEO's office.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Prototype quickly, validate with the client or internal stakeholder, and iterate before locking in a final solution",
+				did: "Scoped a building-code agent with an architecture firm, visited their office to see how architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+		],
+	},
+	coderabbit: {
+		short: "Software Engineer Intern",
+		questions: ["How did he review AI-written code at Scale AI?","What did he build to make Shopify services faster?"],
+		matches: [
+			{
+				asked: "Write, test, and ship production code across our product and backend systems",
+				did: "At Shopify he took Shop App's photo search from his hackathon win to 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Participate in code reviews, giving and receiving feedback on pull requests",
+				did: "At Scale AI he built 200+ coding tasks as AI training data and reviewed AI-written code in 4 languages.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Debug issues and improve the reliability and performance of existing features",
+				did: "At Shopify he cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	mercury: {
+		short: "Software Engineering Intern",
+		questions: ["Has he built TypeScript and React products?","What did he build at Shopify?"],
+		matches: [
+			{
+				asked: "experience with the TypeScript programming language",
+				did: "Wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "some familiarity with SQL",
+				did: "Rebuilt payroll processing as an automated Python and C# pipeline working with SQL and MongoDB data, cutting processing time 87% for 17,000+ weekly salaries.",
+				item: "ia-financial",
+			},
+			{
+				asked: "contributing to a product that serves over 450,000 businesses",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, matching each photo across 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	modernfi: {
+		short: "Forward Deployed Engineer",
+		questions: ["How has he worked directly with client teams?","What infrastructure has he set up?"],
+		matches: [
+			{
+				asked: "Lead technical onboarding of new institutions to the ModernFi platform — from account setup to configuration, testing, and go-live",
+				did: "Built an AI workflow for immigration law firms end to end; 10+ law firms use it, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Translate between technical and non-technical audiences with empathy and clarity",
+				did: "Taught AI tools in hands-on workshops at 10+ universities and hackathons, reaching 1,500+ students across his Intel and Adobe ambassador roles.",
+				item: "intel-ambassador",
+			},
+			{
+				asked: "Comfortable working with code and infrastructure",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	heartflow: {
+		short: "Reporting and Visualization Intern",
+		questions: ["What has he built in TypeScript and React?","How does he review AI-written code?"],
+		matches: [
+			{
+				asked: "Programming experience in JavaScript or TypeScript.",
+				did: "Built Cherry Blossom in TypeScript and React, with a TypeScript backend on Convex; it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Limited experience of working with Modern C++",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Experience using AI coding assistants or agents, such as Claude Code, in coursework or personal projects.",
+				did: "Built 200+ coding tasks as AI training data and reviewed AI-written code in 4 languages, catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+		],
+	},
+	geico: {
+		short: "Software & AI Intern",
+		questions: ["How does he use AI coding agents and review their output?","Has he worked with Java or C# in a real job?"],
+		matches: [
+			{
+				asked: "Hands-on experience using agentic coding to build and ship real systems, with the judgment to review and validate their output.",
+				did: "At Scale AI he reviewed AI-written code in 4 languages, catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Working knowledge of GenAI, LLMs, and AI agents, with the ability to critically evaluate AI-generated output rather than accept it at face value.",
+				did: "AgentGym, his self-improving agent framework, raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Basic understanding of Monitoring Tools and Site Reliability Engineering (SRE).",
+				did: "At Shopify he built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }

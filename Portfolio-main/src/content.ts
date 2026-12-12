@@ -2598,6 +2598,48 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["shopify-visual-search","cherry-blossom","ia-financial","law-firm-workflow"],
 		why: [fit.shop, fit.product, fit.law],
 	},
+	savvy: {
+		company: "Savvy Wealth",
+		role: "Forward Deployed Engineer",
+		roles: ["fde","fullstack"],
+		pinned: ["law-firm-workflow","hotel-jaro-voice","architecture-rag-agent","shopify-visual-search"],
+		why: [fit.clients, fit.law, fit.shop],
+	},
+	coderabbit: {
+		company: "CodeRabbit",
+		role: "Software Engineer - Intern",
+		roles: ["backend","fullstack"],
+		pinned: ["shopify-visual-search","scale-ai","shopify-infra-security","agentgym"],
+		why: [fit.shop, fit.review, fit.infra],
+	},
+	mercury: {
+		company: "Mercury",
+		role: "Software Engineering Intern - Summer 2027",
+		roles: ["fullstack","backend"],
+		pinned: ["shopify-visual-search","cherry-blossom","ia-financial","shopify-infra-security"],
+		why: [fit.shop, fit.product, fit.payroll],
+	},
+	modernfi: {
+		company: "ModernFi",
+		role: "Forward Deployed Engineer",
+		roles: ["fde","backend"],
+		pinned: ["law-firm-workflow","hotel-jaro-voice","shopify-infra-security","intel-ambassador"],
+		why: [fit.clients, fit.infra, fit.payroll],
+	},
+	heartflow: {
+		company: "HeartFlow",
+		role: "Software Development Intern (Reporting and Visualization), Summer 2027",
+		roles: ["frontend","fullstack"],
+		pinned: ["cherry-blossom","shopify-visual-search","shopify-infra-security","scale-ai"],
+		why: [fit.product, fit.shop, fit.redpanda],
+	},
+	geico: {
+		company: "GEICO",
+		role: "TDP Software and AI Internship",
+		roles: ["ai","fullstack"],
+		pinned: ["shopify-visual-search","scale-ai","agentgym","shopify-infra-security"],
+		why: [fit.agents, fit.shopOps, fit.shop],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 
