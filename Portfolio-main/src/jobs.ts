@@ -5276,4 +5276,67 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	pathward: {
+		short: "Software Engineer I",
+		questions: ["Has he worked on financial or payroll systems?","Does he have experience in C# and .NET?"],
+		matches: [
+			{
+				asked: "Reviews, modifies, enhances, and maintains existing systems by fixing issues, remediating security vulnerabilities, and improving system performance.",
+				did: "Fixed a firewall misconfiguration affecting 75+ Google Cloud resources and cut internal request latency 10x at Shopify.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "1 year of professional software design and development experience or a software development internship preferred.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries at iA Financial Group, with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Effectively work within a team environment",
+				did: "Shipped Shop App photo search to 20M+ users with help from 10 experienced engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	gauntlet: {
+		short: "Quant Developer",
+		questions: ["What is his fractal trading research project?","How does he price a car against the market?"],
+		matches: [
+			{
+				asked: "Experience in high-performing technical environments",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, matching each photo across 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "validating quantitative assumptions against real-world datasets",
+				did: "Built a price engine that compares each car with similar local listings to find its usual price, and used it to buy a $18,000 RAV4 he sold a week later for $24,500.",
+				item: "used-car-deal-finder",
+			},
+			{
+				asked: "Strong foundations in mathematics, statistics, probability, optimization, and simulation",
+				did: "Was a teaching assistant at Laval in Probability & Statistics, helping 500+ students.",
+				item: "laval-ta",
+			},
+		],
+	},
+	amdocs: {
+		short: "Java and Linux graduate engineer",
+		questions: ["Where has he used Java at work?","Has he worked with Linux and shell scripts?"],
+		matches: [
+			{
+				asked: "Knowledge of Unix/Linux environments and Shell scripting.",
+				did: "At Shopify he worked in Linux and Bash day to day: finding files, writing scripts, and using kubectl to get into Kubernetes pods.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Familiarity with Oracle databases - SQL",
+				did: "At iA Financial he built a payroll pipeline over SQL and MongoDB data, and caught a critical privacy flaw in a separate database review.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Solid understanding of Java fundamentals and software development concepts.",
+				did: "At Scale AI he audited AI-written code in Python, JavaScript/React, Java and C++, flagging bugs, code quality, tests and Git issues.",
+				item: "scale-ai",
+			},
+		],
+	},
 }
