@@ -5444,4 +5444,319 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'flexspring-ai-model-training': {
+		short: "AI Model Training",
+		questions: ["How did he make AgentGym's agents improve?","Has he automated payroll or HR-style data work?"],
+		matches: [
+			{
+				asked: "Translate business requirements into effective AI workflows.",
+				did: "Built an AI document workflow for immigration law firms: 10+ firms use it, 10,000+ documents processed, about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Organize, preprocess, and manage datasets to optimize AI training.",
+				did: "Built AgentGym, a self-improving agent framework: task success rose 38% over the base agent, measured on 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Strong foundation in software architecture and business logic principles.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries at iA Financial Group with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+		],
+	},
+	'sony-pictures-associate-infrastructure': {
+		short: "Infrastructure Developer",
+		questions: ["Has he worked in Linux and Kubernetes?","How did he work with non-technical users?"],
+		matches: [
+			{
+				asked: "Experience developing in a Linux/UNIX environment and with version control systems such as Git.",
+				did: "Worked in Linux and Bash at Shopify: finding files, writing scripts, and using kubectl to get into Kubernetes pods.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Working knowledge of at least one programming language, ideally Python, and the ability to pick up other languages as projects require.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline at iA Financial Group.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Help gather and understand user workflows by talking with artists and production staff.",
+				did: "Scoped a building-code agent with an architecture firm, visited their office to see how architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+		],
+	},
+	'baseten-billing-internal-tooling': {
+		short: "Billing & Internal Tooling",
+		questions: ["Has he built workflows that handle money or payroll?","What internal tools has he built for customers?"],
+		matches: [
+			{
+				asked: "Experience with billing systems or building internal tools",
+				did: "Built a document workflow used by 10+ immigration law firms: 10,000+ documents processed, about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Deep knowledge of the web stack & databases",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline, and found a critical privacy flaw in a database review protecting 10,000+ clients' data.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Drive reliability and operational excellence for revenue-critical workflows: monitoring, alerting, incident response, backfills, and clear runbooks.",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'baseten-inference-performance': {
+		short: "Inference Performance",
+		questions: ["How did he get photo search under 3 seconds over 55M+ images?","Has he served a fine-tuned model in production?"],
+		matches: [
+			{
+				asked: "Experience with one or more general-purpose programming languages, such as Python or C++.",
+				did: "His security-feature PR was merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Proficiency in enhancing the performance of software systems, particularly in the context of large language models (LLMs)",
+				did: "He built photo search over 55M+ images in under 3 seconds, with image embeddings, vector search and a self-hosted LLM.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Profile and optimize inference end to end, from kernel launch overhead and memory layout up to request scheduling, prefill/decode disaggregation, and cache-aware routing.",
+				did: "At Shopify he cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	'baseten-partner-platform': {
+		short: "Partner Platform Engineer",
+		questions: ["Has he built APIs with rate limits?","What AI models has he served in production?"],
+		matches: [
+			{
+				asked: "Comfort working across application code and cloud infrastructure, including debugging behavior that crosses service boundaries.",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Model serving or other artificial intelligence (AI) infrastructure used in production.",
+				did: "Took Shop App's photo search to 20M+ users, matching each photo across 55M+ images in under 3 seconds with image embeddings, vector search and a self-hosted LLM.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience turning requests from customers, partners, or other engineering teams into a defined technical scope.",
+				did: "Built AI tools end to end for 4 business clients, including a document workflow now used by 10+ immigration law firms, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
+	'valsoft-ai-1': {
+		short: "AI Engineer",
+		questions: ["How did he build the hotel voice agent?","Has he worked with LLMs in production?"],
+		matches: [
+			{
+				asked: "Voice or conversational AI work",
+				did: "Built a voice AI agent for a hotel's front desk that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "comfort building with LLMs and APIs",
+				did: "Built photo search over 55M+ images in under 3 seconds with image embeddings, vector search and a self-hosted LLM.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "help build the test calls and checks that tell us whether a release made Sadie better or worse",
+				did: "Measured his self-improving agent framework AgentGym: task success rose 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
+	'lyft-android-lyft-urban': {
+		short: "Android Software Engineer",
+		questions: ["What Android work has he shipped?","Has he used Jetpack Compose?"],
+		matches: [
+			{
+				asked: "Experience with Kotlin",
+				did: "Wrote the Android client for Shop App's photo search in Kotlin (Android Studio) and the iOS one in Swift; it shipped to 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience with Jetpack Compose, declarative UI development, and creating shared components",
+				did: "Rebuilt Translator-AI in 2026 as an Android app in Kotlin, with Jetpack Compose screens and CameraX.",
+				item: "translator-ai",
+			},
+			{
+				asked: "Rotate on-call, monitoring deployed code for stability and performance, proactively fixing bugs, and keeping dashboards and alerts up to date",
+				did: "Turned 300+ telemetry signals into 9 Grafana dashboards and 50+ alerts at Shopify, and wrote runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'tower-research-intern': {
+		short: "Software Developer Intern",
+		questions: ["Has he written C++ outside of Redpanda?","What did he do with Linux at Shopify?"],
+		matches: [
+			{
+				asked: "Optimizing systems by using network and systems programming, as well as other advanced techniques to minimize latency",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Knowledge of development languages (including C++, Golang, Java, Python, or Rust)",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Knowledge of SQL and relational databases",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries at iA Financial Group with a Python/C# pipeline working with SQL and MongoDB data.",
+				item: "ia-financial",
+			},
+		],
+	},
+	'nakisa-platform': {
+		short: "Platform Developer",
+		questions: ["Has he run monitoring and alerts for live services?","Has he written Java in a real job?"],
+		matches: [
+			{
+				asked: "Help build tools and integrations that improve the monitoring, logging, and visibility of microservices and distributed systems.",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals at Shopify, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Design and optimize APIs, database schemas, and system architectures.",
+				did: "Cut internal request latency 10x at Shopify by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Support and help maintain CI/CD pipelines, contributing to a smoother, more reliable build, test, and deployment process.",
+				did: "At iA Financial Group he built CI/CD pipelines with Buildkite and Yarn, so changes were built, tested and shipped automatically.",
+				item: "ia-financial",
+			},
+		],
+	},
+	'horizon-trading-java': {
+		short: "Java Developer Intern",
+		questions: ["Has he written Java outside school?","How did he build alerts and dashboards at Shopify?"],
+		matches: [
+			{
+				asked: "Tu as de réelles compétences en Java",
+				did: "Reviewed AI-written code in 4 languages, Java among them (Python, JavaScript/React, Java, C++), catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+			{
+				asked: "voir les événements importants de la plateforme, recevoir des alertes et utiliser des outils d'investigation",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "apprendre et te perfectionner dans le développement full stack",
+				did: "Rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers; it has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
+	'giro-algorithms-operations-research': {
+		short: "Algorithms Intern",
+		questions: ["How does FlightO find the cheapest trip?","What C++ code has he written?"],
+		matches: [
+			{
+				asked: "De développer de nouvelles fonctionnalités liées aux algorithmes d’optimisation dans les applications.",
+				did: "Built FlightO in C++17: an exact search (Held-Karp dynamic programming) that picks the visit order and flight dates that cost the least, in about 20 ms for 8 cities.",
+				item: "flighto",
+			},
+			{
+				asked: "Tu aimes et connais bien la programmation orienté objet C++ et la recherche opérationnelle.",
+				did: "Got a security-feature PR merged into Redpanda’s open-source C++ code, unblocking Shopify’s data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Tu aimes travailler en équipe et être dans un environnement collaboratif.",
+				did: "Took Shop App’s photo search to 20M+ users, built with another intern, PMs, designers and help from 10 experienced engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'eaton-cpp-intern': {
+		short: "C++ developer intern",
+		questions: ["What C++ has he written?","Has he worked with C# and .NET?"],
+		matches: [
+			{
+				asked: "Avoir une expérience en programmation C++.",
+				did: "Got a security-feature PR merged into Redpanda’s open-source C++ code, unblocking Shopify’s data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Tester les nouvelles fonctionnalités, identifier les risques et proposer des solutions alternatives",
+				did: "At Scale AI he reviewed AI-written code in 4 languages, catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Avoir une connaissance des notions de base sur l'électricité.",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	'xsolla-junior-frontend-custom': {
+		short: "Junior Frontend",
+		questions: ["What has he built in React and TypeScript?","How did he monitor photo search at Shopify?"],
+		matches: [
+			{
+				asked: "Hands-on experience with React; working knowledge of TypeScript.",
+				did: "Built Cherry Blossom in TypeScript and React, where an AI agent designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "enhance observability through metrics and monitoring tools",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals at Shopify, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Participate in code reviews",
+				did: "Built 200+ coding tasks as AI training data at Scale AI and reviewed AI-written code in 4 languages, catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+		],
+	},
+	'tower-research-cpp-newgrad': {
+		short: "C++ New Grad Developer",
+		questions: ["Has he written C++ outside of coursework?","How fast is his FlightO route search?"],
+		matches: [
+			{
+				asked: "Excellent programming skills in C++, with experience in Python strongly preferred.",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Strong foundation in algorithms, data structures, distributed systems, and software design.",
+				did: "Built FlightO in C++17: an exact Held-Karp search picks the cheapest visit order and dates for a trip, taking about 20 ms for 8 cities over a 90-day window.",
+				item: "flighto",
+			},
+			{
+				asked: "Experience building high-performance systems, data-intensive applications, or low-latency software.",
+				did: "Built the image-matching engine behind Shop App's photo search, which searches 55M+ images in under 3 seconds with image embeddings and vector search.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'valsoft-ai-research-development': {
+		short: "AI Software Developer",
+		questions: ["How does he build with AI agents day to day?","Has he worked with C# or Java in a real job?"],
+		matches: [
+			{
+				asked: "Proof you build with AI: show us what you've shipped and how you got there.",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, shipped in 6 weeks with help from 10 experienced engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Ship to production in your first two weeks, then own a feature area within three months.",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, now with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Writing secure code for sensitive data (health or financial) is a plus.",
+				did: "At iA Financial Group he found a critical privacy flaw in a database review and helped fix it, protecting 10,000+ clients' data.",
+				item: "ia-financial",
+			},
+		],
+	},
 }
