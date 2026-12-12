@@ -5129,4 +5129,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	't-mobile': {
+		short: "FinTech Software Engineer Intern",
+		questions: ["How did he move Shopify services from HTTP/1 to gRPC?","Has he worked on financial or payroll systems?"],
+		matches: [
+			{
+				asked: "Assist in designing, developing, and testing backend services and REST APIs supporting FinTech applications and partner integrations.",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC at Shopify.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Collaborate with engineers to investigate application issues, analyze logs, troubleshoot defects, and improve system reliability.",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals at Shopify, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Own a well-defined summer engineering project from requirements and design through implementation, testing, and final demonstration, with mentorship from the FinTech engineering team.",
+				did: "At iA Financial Group he cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+		],
+	},
 }
