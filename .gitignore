@@ -3,3 +3,6 @@
 .impeccable/mocks/
 .impeccable/build/
 .impeccable/config.local.json
+
+build.log
+npm-ci.log
