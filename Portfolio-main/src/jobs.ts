@@ -5150,4 +5150,88 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'duly-health-and-care': {
+		short: "Data Engineer",
+		questions: ["Has he built data pipelines?","What SQL and database work has he done?"],
+		matches: [
+			{
+				asked: "Build, test, and maintain batch and incremental data pipelines",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Implement data quality rules, validation checks, and alerting within pipelines",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience with Git and CI/CD practices beneficial",
+				did: "Shipped changes at Shopify through a Buildkite CI/CD pipeline with canary deployments.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	'university-of-chicago': {
+		short: "AI Mobile Software Engineer",
+		questions: ["Has he built a mobile app with vision models?","How does he test model output quality?"],
+		matches: [
+			{
+				asked: "Full-stack web or mobile development experience, including responsive interfaces for mobile devices.",
+				did: "Rebuilt a photo-text translator as an Android app in Kotlin with on-device ML Kit.",
+				item: "translator-ai",
+			},
+			{
+				asked: "Integrate and maintain large language model API calls supporting vision-based assessment tasks",
+				did: "Built photo search over 55M+ images in under 3 seconds with image embeddings, vector search, and a self-hosted LLM writing 7 search queries per photo.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "the evaluation infrastructure used to benchmark model outputs against expert human assessment",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
+	'alarm-com': {
+		short: "Android Software Engineer",
+		questions: ["Has he written Android code in Kotlin?","What did he ship at Shopify on mobile?"],
+		matches: [
+			{
+				asked: "Experience with Kotlin or Java and solid object-oriented programming fundamentals.",
+				did: "Rebuilt Translator-AI, which translates the text inside any photo, as an Android app in Kotlin with on-device ML Kit.",
+				item: "translator-ai",
+			},
+			{
+				asked: "You will ship real features to millions of users early in your tenure",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Strong problem-solving skills and comfort working in unfamiliar areas of a codebase.",
+				did: "Fixed a firewall misconfiguration affecting 75+ Google Cloud resources and got a security-feature PR merged into Redpanda's open-source C++ code.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	trinzic: {
+		short: "Flight Software and Computer Vision",
+		questions: ["Has he worked with PyTorch and neural networks?","What C++ has he shipped?"],
+		matches: [
+			{
+				asked: "Proficiency in one or more programming languages, such as CUDA, C++, Python, or Java.",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Understanding of neural networks and deep learning concepts",
+				did: "NeuroVision runs a multimodal PyTorch pipeline over 20,000+ neural response signals per second to predict how an audience responds to a video.",
+				item: "neurovision",
+			},
+			{
+				asked: "Internship experience in software development, preferably in a Linux environment.",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
