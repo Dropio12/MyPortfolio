@@ -5339,4 +5339,67 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'baseten-fde': {
+		short: "Forward Deployed Engineer",
+		questions: ["What has he built directly for customers?","Has he built and measured AI agents in Python?"],
+		matches: [
+			{
+				asked: "Drive customer impact by designing, implementing, and deploying Baseten solutions end-to-end",
+				did: "Built and shipped a voice AI agent for a hotel's front desk: 1,000+ guest calls, 80% of them handled with no staff.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Familiarity with AI/ML pipelines and the lifecycle of ML model development and deployment.",
+				did: "Built AgentGym, a self-improving agent framework in Python: task success rose 38% over the base agent, measured on 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Deliver with velocity: turn vague objectives into clear specs and well-defined PoCs",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, shipped in 6 weeks with help from 10 experienced engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	nakisa: {
+		short: "Software Developer",
+		questions: ["Has he written Java and C# in a real job?","How did he build search over 55M+ images?"],
+		matches: [
+			{
+				asked: "Design, develop, and maintain backend services and their corresponding frontend components.",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, matching each photo across 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience with data engineering tools such as Apache Kafka, Apache Airflow, Elasticsearch, or Apache Flink.",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Develop and integrate AI-enabled features, such as intelligent automation and predictive or generative AI capabilities, into Nakisa's products.",
+				did: "Built a voice AI agent for a hotel's front desk that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+		],
+	},
+	'drw-ai-platform': {
+		short: "AI Platform Engineer",
+		questions: ["How did he build the AgentGym proxy?","What has he monitored with Grafana alerts?"],
+		matches: [
+			{
+				asked: "Familiarity with API gateways, proxy configuration, or distributed system networking.",
+				did: "Built AgentGym's proxy, which every agent model call goes through and which logs every step of every run.",
+				item: "agentgym",
+			},
+			{
+				asked: "Hands-on experience with API design, integration, and platform/cloud engineering concepts.",
+				did: "Cut internal request latency 10x at Shopify by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Strong backend programming experience, specifically in Go and/or Python.",
+				did: "Rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine on Cloudflare Workers, now with 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
 }
