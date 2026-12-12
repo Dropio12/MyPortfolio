@@ -5402,4 +5402,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'salesforce-role': {
+		short: "Software Engineer",
+		questions: ["How did he get photo search to 20M+ users?","What has he built on top of LLMs?"],
+		matches: [
+			{
+				asked: "makes decisions across the LLM pipeline, infrastructure, backend, and UX",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, with image embeddings, vector search and a self-hosted LLM matching 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "excited about pushing LLMs to their limits",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "scope your own work, think about the customers, and own your decisions",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, now at 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	procore: {
+		short: "Forward Deployed Engineer",
+		questions: ["Has he deployed AI agents for real customers?","How did he build the law-firm workflow?"],
+		matches: [
+			{
+				asked: "Hands-on experience building and shipping production solutions with Large Language Models (LLMs)",
+				did: "Built a voice AI agent for Hotel Jaro's front desk that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Partner directly with customer teams and leadership to uncover operational bottlenecks",
+				did: "Scoped a building-code agent with an architecture firm, visited their office to see how architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Design, build, and optimize scalable, LLM-powered agentic workflows",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
 }
