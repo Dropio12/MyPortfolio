@@ -5234,4 +5234,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'oracle-core-infrastructure': {
+		short: "Core Infrastructure Engineer",
+		questions: ["Has he worked on distributed systems or on-call?","Can he relocate to Nashville?"],
+		matches: [
+			{
+				asked: "Builds telemetry, alerts, and runbook-driven procedures",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Troubleshoot, debug, and optimize systems for performance and reliability.",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Implements and optimizes components within existing distributed systems under guidance.",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	snap: {
+		short: "Augmented Reality Engineer",
+		questions: ["Has he built native iOS or Android apps?","What C++ has he shipped?"],
+		matches: [
+			{
+				asked: "Experience integrating with native/OS services, system-level features, and platform APIs.",
+				did: "Wrote Shop App's photo search clients in Swift and Kotlin and shipped it on iOS and Android to 20M+ Shop App users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Demonstrated ability to build performant real-time applications on resource-constrained devices.",
+				did: "Rebuilt Translator-AI as an Android app in Kotlin where Google's ML Kit reads, detects the language of and translates the text in a photo on the phone.",
+				item: "translator-ai",
+			},
+			{
+				asked: "Experience partnering with platform, infrastructure, or systems teams to influence API design and service capabilities.",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
 }

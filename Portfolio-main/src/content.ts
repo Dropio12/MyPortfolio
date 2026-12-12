@@ -2423,6 +2423,20 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["neurovision","shopify-infra-security","shopify-visual-search","agentgym"],
 		why: [fit.redpanda, fit.multimodal, fit.shopSpeed],
 	},
+	'oracle-core-infrastructure': {
+		company: "Oracle",
+		role: "Software Engineer, Core Infrastructure",
+		roles: ["backend","platform"],
+		pinned: ["shopify-infra-security","shopify-visual-search","ia-financial","used-car-deal-finder"],
+		why: [fit.shopOps, fit.infra, fit.redpanda],
+	},
+	snap: {
+		company: "Snap",
+		role: "Software Engineer, Augmented Reality, Level 3",
+		roles: ["frontend","platform"],
+		pinned: ["shopify-visual-search","translator-ai","shopify-infra-security","cherry-blossom"],
+		why: [fit.shop, fit.shopSpeed, fit.redpanda],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 
