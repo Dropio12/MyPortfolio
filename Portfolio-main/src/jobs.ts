@@ -5066,4 +5066,67 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'apex-analytix': {
+		short: "Application Developer Intern",
+		questions: ["Has he worked in C#/.NET?","How does he test his code?"],
+		matches: [
+			{
+				asked: "Develop and maintain features in C#/.NET",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Build and refine web UIs using HTML/CSS/JavaScript",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, in TypeScript and React: 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Familiarity with Git (clone, branch, commit, pull request)",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	'carmax-ai': {
+		short: "Software & AI Intern",
+		questions: ["How did he build the hotel voice agent?","How does he use AI coding tools day to day?"],
+		matches: [
+			{
+				asked: "the systems that power customer interactions across voice, web, and chat",
+				did: "Built a voice AI agent for Hotel Jaro's front desk that handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Foundational knowledge of software development using languages such as Python, JavaScript, Java, or C#",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline at iA Financial Group.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Interest in artificial intelligence and generative AI",
+				did: "Built Shop App's photo search for 20M+ users in 6 weeks, running a team of AI agents that tested approaches overnight in a sandbox.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'cme-group': {
+		short: "Applied AI Research Intern",
+		questions: ["How does AgentGym learn from failed runs?","Has he worked with embeddings and vector search?"],
+		matches: [
+			{
+				asked: "Strong proficiency in Python and modern ML/AI frameworks",
+				did: "Built AgentGym, a self-improving agent framework with Hindsight Experience Replay and DPO: +38% task success over the base agent, measured on 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "through rapid prototyping and empirical validation",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, matching each photo across 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience with cloud and ML platform infrastructure",
+				did: "Fixed a firewall misconfiguration affecting 75+ Google Cloud resources and cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
 }
