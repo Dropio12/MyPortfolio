@@ -2689,6 +2689,41 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["shopify-infra-security","neurovision","shopify-visual-search","cherry-blossom"],
 		why: [fit.redpanda, fit.multimodal, fit.shopSpeed],
 	},
+	'hydro-quebec-developpeur-i': {
+		company: "Hydro-Québec",
+		role: "Développeur I",
+		roles: ["fullstack","backend"],
+		pinned: ["ia-financial","architecture-rag-agent","shopify-visual-search","law-firm-workflow"],
+		why: [fit.payroll, fit.clients, fit.shopOps],
+	},
+	'hydro-quebec-backend-java': {
+		company: "Hydro-Québec",
+		role: "Développeur(euse) I - BackEnd Java",
+		roles: ["backend","fullstack"],
+		pinned: ["shopify-infra-security","shopify-visual-search","architecture-rag-agent","law-firm-workflow"],
+		why: [fit.infra, fit.redpanda, fit.payroll],
+	},
+	'desjardins-developpeur-ia': {
+		company: "Desjardins",
+		role: "Développeur ou développeuse IA",
+		roles: ["ai","security"],
+		pinned: ["agentgym","shopify-infra-security","shopify-visual-search","architecture-rag-agent"],
+		why: [fit.agents, fit.infra, fit.rules],
+	},
+	'desjardins-pm-internship-it': {
+		company: "Desjardins",
+		role: "Project Management Internship, IT Sector, Winter 2027",
+		roles: ["fde","fullstack"],
+		pinned: ["shopify-visual-search","law-firm-workflow","architecture-rag-agent","ia-financial"],
+		why: [fit.clients, fit.shop, fit.shopOps],
+	},
+	'bnc-algos-negociation': {
+		company: "Banque Nationale du Canada (National Bank of Canada)",
+		role: "Analyste/Associé, algorithmes de négociation électronique",
+		roles: ["backend","platform"],
+		pinned: ["shopify-infra-security","shopify-visual-search","used-car-deal-finder","ia-financial"],
+		why: [fit.infra, fit.redpanda, fit.payroll],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 

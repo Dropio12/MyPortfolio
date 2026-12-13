@@ -6032,4 +6032,109 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'hydro-quebec-developpeur-i': {
+		short: "Developer I",
+		questions: ["Has he worked with C# and .NET?","How does he work with users to define their needs?"],
+		matches: [
+			{
+				asked: "Avoir une bonne connaissance en développement avec les langages C/C++, .NET, Python, Angular et scripting ainsi que les frameworks associés.",
+				did: "At iA Financial Group he rebuilt payroll processing as an automated Python and C# pipeline, cutting processing time 87% for 17,000+ weekly salaries.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Analyser et évaluer les besoins informatiques et techniques de l'utilisateur et recommander une solution informatique adaptée au besoin.",
+				did: "He scoped a building-code agent with an architecture firm in a design doc, visited their office to see how the architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Rédiger et mettre à jour la documentation nécessaire à la compréhension, au développement, à l'exploitation et à l'entretien des programmes informatiques.",
+				did: "At Shopify he wrote the design docs at the start of the photo search project, and built 9 Grafana dashboards and 50+ alerts from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'hydro-quebec-backend-java': {
+		short: "Backend Java Developer",
+		questions: ["What backend services has he built?","Has he worked directly with users and clients?"],
+		matches: [
+			{
+				asked: "Analyser et évaluer les besoins informatiques et techniques de l'utilisateur",
+				did: "He scoped a building-code agent with an architecture firm in a design doc, visited their office to see how the architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Rédiger et mettre à jour la documentation nécessaire à la compréhension, au développement, à l'exploitation et à l'entretien des programmes informatiques.",
+				did: "On Shop App's photo search he and another intern wrote the design docs at the start, and he built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Avoir une bonne connaissance des systèmes de messagerie tels qu’ActiveMQ et SQS.",
+				did: "At Shopify he got a security-feature PR merged into Redpanda's open-source C++ code (Redpanda is a data-streaming tool), which unblocked Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	'desjardins-developpeur-ia': {
+		short: "AI Developer",
+		questions: ["What security work did he do at Shopify?","How does he keep AI agents safe and traceable?"],
+		matches: [
+			{
+				asked: "contribuez à la protection des ressources technologiques, des logiciels et des données",
+				did: "On Shopify's Infrastructure Security team he fixed a Google Cloud firewall misconfiguration affecting 75+ resources and wrote Terraform to manage infrastructure as code.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Intégrer sécuritairement les modèles, agents, données, API et outils de sécurité.",
+				did: "Built AgentGym's proxy, which logs every step of every agent run, with two models from different providers approving each training pair; task success rose 38% over the base agent.",
+				item: "agentgym",
+			},
+			{
+				asked: "Prototyper, tester, évaluer et industrialiser de nouveaux cas d’usage IA.",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, after a team of AI agents testing approaches overnight hit the under-3-second target in 1 week instead of 3.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'desjardins-pm-internship-it': {
+		short: "IT Project Management Intern",
+		questions: ["How does he take a project from planning to launch?","How has he worked with clients and outside partners?"],
+		matches: [
+			{
+				asked: "Support all stages of project delivery, from the planning stages all the way to the end result",
+				did: "With another intern and help from 10 experienced engineers, he wrote the design docs and shipped Shop App's photo search in 6 weeks, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "collaborate with key players from a wide range of fields",
+				did: "For an architecture firm, he scoped the building-code agent with them in a design doc, visited their office to see how the architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "monitoring performance indicators",
+				did: "At Shopify he built 9 Grafana dashboards and 50+ alerts from 300+ telemetry signals across 10 Shop App products, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'bnc-algos-negociation': {
+		short: "Electronic Trading Algorithms",
+		questions: ["What is his fractal trading research project?","What C++ work has he done?"],
+		matches: [
+			{
+				asked: "Expérience avec des systèmes à faible latence",
+				did: "At Shopify he cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Développer et maintenir des tests automatisés",
+				did: "He rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine on Cloudflare Workers, with tests in Go and Rust.",
+				item: "used-car-deal-finder",
+			},
+			{
+				asked: "diagnostic, résolution et suivi d’incidents",
+				did: "At Shopify he built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
