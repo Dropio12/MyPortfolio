@@ -5969,4 +5969,67 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'outfront-media': {
+		short: "Data Engineer",
+		questions: ["How did he automate the payroll pipeline?","What data work has he done with SQL and Python?"],
+		matches: [
+			{
+				asked: "Write clear, efficient SQL and Python to ingest, clean, and transform data from multiple sources.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline at iA Financial Group.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Monitor pipelines, troubleshoot failures, and help resolve data quality issues with guidance from senior team members.",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Build and maintain data pipelines that move and transform data for analysis, reporting, and insights across the business.",
+				did: "Built an AI document workflow used by 10+ immigration law firms, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
+	'gofundme-machine-learning': {
+		short: "ML Engineer Intern",
+		questions: ["How did he measure AgentGym's 38% gain?","What did he ship at Shopify?"],
+		matches: [
+			{
+				asked: "Hands-on experience training and evaluating models with libraries such as scikit-learn, PyTorch, XGBoost, or Hugging Face",
+				did: "Built AgentGym, a self-improving agent framework in Python with DPO, that raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Build LLM-powered services using prompting, structured outputs, retrieval, embeddings, or agents where they are the right tool",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with a verification step that checks every AI edit before manufacturing; it has 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Add monitoring and alerting so the team can see how your system behaves in production",
+				did: "At Shopify he built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	nvidia: {
+		short: "AI Inference Intern",
+		questions: ["Has he served models with vLLM?","What C++ has he shipped?"],
+		matches: [
+			{
+				asked: "Strong programming skills in Python and C/C++",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "performance engineering in ML frameworks (e.g., PyTorch)",
+				did: "Built the multimodal PyTorch pipeline behind NeuroVision, which turns video and audio into 20,000+ neural response signals per second and ran on a 48GB VRAM GPU.",
+				item: "neurovision",
+			},
+			{
+				asked: "production observability",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals at Shopify, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
