@@ -5885,4 +5885,88 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'seven-research': {
+		short: "ML Engineer Intern",
+		questions: ["How did he get photo search under 3 seconds?","How did AgentGym measure its 38% gain?"],
+		matches: [
+			{
+				asked: "Strong analytical and problem-solving skills, particularly in identifying system bottlenecks and optimizing computational performance",
+				did: "Photo search over 55M+ images in under 3 seconds, with image embeddings, vector search and a self-hosted LLM.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Knowledge of DevOps and MLOps design patterns, including automation, observability, and reproducibility",
+				did: "At Shopify he built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Familiarity with modern machine learning frameworks, distributed training, and hardware acceleration",
+				did: "NeuroVision runs a PyTorch pipeline over 20,000+ neural response signals per second on a 48GB VRAM GPU.",
+				item: "neurovision",
+			},
+		],
+	},
+	baba: {
+		short: "Software Engineer",
+		questions: ["What voice agents has he built?","Has he measured how well an agent works?"],
+		matches: [
+			{
+				asked: "Building and evaluating the voice and workflow agents that act on behalf of patients",
+				did: "Built a voice AI agent for Hotel Jaro's front desk that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Experience shipping production software you owned from the database to the UI",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Designing the data models, integrations and pipelines",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
+	gofundme: {
+		short: "Software Engineer Intern",
+		questions: ["What did he ship at Shopify?","Has he built React and TypeScript apps?"],
+		matches: [
+			{
+				asked: "Build and improve web applications using React, JavaScript, and TypeScript",
+				did: "Wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Can work with the team to turn product requirements into technical solutions.",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, built with another intern, PMs, designers and help from 10 experienced engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Contribute to iOS apps using Swift, SwiftUI, and Combine, or Android apps using Kotlin and Jetpack Compose.",
+				did: "Rebuilt his Translator app as an Android app in Kotlin, with Jetpack Compose screens and on-device ML Kit.",
+				item: "translator-ai",
+			},
+		],
+	},
+	lazard: {
+		short: "AI Engineer Intern",
+		questions: ["How does he evaluate and measure AI agents?","Has he worked with relational and NoSQL databases in production?"],
+		matches: [
+			{
+				asked: "Interested in (and ideally some exposure to) agentic workflows, autonomous AI systems, and MCP (Model Context Protocol) agent development.",
+				did: "Built Linea's MCP server, which searches 500K+ building-code and permit nodes with GraphRAG and vector search.",
+				item: "linea",
+			},
+			{
+				asked: "Knowledge of unstructured data processing and NLP techniques (e.g., entity recognition, text classification, sentiment analysis, RAG).",
+				did: "Built an AI agent that checks building designs against the building code, using RAG over tens of thousands of rules and answering in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Familiar with large language model (LLM) frameworks.",
+				did: "AgentGym, his self-improving agent framework built with AutoGen and CrewAI, raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
 }
