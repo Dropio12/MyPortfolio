@@ -2724,6 +2724,48 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["shopify-infra-security","shopify-visual-search","used-car-deal-finder","ia-financial"],
 		why: [fit.infra, fit.redpanda, fit.payroll],
 	},
+	disco: {
+		company: "Disco",
+		role: "Software Developer",
+		roles: ["fullstack","ai"],
+		pinned: ["shopify-visual-search","cherry-blossom","architecture-rag-agent","intel-ambassador"],
+		why: [fit.shop, fit.product, fit.clients],
+	},
+	'qualcomm-446718018413': {
+		company: "Qualcomm",
+		role: "Entry level & Senior Software Engineer, Core AI Software (Onsite)",
+		roles: ["ai","backend"],
+		pinned: ["shopify-infra-security","flighto","shopify-visual-search","translator-ai"],
+		why: [fit.redpanda, fit.shopSpeed, fit.infra],
+	},
+	'stryker-rd-engineering-program': {
+		company: "Stryker",
+		role: "Software Engineering, R&D Engineering Development Program",
+		roles: ["backend","frontend"],
+		pinned: ["shopify-infra-security","flighto","cherry-blossom","shopify-visual-search"],
+		why: [fit.redpanda, fit.hardware, fit.shopSpeed],
+	},
+	hopper: {
+		company: "Hopper",
+		role: "Ingénieur(e) IA en déploiement avancé, Travel Intelligence// Forward Deployed AI Engineer, Travel Intelligence",
+		roles: ["fde","ai"],
+		pinned: ["agentgym","hotel-jaro-voice","architecture-rag-agent","shopify-visual-search"],
+		why: [fit.agents, fit.voice, fit.clients],
+	},
+	'insight-global-bilingual-cpp': {
+		company: "Insight Global",
+		role: "Bilingual C++ Software Engineer",
+		roles: ["backend","platform"],
+		pinned: ["shopify-infra-security","flighto","scale-ai","shopify-visual-search"],
+		why: [fit.redpanda, fit.review, fit.infra],
+	},
+	'societe-generale-front-office': {
+		company: "Société Générale",
+		role: "Front Office – Analyste Développeur",
+		roles: ["backend","fullstack"],
+		pinned: ["ia-financial","shopify-infra-security","shopify-visual-search","used-car-deal-finder"],
+		why: [fit.payroll, fit.infra, fit.shopOps],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 

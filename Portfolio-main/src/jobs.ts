@@ -6137,4 +6137,130 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	disco: {
+		short: "Software Developer",
+		questions: ["How does he turn customer feedback into product changes?","Has he built AI features into a live product?"],
+		matches: [
+			{
+				asked: "Build, ship and improve product features from idea to production.",
+				did: "With another intern and help from 10 experienced engineers, he wrote the design docs and shipped Shop App's photo search in 6 weeks, behind feature flags with an A/B test, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "A strong passion for building products that people genuinely enjoy using.",
+				did: "He built Cherry Blossom, an AI agent that designs circuit boards from plain English: 2,000+ monthly users, including people at Tesla, Microsoft, LEGO and Plaid, and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Learn from customer feedback and use it to guide product improvements.",
+				did: "For an architecture firm, he scoped the agent with them in a design doc, visited their office to see how the architects work, and iterated with them over a week; it answers in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+		],
+	},
+	'qualcomm-446718018413': {
+		short: "Core AI Software Engineer",
+		questions: ["What C++ work has he done?","Has he run AI models on a phone or other device?"],
+		matches: [
+			{
+				asked: "software development using C/C++.",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code at Shopify, where he worked in Linux and Bash day to day.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Strong software development skills, including data structure and algorithm design",
+				did: "Wrote FlightO in C++17, built with CMake and tested with CTest: an exact Held-Karp dynamic program that plans 8 cities over a 90-day window in about 20 ms and 9 MB.",
+				item: "flighto",
+			},
+			{
+				asked: "efficient execution of advanced deep neural networks (DNNs), large language models (LLMs), and other modern AI architectures",
+				did: "Built Shop App's photo search over 55M+ images in under 3 seconds, with image embeddings, vector search and a self-hosted LLM writing 7 search queries per photo.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'stryker-rd-engineering-program': {
+		short: "R&D Software Engineer",
+		questions: ["What C++ has he written outside of class?","How does Cherry Blossom check a board before it is made?"],
+		matches: [
+			{
+				asked: "Exposure to C++ and object-oriented programming.",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Knowledge of computer science fundamentals, including data structures and algorithms.",
+				did: "Built FlightO in C++17: an exact Held-Karp search picks the cheapest visit order and dates for a trip, taking about 20 ms for 8 cities over a 90-day window.",
+				item: "flighto",
+			},
+			{
+				asked: "to ensure that application software products are safe, robust, and user-friendly.",
+				did: "Cherry Blossom checks every AI edit before a board goes to manufacturing, and 94% of its boards work on the first manufacturing run.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	hopper: {
+		short: "Forward Deployed AI Engineer",
+		questions: ["How has he trained models with DPO?","What client deployments has he done?"],
+		matches: [
+			{
+				asked: "at least one of preference optimization or reinforcement learning",
+				did: "In AgentGym, his self-improving agent framework, self-hosted models train with DPO on pairs relabeled from agents' failed runs; task success rose 38% over the base agent, measured on 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Experience in travel or travel-adjacent financial services: airlines, hotels, OTAs, metasearch, travel technology, or bank travel and loyalty programs.",
+				did: "He built Hotel Jaro's front-desk voice AI agent, which has handled 1,000+ guest calls, about 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Take models from evaluation into production based on evidence, then monitor quality, latency and cost once they are live",
+				did: "He and another intern shipped Shop App's photo search behind feature flags with an A/B test, and he built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals to watch it.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'insight-global-bilingual-cpp': {
+		short: "Bilingual C++ Software Engineer",
+		questions: ["What C++ work has he done?","Has he modernized or migrated older code?"],
+		matches: [
+			{
+				asked: "strong hands-on experience developing in modern C++",
+				did: "Got a security-feature pull request merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Experience modernizing, refactoring, or migrating legacy software applications, particularly legacy C++ environments.",
+				did: "FlightO began as his university C++ project and is now a C++17 program, built with CMake and tested with CTest, that plans 8 cities over a 90-day window in about 20 ms.",
+				item: "flighto",
+			},
+			{
+				asked: "troubleshooting, debugging, and resolving software or integration issues",
+				did: "At Scale AI he reviewed AI-written code in 4 languages, including C++, catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+		],
+	},
+	'societe-generale-front-office': {
+		short: "Front Office Analyst Developer",
+		questions: ["Where has he used C# in a real job?","How does he handle production incidents?"],
+		matches: [
+			{
+				asked: "Solides compétences techniques en .NET C#.",
+				did: "At iA Financial Group he cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Analyser les incidents de production",
+				did: "On Shopify's Infrastructure Security team he fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Être responsable du support de 1er et de 2nd niveau",
+				did: "At Shopify he built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
