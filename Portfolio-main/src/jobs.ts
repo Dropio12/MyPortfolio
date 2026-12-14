@@ -6578,4 +6578,193 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'mistral-applied-scientist': {
+		short: "Applied Scientist Intern",
+		questions: ["How does AgentGym turn failures into training data?","What has he built with PyTorch?"],
+		matches: [
+			{
+				asked: "Generate and curate data for pre-training and post-training, working on evaluations and making sure the model's performance beats expectations.",
+				did: "Built AgentGym, which turns an agent's failed runs into better and worse answer pairs that models train on with DPO; task success rose 38% over the base agent, measured on 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Collaborate with cross-functional teams to tackle complex use cases using agents and retrieval pipelines.",
+				did: "Scoped an AI agent with an architecture firm in a design doc, then built it to search tens of thousands of building-code rules with RAG and reply in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Expert with PyTorch or JAX.",
+				did: "Built NeuroVision's multimodal PyTorch pipeline, which turns video and audio into 20,000+ neural response signals per second on a 48GB VRAM GPU.",
+				item: "neurovision",
+			},
+		],
+	},
+	'capitalone-fullstack-intern': {
+		short: "Full Stack Engineer Intern",
+		questions: ["Has he built both the front end and the back end of a product?","How does he test the code he ships?"],
+		matches: [
+			{
+				asked: "Familiarity with application development using any backend programming language, and JavaScript.",
+				did: "Shop App's photo search, built with another intern and help from 10 experienced engineers on Ruby on Rails, GraphQL, Node.js, React and TypeScript, reached 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Good understanding of testing fundamentals",
+				did: "At Scale AI he reviewed AI-written code in 4 languages (Python, JavaScript/React, Java, C++), catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+			{
+				asked: "backend technologies such as GoLang",
+				did: "Built the Used-Car Deal Finder (2,000+ users), then rebuilt it as a Go crawler and a Rust pricing engine on Cloudflare Workers.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
+	'capitalone-backend-intern': {
+		short: "Backend Engineer Intern",
+		questions: ["What APIs has he built or worked on?","How did he move Shopify's services to gRPC?"],
+		matches: [
+			{
+				asked: "Good understanding of API concepts (REST or GraphQL)",
+				did: "Shop App's photo search, built with another intern and help from 10 experienced engineers on a Ruby on Rails, GraphQL and Node.js back end, reached 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Familiarity with application development using Java or another backend programming language.",
+				did: "At iA Financial Group he cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "microservices, API design / integration",
+				did: "At Shopify he cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	'salesforce-ai-builder-intern': {
+		short: "AI Builder Intern",
+		questions: ["What AI agents has he built for clients?","How does he test and evaluate AI outputs?"],
+		matches: [
+			{
+				asked: "Contribute to AI agents that take actions for both internal Salesforce teams and external enterprise customers",
+				did: "Built a voice AI agent for a hotel's front desk that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Help design agent intelligence: prompts, reasoning, tool calls, and architecture",
+				did: "Built Cherry Blossom's agent harness with LangChain and CrewAI, with a research step using vector search and GraphRAG; it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "the ability to write clean code and evaluate AI outputs",
+				did: "At Scale AI he built 200+ coding tasks as AI training data, ranked model answers, and reviewed AI-written code in 4 languages, catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+		],
+	},
+	'crowe-ml-intern': {
+		short: "Machine Learning Intern",
+		questions: ["How did he measure AgentGym's 38% gain?","How does the used-car finder spot underpriced cars?"],
+		matches: [
+			{
+				asked: "Understanding how to frame business problems as data science problems",
+				did: "Built the Used-Car Deal Finder, which finds underpriced used cars by pricing each listing against similar local ones; it has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+			{
+				asked: "Navigating the full data science lifecycle: research and exploration, development, deployment, support",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users behind an A/B test, and built 50+ alerts and 9 Grafana dashboards with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Creating reasonable test scenarios and diagnostic measures",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent, measured on 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
+	'kingdom-founding-ai': {
+		short: "Founding AI Engineer",
+		questions: ["Has he built AI agents that run on their own?","How does he check AI-written code before it ships?"],
+		matches: [
+			{
+				asked: "Demonstrated experience delivering and operating AI functionality in production, including hands-on work with agent SDKs and MCP",
+				did: "Built the agent harness for Sakura, Cherry Blossom's AI agent, with LangChain and CrewAI; Cherry Blossom has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Raise the reliability of our AI systems through agent evaluations, trace logging, regression checks, monitoring, and failure handling",
+				did: "Built AgentGym, whose proxy logs every step of every agent run; task success rose 38% over the base agent, measured on 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Spend time with our scientists and commercial team to understand how they work, and turn what you learn into high-impact, well-scoped projects with clear target outcomes",
+				did: "Visited an architecture firm's office to see how the architects work, scoped the project with them in a design doc, and built an agent that checks designs against the building code in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+		],
+	},
+	'scotiabank-developer': {
+		short: "Transaction Services Developer",
+		questions: ["What C++ work has he done?","Has he built AI apps with RAG?"],
+		matches: [
+			{
+				asked: "Foundational experience with Linux, C or C++, SQL, and relational databases such as Oracle.",
+				did: "On Shopify's Infrastructure Security team he worked daily in Linux and Bash, and shipped a security feature into Redpanda's open-source C++ code.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Build practical experience with AI-enabled applications, including prompt design, retrieval-augmented generation concepts, API integration, model evaluation, and monitoring.",
+				did: "Built an AI agent for an architecture firm that uses RAG over tens of thousands of building-code rules and answers in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Ability to evaluate AI-generated outputs, protect sensitive data, recognize limitations such as hallucinations and bias, and apply human review before using outputs in software delivery.",
+				did: "At Scale AI he wrote coding problems, ranked the answers AI models gave, and reviewed AI-written code in 4 languages, catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+		],
+	},
+	'tmobile-ai-engineer-intern': {
+		short: "AI Engineering Intern",
+		questions: ["Has he built AI agents that talk to customers?","How does he test and evaluate his agents?"],
+		matches: [
+			{
+				asked: "customer support phone channel",
+				did: "Built a voice AI agent that answers guest calls at a hotel's front desk: 1,000+ calls handled, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Understanding of multi-agent systems and agentic AI concepts like skills, MCP and RAG",
+				did: "Built an MCP server for Linea that searches 500K+ building-code and permit nodes with GraphRAG and vector search.",
+				item: "linea",
+			},
+			{
+				asked: "Experience with AI evaluation techniques",
+				did: "Measured AgentGym, his self-improving agent framework, against the base agent: task success rose 38% across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
+	'united-imaging-ai-intern': {
+		short: "AI Engineer Intern",
+		questions: ["Which models has he trained himself?","How does he set up experiments and baselines?"],
+		matches: [
+			{
+				asked: "Hands-on experience developing and training AI models using Python and PyTorch or a comparable deep learning framework.",
+				did: "Built AgentGym in Python with PyTorch: models train with DPO on its relabeled agent runs, and task success rose 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "generative AI, large language models, vision-language models",
+				did: "Built the AI query step of Shop App's photo search: a self-hosted LLM looks at each photo and writes 7 search queries, over 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience translating AI research into practical software implementations",
+				did: "Built NeuroVision's multimodal PyTorch pipeline and app around Meta's brain-encoding model, turning video and audio into 20,000+ neural response signals per second on a 48GB VRAM GPU.",
+				item: "neurovision",
+			},
+		],
+	},
 }
