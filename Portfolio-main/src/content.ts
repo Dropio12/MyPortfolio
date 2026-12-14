@@ -2801,6 +2801,34 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["shopify-visual-search","law-firm-workflow","hotel-jaro-voice","agentgym"],
 		why: [fit.shop, fit.shopOps, fit.law],
 	},
+	mirego: {
+		company: "Mirego",
+		role: "Développeur(euse) Fullstack",
+		roles: ["fullstack","fde"],
+		pinned: ["shopify-visual-search","cherry-blossom","architecture-rag-agent","law-firm-workflow"],
+		why: [fit.product, fit.shopOps, fit.clients],
+	},
+	'commure-fde': {
+		company: "Commure",
+		role: "Forward Deployed Engineer",
+		roles: ["fde","fullstack"],
+		pinned: ["law-firm-workflow","architecture-rag-agent","shopify-visual-search","cherry-blossom"],
+		why: [fit.clients, fit.shop, fit.product],
+	},
+	'mirego-de-veloppeur': {
+		company: "Mirego",
+		role: "Développeur(euse) logiciel Back-End/DevOps",
+		roles: ["platform","backend"],
+		pinned: ["shopify-infra-security","shopify-visual-search","ia-financial","used-car-deal-finder"],
+		why: [fit.infra, fit.shopOps, fit.payroll],
+	},
+	'provectus-junior-ai': {
+		company: "Provectus",
+		role: "Junior AI Engineer",
+		roles: ["ai","fde"],
+		pinned: ["linea","architecture-rag-agent","hotel-jaro-voice","shopify-visual-search"],
+		why: [fit.clients, fit.rules, fit.shopOps],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 

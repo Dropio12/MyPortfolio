@@ -6368,4 +6368,88 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	mirego: {
+		short: "Fullstack Developer",
+		questions: ["Has he built web apps with React and TypeScript?","How does he work directly with clients?"],
+		matches: [
+			{
+				asked: "Tu as une solide expérience côté front-end avec des frameworks et des langages modernes comme TypeScript, React ou Angular",
+				did: "Built Cherry Blossom with Next.js, React and TypeScript, writing its backend logic in TypeScript on Convex; it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Tu contribues aux aspects DevOps : pipelines CI/CD, déploiement, observabilité",
+				did: "Shipped Shop App's photo search behind feature flags with an A/B test, using Buildkite CI/CD and canary deployments, and built 9 Grafana dashboards and 50+ alerts from 300+ telemetry signals.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Tu es à l'aise pour communiquer directement avec les clients, présenter des solutions techniques, vulgariser des concepts complexes",
+				did: "He scoped a building-code agent with an architecture firm in a design doc, visited their office to see how the architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+		],
+	},
+	'commure-fde': {
+		short: "Forward Deployed Engineer",
+		questions: ["Has he worked on site with clients?","Has he worked with sensitive or private data?"],
+		matches: [
+			{
+				asked: "Participate in the implementation process, aiding in the integration of our solutions into client settings.",
+				did: "Built a workflow that reads and fills immigration forms for 10+ law firms, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Be willing to travel up to 20% of the time to client site, build on site, and demo.",
+				did: "Visited an architecture firm's office to see how the architects work, then built an agent that checks designs against the building code in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Experience building 0-1 products",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, shipped in 6 weeks with help from 10 experienced engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'mirego-de-veloppeur': {
+		short: "Back-End/DevOps Developer",
+		questions: ["What DevOps work did he do at Shopify?","How does he monitor the systems he ships?"],
+		matches: [
+			{
+				asked: "pipelines CI/CD, gestion de l'infrastructure (Infrastructure as Code), observabilité",
+				did: "On Shopify's Infrastructure Security team he wrote Terraform to manage infrastructure as code, used Buildkite CI/CD, and fixed a Google Cloud firewall misconfiguration affecting 75+ resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Tu comprends les enjeux de sécurité, d'observabilité et de maintenabilité des systèmes que tu construis et opères.",
+				did: "On Shop App's photo search he built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Tu as une solide expérience en développement back-end avec des technologies comme Elixir, .NET ou Python",
+				did: "At iA Financial Group he cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline, and built CI/CD pipelines with Buildkite and Yarn.",
+				item: "ia-financial",
+			},
+		],
+	},
+	'provectus-junior-ai': {
+		short: "Junior AI Engineer",
+		questions: ["Has he built an MCP server?","How does he work with a customer to scope an AI project?"],
+		matches: [
+			{
+				asked: "You know what MCP is and have connected a model to a tool or a data source with it, or built a simple MCP server.",
+				did: "Built an MCP server for Linea that searches 500K+ building-code and permit nodes with GraphRAG and vector search.",
+				item: "linea",
+			},
+			{
+				asked: "Join discovery sessions with the customer and the senior engineers.",
+				did: "For an architecture firm, he scoped a RAG agent with them in a design doc, visited their office to see how the architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Daily use of AI coding tools, and the habit of checking and understanding what they produce.",
+				did: "At Scale AI he reviewed AI-written code in 4 languages (Python, JavaScript/React, Java, C++), catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+		],
+	},
 }
