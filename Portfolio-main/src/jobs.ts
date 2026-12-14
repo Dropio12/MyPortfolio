@@ -6263,4 +6263,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	eclerx: {
+		short: "AI Engineer",
+		questions: ["What agentic workflows has he built for clients?","How does he test AI outputs for failures?"],
+		matches: [
+			{
+				asked: "Hands-on experience building LLM-based applications or agentic workflows, through projects, internships, or work.",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Ability to test AI outputs against requirements and identify failure modes.",
+				did: "AgentGym, his self-improving agent framework, raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Practical AWS experience and the ability to learn GCP or Azure.",
+				did: "Fixed a firewall misconfiguration affecting 75+ Google Cloud resources at Shopify, and cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
 }
