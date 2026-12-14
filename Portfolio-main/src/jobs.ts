@@ -6767,4 +6767,67 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'rbc-ai-engineer-intern': {
+		short: "HR AI Engineer Intern",
+		questions: ["Has he built MCP servers or LLM apps?","Has he worked with HR or payroll data?"],
+		matches: [
+			{
+				asked: "Develop LLM-based applications and Model Context Protocol (MCP) services",
+				did: "He built Linea, which turns plain-language requests into legally compliant floor plans, with an MCP server that searches 500K+ building-code and permit nodes using GraphRAG and vector search.",
+				item: "linea",
+			},
+			{
+				asked: "Build and maintain data pipelines that ingest, clean, and transform HR and enterprise data from multiple sources",
+				did: "At iA Financial Group he rebuilt payroll processing as an automated Python/C# pipeline, cutting processing time 87% for 17,000+ weekly salaries.",
+				item: "ia-financial",
+			},
+			{
+				asked: "AI evaluation pipelines that measure model quality, accuracy, safety, and drift",
+				did: "He built AgentGym, a self-improving agent framework, and measured it against the base agent: task success rose 38% across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
+	'rbc-developer-intern': {
+		short: "Summer Developer Intern",
+		questions: ["How much Java and C# has he written at work?","Has he worked on banking or finance systems?"],
+		matches: [
+			{
+				asked: "Experience in SQL, C#, Java, NodeJS, Python, and Microsoft technologies can be beneficial",
+				did: "At iA Financial Group he rebuilt payroll processing as an automated Python/C# pipeline, working with SQL and MongoDB data, and cut processing time 87% for 17,000+ weekly salaries.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Create and review technical design documents",
+				did: "At Shopify he and another intern wrote the design docs at the start of photo search, then shipped it in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Contribute to the development and enhancement of new and existing web applications.",
+				did: "He built Cherry Blossom, an AI agent that designs circuit boards from plain English, with a TypeScript backend on Convex; it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	'rbc-pm-analyst-intern': {
+		short: "Product Management Analyst",
+		questions: ["How does he work with PMs and designers?","How did he gather requirements from clients?"],
+		matches: [
+			{
+				asked: "Comfort in asking clarifying questions with internal and external subject matter experts.",
+				did: "He scoped a building-code agent with an architecture firm in a design doc, visited their office to see how the architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Support document creation and maintenance, especially as it relates to requirement documents and user guides",
+				did: "At Shopify he and another intern wrote the design docs at the start of photo search, which reached 20M+ users, and he wrote runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Support product testing efforts",
+				did: "At Scale AI he built 200+ coding tasks as AI training data, ranked model answers, and caught bugs, test gaps and Git issues in AI-written code in 4 languages.",
+				item: "scale-ai",
+			},
+		],
+	},
 }

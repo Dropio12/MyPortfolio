@@ -2934,6 +2934,27 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["agentgym","neurovision","shopify-visual-search","cherry-blossom"],
 		why: [fit.agents, fit.multimodal, fit.shopSpeed],
 	},
+	'rbc-ai-engineer-intern': {
+		company: "RBC",
+		role: "HR AI Engineer Intern, Summer 2027",
+		roles: ["ai","backend"],
+		pinned: ["shopify-visual-search","linea","ia-financial","agentgym"],
+		why: [fit.shop, fit.agents, fit.payroll],
+	},
+	'rbc-developer-intern': {
+		company: "RBC",
+		role: "Wealth Management Summer Technology/Developer Intern",
+		roles: ["fullstack","backend"],
+		pinned: ["shopify-visual-search","ia-financial","cherry-blossom","used-car-deal-finder"],
+		why: [fit.payroll, fit.product, fit.shopOps],
+	},
+	'rbc-pm-analyst-intern': {
+		company: "RBC",
+		role: "Product Management Analyst Intern, Chief Data Office",
+		roles: ["fde","ai"],
+		pinned: ["shopify-visual-search","architecture-rag-agent","law-firm-workflow","cherry-blossom"],
+		why: [fit.shop, fit.clients, fit.shopOps],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 
