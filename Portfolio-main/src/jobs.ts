@@ -6452,4 +6452,130 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'capital-one': {
+		short: "Full Stack Intern",
+		questions: ["What has he shipped to real users?","Has he built backends in TypeScript or Go?"],
+		matches: [
+			{
+				asked: "Familiarity with application development using any backend programming language, and JavaScript.",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with a TypeScript backend on Convex; it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Collaborate with Product and Analyst stakeholders to implement enhancements or new applications",
+				did: "Built an AI document workflow for immigration law firms end to end: 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Experience with Jenkins CI/CD, microservices, API design / integration",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	'capital-one-backend-customer': {
+		short: "Backend Software Engineer Intern",
+		questions: ["What backend work has he shipped in Go or Node.js?","How does he test and monitor the services he builds?"],
+		matches: [
+			{
+				asked: "Familiarity with application development using any backend programming language, and JavaScript.",
+				did: "Rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers, and it has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+			{
+				asked: "Experience with Jenkins CI/CD, microservices, API design / integration",
+				did: "On Shopify's Infrastructure Security team he cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Good understanding of testing fundamentals",
+				did: "At Scale AI he reviewed AI-written code in 4 languages (Python, JavaScript/React, Java, C++), catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+		],
+	},
+	'capital-one-full-stack': {
+		short: "Full Stack Intern",
+		questions: ["How did he ship Shop App's photo search to 20M+ users?","What has he built in TypeScript and React?"],
+		matches: [
+			{
+				asked: "Experience in front end development using NodeJS, React",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, in TypeScript and React; it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Good understanding of testing fundamentals",
+				did: "Caught bugs, test gaps and Git issues in AI-written code across 4 languages (Python, JavaScript/React, Java, C++) while building 200+ coding tasks at Scale AI.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Familiarity with application development using any backend programming language",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries at iA Financial Group with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+		],
+	},
+	'capital-one-full-stack-2': {
+		short: "Full Stack Intern",
+		questions: ["How did he get photo search to 20M+ users?","What has he built with React and Node.js?"],
+		matches: [
+			{
+				asked: "Familiarity with application development using any backend programming language, and JavaScript",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC at Shopify, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Experience with frontend frameworks i.e. React",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, in TypeScript and React with a Convex backend: 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Work as part of a dynamic team throughout the software development life cycle",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with another intern, PMs, designers and help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'capital-one-full-stack-3': {
+		short: "Full Stack Intern",
+		questions: ["Has he shipped mobile apps?","What backend work has he done in Go?"],
+		matches: [
+			{
+				asked: "Familiarity with application development using any backend programming language, and JavaScript.",
+				did: "Rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers, and it has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+			{
+				asked: "Experience with mobile app development in either iOS or Android",
+				did: "Photo search in Shopify's Shop App shipped on iOS and Android to 20M+ Shop App users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Good understanding of testing fundamentals",
+				did: "Shipped Shopify work through Jest tests, Buildkite CI/CD, canary deployments, feature flags and A/B testing.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'capital-one-backend-backtothecredit': {
+		short: "Backend Software Engineer Intern",
+		questions: ["How did he move services from HTTP/1 to gRPC?","What did he build on the iOS and Android clients?"],
+		matches: [
+			{
+				asked: "Design and implement REST and GraphQL API integrations across microservices and Backend-for-Frontend (BFF) layers.",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Support Server-Driven UI (SDUI) schema definitions and client integrations across iOS (Swift) and Android (Kotlin) mobile platforms.",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, with iOS and Android camera search clients in Swift and Kotlin.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Learn and build AWS cloud infrastructure and CI/CD pipelines on the job using Jenkins.",
+				did: "Built Cherry Blossom's TypeScript backend on Convex and AWS, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
 }

@@ -2829,6 +2829,48 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["linea","architecture-rag-agent","hotel-jaro-voice","shopify-visual-search"],
 		why: [fit.clients, fit.rules, fit.shopOps],
 	},
+	'capital-one': {
+		company: "Capital One",
+		role: "Intern, Full Stack Software Engineer - Team Sprout - Summer 2027",
+		roles: ["fullstack","backend"],
+		pinned: ["cherry-blossom","shopify-visual-search","used-car-deal-finder","shopify-infra-security"],
+		why: [fit.product, fit.shop, fit.infra],
+	},
+	'capital-one-backend-customer': {
+		company: "Capital One",
+		role: "Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
+		roles: ["backend","platform"],
+		pinned: ["used-car-deal-finder","shopify-infra-security","shopify-visual-search","cherry-blossom"],
+		why: [fit.infra, fit.lean, fit.shop],
+	},
+	'capital-one-full-stack': {
+		company: "Capital One",
+		role: "Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
+		roles: ["fullstack","frontend"],
+		pinned: ["shopify-visual-search","cherry-blossom","scale-ai","ia-financial"],
+		why: [fit.product, fit.shop, fit.lean],
+	},
+	'capital-one-full-stack-2': {
+		company: "Capital One",
+		role: "Intern, Full Stack Software Engineer - Team Pickle - Summer 2027",
+		roles: ["fullstack","backend"],
+		pinned: ["shopify-visual-search","cherry-blossom","shopify-infra-security","ia-financial"],
+		why: [fit.product, fit.shop, fit.infra],
+	},
+	'capital-one-full-stack-3': {
+		company: "Capital One",
+		role: "Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027",
+		roles: ["fullstack","backend"],
+		pinned: ["shopify-visual-search","used-car-deal-finder","cherry-blossom","shopify-infra-security"],
+		why: [fit.shop, fit.lean, fit.product],
+	},
+	'capital-one-backend-backtothecredit': {
+		company: "Capital One",
+		role: "Intern, Backend Software Engineer - Team BackToTheCRedit - Summer 2027",
+		roles: ["backend","platform"],
+		pinned: ["shopify-visual-search","shopify-infra-security","ia-financial","cherry-blossom"],
+		why: [fit.shop, fit.infra, fit.payroll],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 
