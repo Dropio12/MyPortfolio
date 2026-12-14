@@ -6347,4 +6347,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'intact-developpeur-ia': {
+		short: "AI Developer",
+		questions: ["How does he take an AI prototype to production?","How does he monitor AI systems once they ship?"],
+		matches: [
+			{
+				asked: "transformant des idées prometteuses en systèmes d’intelligence artificielle fiables, évolutifs et utilisés au quotidien",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, and built 50+ alerts and 9 Grafana dashboards with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Rédiger des tests unitaires, effectuer des vérifications de sécurité, produire une documentation claire et participer aux révisions du code.",
+				did: "At Scale AI he reviewed AI-written code in 4 languages (Python, JavaScript/React, Java, C++), catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Une aptitude à traduire les besoins d’affaires en solutions technologiques concrètes.",
+				did: "Wrote the Python form-reading and filling code (FastAPI, asyncio) for an immigration-form app used by 10+ law firms: 10,000+ documents processed, about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
 }
