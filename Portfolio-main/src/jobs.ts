@@ -6830,4 +6830,109 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'adobe-design-engineer-intern': {
+		short: "Design Engineer Intern",
+		questions: ["What design tools has he built?","How does he use AI coding tools?"],
+		matches: [
+			{
+				asked: "Build and improve web interfaces, reusable components, and features for our design tools.",
+				did: "He built Cherry Blossom on React, Next.js and TypeScript: a circuit-board design tool where an AI agent designs boards from plain English, with 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Collaborate with designers to understand user needs and turn them into working software.",
+				did: "At Shopify he built Shop App's photo search with another intern, PMs, designers and help from 10 experienced engineers, taking it from his hackathon win to 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Explore AI-assisted development tools, review their output, and share what you learn.",
+				did: "At Scale AI he reviewed AI-written code in 4 languages, including JavaScript/React, catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+		],
+	},
+	'waymo-ml-intern': {
+		short: "ML Engineer Intern",
+		questions: ["Which models has he trained or post-trained himself?","How does he check a model change against a baseline?"],
+		matches: [
+			{
+				asked: "Post-train ML models.",
+				did: "Built AgentGym, where self-hosted models train with DPO on relabeled agent runs; task success rose 38% over the base agent, measured on 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Build or refine data curation, labeling needed to support scalable ML training.",
+				did: "At Scale AI he built 200+ coding tasks as AI training data, writing the problems and ranking the answers AI models gave.",
+				item: "scale-ai",
+			},
+			{
+				asked: "multimodal foundation models (VLMs)",
+				did: "In Shop App's photo search, a self-hosted LLM looks at each photo and writes 7 search queries, next to image embeddings and vector search over 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'rbc-qts-dev-mtl': {
+		short: "QTS Software Developer",
+		questions: ["Has he worked on finance or trading systems?","How does he handle releases and production incidents?"],
+		matches: [
+			{
+				asked: "Release and incident management of applications.",
+				did: "At Shopify he and another intern shipped photo search behind feature flags with an A/B test, rolling it out step by step to 20M+ Shop App users, and he built 50+ alerts with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Create designs, develop, code, and perform code reviews and testing of applications, as per Software Development Life Cycle (SDLC) best practices.",
+				did: "At Scale AI he reviewed AI-written code in 4 languages (Python, JavaScript/React, Java and C++), flagging bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Experience developing applications within a UNIX/Linux or Windows based environment.",
+				did: "On Shopify's Infrastructure Security team he worked in Linux and Bash every day, writing scripts and using kubectl to get into Kubernetes pods, and cut internal request latency 10x by moving services to gRPC.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	'smartsheet-pm-intern': {
+		short: "Product Management Intern",
+		questions: ["How does he work with customers to define a product?","How has he used AI tools to build prototypes?"],
+		matches: [
+			{
+				asked: "Hands-on experience gathering customer or user feedback, through interviews, surveys or projects.",
+				did: "He scoped a building-code agent with an architecture firm in a design doc, visited their office to see how the architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Real experience using AI tools such as Claude, ChatGPT, or Gemini beyond summaries and lookups (including examples of steering results)",
+				did: "At Shopify he ran a team of AI agents that tested approaches overnight in a sandbox, which hit photo search's under-3-second target in 1 week instead of the expected 3.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Create example scenarios and a scoring approach to evaluate the agent's quality and trustworthiness.",
+				did: "At Scale AI he wrote coding problems and ranked the answers AI models gave to them, authoring 200+ AI training tasks.",
+				item: "scale-ai",
+			},
+		],
+	},
+	'silna-ai-deployment-analyst': {
+		short: "AI Deployment Analyst",
+		questions: ["How did he build the immigration form workflow?","What phone agents has he deployed?"],
+		matches: [
+			{
+				asked: "the end-to-end deployment of browser and phone agents",
+				did: "Built a voice AI agent for a hotel's front desk with Whisper and Twilio; it has handled 1,000+ guest calls, about 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Develop, test, and refine AI deployments that extract structured information",
+				did: "Built a document workflow that reads and fills immigration forms for 10+ law firms: 10,000+ documents processed, saving about 8 hours per client.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Interest in natural language processing concepts, AI/ML, or OCR technologies (coursework or internship experience counts!).",
+				did: "He built Translator-AI in Python: Tesseract OCR reads the words in a photo, and a scikit-learn model detects the language before it is translated.",
+				item: "translator-ai",
+			},
+		],
+	},
 }

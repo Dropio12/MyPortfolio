@@ -2955,6 +2955,41 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["shopify-visual-search","architecture-rag-agent","law-firm-workflow","cherry-blossom"],
 		why: [fit.shop, fit.clients, fit.shopOps],
 	},
+	'adobe-design-engineer-intern': {
+		company: "Adobe",
+		role: "2027 Intern - Design Engineer",
+		roles: ["frontend","fullstack"],
+		pinned: ["cherry-blossom","shopify-visual-search","scale-ai","adobe-ambassador"],
+		why: [fit.product, fit.shop, fit.review],
+	},
+	'waymo-ml-intern': {
+		company: "Waymo",
+		role: "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+		roles: ["ai"],
+		pinned: ["agentgym","shopify-visual-search","neurovision","scale-ai"],
+		why: [fit.agents, fit.shopSpeed, fit.redpanda],
+	},
+	'rbc-qts-dev-mtl': {
+		company: "Royal Bank of Canada (RBC)",
+		role: "2027 Summer Capital Markets QTS, Software Developer (Montreal)",
+		roles: ["backend","fullstack"],
+		pinned: ["shopify-visual-search","scale-ai","shopify-infra-security","ia-financial"],
+		why: [fit.payroll, fit.review, fit.shopOps],
+	},
+	'smartsheet-pm-intern': {
+		company: "Smartsheet",
+		role: "Product Management Internship - vsActual Team",
+		roles: ["ai","fde"],
+		pinned: ["shopify-visual-search","architecture-rag-agent","hotel-jaro-voice","cherry-blossom"],
+		why: [fit.clients, fit.shop, fit.agents],
+	},
+	'silna-ai-deployment-analyst': {
+		company: "Silna Health",
+		role: "AI Deployment Analyst",
+		roles: ["ai","fde"],
+		pinned: ["law-firm-workflow","hotel-jaro-voice","translator-ai","shopify-visual-search"],
+		why: [fit.law, fit.voice, fit.clients],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 
