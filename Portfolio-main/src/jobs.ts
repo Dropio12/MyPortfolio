@@ -6284,4 +6284,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'coinbase-fde-intern-hr-tech': {
+		short: "Forward Deployed Engineer Intern",
+		questions: ["How did he scope projects with non-technical clients?","How does he check AI output before people rely on it?"],
+		matches: [
+			{
+				asked: "Build custom applications, integrations, and AI-powered workflows that automate manual HR processes",
+				did: "Built an AI workflow that reads and fills immigration forms, with law firm staff reviewing the answers; 10+ law firms use it, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Partner directly with internal customers to understand their needs, map user journeys, and prioritize your roadmap based on expected impact.",
+				did: "Scoped an AI agent with an architecture firm in a design doc, visited their office to see how the architects work, and iterated with them over a week; it checks designs against the building code in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "using evidence like time saved, error reduction, and adoption rates",
+				did: "At iA Financial Group he cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+		],
+	},
 }
