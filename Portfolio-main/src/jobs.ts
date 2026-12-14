@@ -6305,4 +6305,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	gridware: {
+		short: "Data Platform Engineer",
+		questions: ["Has he run services on call in production?","What data pipelines has he built?"],
+		matches: [
+			{
+				asked: "Own what you ship in production: dashboards, alerts, your turn in the team's on-call rotation, and fixing the root cause after an incident.",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "You've built services or data pipelines, run them in production, and debugged them when they broke.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Own the CI/CD and infrastructure-as-code for your services.",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	mirage: {
+		short: "iOS Software Engineer",
+		questions: ["How did he build Shop App's photo search on iOS?","Has he worked with video or audio?"],
+		matches: [
+			{
+				asked: "A track record of shipping high‑impact, native mobile products in production",
+				did: "At Shopify he worked in Swift and Kotlin on Shop App's photo search, which shipped on iOS and Android to 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Instrument, A/B, and iterate rapidly with production data",
+				did: "He and another intern shipped Shop App's photo search in 6 weeks behind feature flags with an A/B test, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Strong understanding of computer science fundamentals (algorithms and data structures).",
+				did: "He ranked in the top 600 on the Putnam, on Laval's team in 2024 and 2025.",
+				item: "scale-ai",
+			},
+		],
+	},
 }
