@@ -6935,4 +6935,214 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'ebay-depop-backend': {
+		short: "Backend Engineer",
+		questions: ["What backend services has he built in TypeScript?","How does he check code written by AI tools?"],
+		matches: [
+			{
+				asked: "Build and evolve reliable backend services and APIs, primarily using TypeScript",
+				did: "Wrote Cherry Blossom's backend logic in TypeScript on Convex and designed its data schema; it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Hands-on experience using AI coding tools, with the ability to evaluate their output.",
+				did: "At Scale AI he reviewed AI-written code in 4 languages (Python, JavaScript/React, Java, C++), catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Solid testing practices and experience with CI/CD and production monitoring.",
+				did: "At Shopify he built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'profound-fde': {
+		short: "Forward Deployed Engineer",
+		questions: ["How does he work with clients day to day?","What has he built in TypeScript and React?"],
+		matches: [
+			{
+				asked: "Write production-quality code in TypeScript, Python, and Next.js for client-specific features",
+				did: "Wrote Cherry Blossom's backend logic in TypeScript on Convex and designed its data schema; it has 2,000+ monthly users, including people at Tesla, Microsoft, LEGO and Plaid.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Join client calls to understand requirements and translate them into technical solutions",
+				did: "Scoped an architecture firm's project with them in a design doc and visited their office to see how the architects work, then built an agent that checks designs against the building code in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Develop automation workflows connecting AI insights to business processes",
+				did: "Built an AI workflow that reads and fills immigration forms for 10+ law firms, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
+	'lyft-swe-intern-backend-toronto': {
+		short: "Backend Intern",
+		questions: ["What back-end systems has he built?","How does he test and ship his code?"],
+		matches: [
+			{
+				asked: "Experience solving real-time technology problems",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, searching 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Contributions to open source projects",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Experience working with databases",
+				did: "Designed Cherry Blossom's data schema and wrote its backend logic in TypeScript on Convex; 10,000+ boards have been built with it.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	'lyft-swe-intern-fullstack-toronto': {
+		short: "Fullstack Intern",
+		questions: ["What front-end work has he done with React?","How does he test and ship his code?"],
+		matches: [
+			{
+				asked: "Experience working with leading JavaScript frameworks, like React",
+				did: "Builds Cherry Blossom in TypeScript and React: an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Experience with mobile development",
+				did: "Co-built Shop App's photo search, which shipped on iOS and Android to 20M+ users, using Swift, Kotlin, React and TypeScript.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Contributions to open source projects",
+				did: "Got a security-feature pull request merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	'profound-agent-engineer': {
+		short: "Agent Engineer",
+		questions: ["How does he scope an agent with a client?","What agents has he deployed for customers?"],
+		matches: [
+			{
+				asked: "Translate ambiguous customer needs into concrete, agent-based use cases that deliver measurable business impact",
+				did: "Scoped a building-code agent with an architecture firm in a design doc, visited their office to see how the architects work, then built it with RAG to answer in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "connecting nodes, APIs, data sources, and outputs",
+				did: "Built a workflow that reads official PDF forms, has Google Gemini explain each field, and fills the forms with Puppeteer; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Hands-on experimentation with AI tools, agents, or automation systems",
+				did: "Built AgentGym, a self-improving agent framework; measured on 24,000 traces, task success rose 38% over the base agent.",
+				item: "agentgym",
+			},
+		],
+	},
+	'mirego-product-owner': {
+		short: "Product Owner",
+		questions: ["How does he work with clients to understand their needs?","Has he taken a product from idea to launch?"],
+		matches: [
+			{
+				asked: "Experience in an agency or consulting environment",
+				did: "He built AI tools end to end for 4 business clients, including a workflow that reads and fills immigration forms for 10+ law firms, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "You build trusted relationships with clients and maintain consistent, transparent communication to understand their needs.",
+				did: "He scoped a building-code agent with an architecture firm in a design doc, visited their office to see how the architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "plan the milestones that will bring it to life: beta, user testing, and soft launch.",
+				did: "He and another intern wrote the design docs for Shop App's photo search, then shipped it in 6 weeks behind feature flags with an A/B test, rolling it out step by step.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'ebay-pm-agentic': {
+		short: "Agentic Experience Product Manager",
+		questions: ["How did he take photo search from a hackathon win to 20M+ users?","How does he use AI tools to prototype and test ideas fast?"],
+		matches: [
+			{
+				asked: "experiences that go beyond keywords and traditional search",
+				did: "With another intern, PMs and designers, he took Shop App's photo search (snap a photo, see similar products) from his hackathon win to 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "demonstrated experience building and shipping customer-facing products",
+				did: "He built Cherry Blossom, an AI agent that designs circuit boards from plain English, now with 2,000+ monthly users, including people at Tesla, Microsoft, LEGO and Plaid.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Get products in front of customers early and iterate",
+				did: "He scoped a building-code agent with an architecture firm in a design doc, visited their office to see how the architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+		],
+	},
+	'moovai-ai-security-dev': {
+		short: "AI Integration and Security",
+		questions: ["What security work did he do at Shopify?","How does he monitor AI agents once they ship?"],
+		matches: [
+			{
+				asked: "Nous recherchons des collègues polyvalents, passionnés par l'IA, le développement logiciel et la sécurité",
+				did: "On Shopify's Infrastructure Security team he fixed a Google Cloud firewall misconfiguration affecting 75+ resources and got a security-feature PR merged into Redpanda's open-source C++ code.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Développer les intégrations et les automatisations (scripts, API) qui relient ces outils aux systèmes existants",
+				did: "Built a voice AI agent for a hotel's front desk on Whisper, Twilio, AWS and Redis; it has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Vous comprenez le fonctionnement des systèmes agentiques : appels d'outils, connecteurs, identités et permissions des agents.",
+				did: "Built AgentGym's proxy, which logs every step of every agent run, and raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
+	'cgi-ai-dev-aws': {
+		short: "AI Developer",
+		questions: ["How does he build RAG agents for clients?","How does he check AI output before it reaches users?"],
+		matches: [
+			{
+				asked: "Bonne compréhension des grands modèles de langage, des architectures RAG et de l’orchestration d’agents.",
+				did: "Built an AI agent that uses RAG over tens of thousands of building-code rules and answers an architect's question in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Expérience en développement avec Python et en intégration d’API.",
+				did: "Wrote the Python form-reading and filling code, with FastAPI and asyncio for the services, for an immigration-form app used by 10+ law firms, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Évaluer le comportement des solutions et contribuer à la gestion des risques liés aux hallucinations, à la sécurité et à la conformité.",
+				did: "Cherry Blossom checks every AI edit with a verification step before a board goes to manufacturing, and 94% of its boards work on the first manufacturing run.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	'moovai-agentic-ai-dev': {
+		short: "Agentic AI Developer",
+		questions: ["How does he turn a client's process into an AI agent?","How does he measure whether an agent works?"],
+		matches: [
+			{
+				asked: "Avant de confier un processus à un agent, tu vas voir les personnes qui l’exécutent au quotidien.",
+				did: "For an architecture firm's building-code agent, he scoped the work with them in a design doc, visited their office to see how the architects work, and iterated with them over a week; it answers in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Bonne compréhension des systèmes agentiques : appels d’outils, orchestration multi-agents, gestion du contexte, RAG.",
+				did: "Built the agent harness of Sakura, Cherry Blossom's AI agent, with LangChain and CrewAI and a research step using vector search and GraphRAG; Cherry Blossom has 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Approche structurée de l’évaluation : tu mesures la qualité plutôt que de la juger à l’œil.",
+				did: "Measured AgentGym, his self-improving agent framework, against the base agent without the loop: task success rose 38%, measured on 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
 }
