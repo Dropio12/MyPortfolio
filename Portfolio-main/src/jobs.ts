@@ -7313,4 +7313,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'radical-health': {
+		short: "Software Engineer",
+		questions: ["How did he build the law-firm workflow?","What did he build at Cherry Blossom?"],
+		matches: [
+			{
+				asked: "Full-stack. React/TypeScript and Python, comfortable owning a system from design to production.",
+				did: "Built whole products in TypeScript and React: Cherry Blossom, an AI agent that designs circuit boards from plain English, has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "The integrations behind care, like health record processing, claims, and billing.",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "wants to own systems end to end",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, with help from 10 experienced engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
