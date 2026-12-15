@@ -3158,6 +3158,13 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["cherry-blossom","architecture-rag-agent","shopify-infra-security","agentgym"],
 		why: [fit.product, fit.rules, fit.infra],
 	},
+	cohere: {
+		company: "Cohere",
+		role: "FDE Product Infra - Reliability",
+		roles: ["platform","fde"],
+		pinned: ["shopify-visual-search","shopify-infra-security","hotel-jaro-voice","cherry-blossom"],
+		why: [fit.shopOps, fit.infra, fit.shop],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 

@@ -7439,4 +7439,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	cohere: {
+		short: "FDE Reliability Engineer",
+		questions: ["Has he built dashboards and alerts for on-call engineers?","Has he worked directly with customers?"],
+		matches: [
+			{
+				asked: "Built observability with Prometheus, Grafana, OpenTelemetry or similar, and alerts teams trust.",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals at Shopify, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Improved performance and stability across a stack, from application code to Kubernetes resource configuration.",
+				did: "Cut internal request latency 10x at Shopify by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Written software in Python or Go.",
+				did: "Rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers, with 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
 }
