@@ -7229,4 +7229,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	robinhood: {
+		short: "Backend Engineer",
+		questions: ["What backend services has he built in Go or Python?","Has he worked with Kafka or Redpanda in production?"],
+		matches: [
+			{
+				asked: "Proficiency in Go or Python.",
+				did: "Rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers, and it has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+			{
+				asked: "Hands-on experience with Kafka or similar data streaming technologies.",
+				did: "On Shopify's Infrastructure Security team he got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Design, build, test, and deploy scalable backend services and systems with a strong emphasis on long-term maintainability.",
+				did: "Built Shop App's photo search over 55M+ images in under 3 seconds, and took it to 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	bioagilytix: {
+		short: "AI Engineer",
+		questions: ["Has he built RAG over documents?","How has he measured whether an AI workflow works?"],
+		matches: [
+			{
+				asked: "Demonstrated experience building AI applications using large language model APIs",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, matching each photo across 55M+ images in under 3 seconds, with a self-hosted LLM.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "document processing, retrieval-augmented generation, enterprise integrations, or workflow automation platforms",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Develop software tests and AI evaluations, investigate failures, and implement error handling and monitoring",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
 }
