@@ -7292,4 +7292,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'google-research-engineer-polaris': {
+		short: "Polaris Research Engineer",
+		questions: ["How does he use AI coding agents?","What coding tasks did he write at Scale AI?"],
+		matches: [
+			{
+				asked: "design tasks that test Gemini’s ability to complete software engineering work",
+				did: "Built 200+ coding tasks as AI training data at Scale AI: wrote coding problems and ranked the answers AI models gave to them.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Experience using AI coding agents",
+				did: "Ran a team of AI agents that tested approaches overnight in a sandbox, which hit Shop App photo search's under-3-second target in 1 week instead of the expected 3.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Evaluate weaknesses of our latest AI models, and develop data and pipelines for improving Gemini",
+				did: "Built AgentGym, which logs every step of an agent's runs and turns its failures into training data; task success rose 38% over the base agent, measured on 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
 }
