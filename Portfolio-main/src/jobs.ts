@@ -7145,4 +7145,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	capgemini: {
+		short: "Junior AI-Native Engineer",
+		questions: ["How does he use AI coding assistants?","Has he built RAG over documents?"],
+		matches: [
+			{
+				asked: "Build REST APIs, user-interface components, and database functionality",
+				did: "Built a TypeScript backend on Convex with a React front end for Cherry Blossom, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Support AI-enabled features using LLM APIs, prompts, structured outputs, RAG, embeddings, or basic agentic patterns",
+				did: "Built an AI agent that uses RAG over tens of thousands of building-code rules and answers an architect's question in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Use AI coding assistants to understand code, explore solutions, create tests, debug, refactor, and document work",
+				did: "At Scale AI he built 200+ coding tasks as AI training data and reviewed AI-written code in 4 languages.",
+				item: "scale-ai",
+			},
+		],
+	},
 }
