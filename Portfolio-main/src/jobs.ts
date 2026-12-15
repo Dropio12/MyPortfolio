@@ -7271,4 +7271,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'snap-swe-intern': {
+		short: "Software Engineer Intern",
+		questions: ["Has he built native iOS or Android apps?","What databases has he designed or worked with?"],
+		matches: [
+			{
+				asked: "Experience with mobile apps and/or databases",
+				did: "At Shopify he worked in Swift and Kotlin on Shop App's photo search, which shipped on iOS and Android to 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Develop highly performant code to impact Snap’s products and technology",
+				did: "At Shopify he cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Internship or academic experience working on challenging and innovative computer science projects",
+				did: "He wrote Cherry Blossom's backend logic in TypeScript on Convex and designed its data schema; the AI agent designs circuit boards from plain English for 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+		],
+	},
 }
