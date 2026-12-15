@@ -4458,7 +4458,7 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 		],
 	},
 	'rbc-montreal': {
-		short: "Software Developer Co-op",
+		short: "Technology & Operations Software Developer",
 		questions: ["What has he shipped on iOS and Android?","How does he test his code?"],
 		matches: [
 			{
