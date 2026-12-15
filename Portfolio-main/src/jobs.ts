@@ -7334,4 +7334,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	alpacahealth: {
+		short: "Founding Design Engineer",
+		questions: ["What has he built in React and TypeScript?","How does he use AI tools when building?"],
+		matches: [
+			{
+				asked: "fluent in React, TypeScript, and modern front-end tooling",
+				did: "He builds whole products in TypeScript and React: Cherry Blossom, an AI agent that designs circuit boards from plain English, has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Own the 0→1 build of our parent-facing portal, from concept to live product, designing and implementing it end to end",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "You are fluent with modern AI tools and use them as a force multiplier across both design and engineering",
+				did: "Used Claude Code while building Shop App's photo search, which reached 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
