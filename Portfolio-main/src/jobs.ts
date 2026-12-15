@@ -7376,4 +7376,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'silna-health': {
+		short: "Applied AI Engineer",
+		questions: ["What voice agents has he built?","How did he measure AgentGym's results?"],
+		matches: [
+			{
+				asked: "Agents that make phone calls.",
+				did: "Built a voice AI agent for Hotel Jaro's front desk that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Backend experience.",
+				did: "At Shopify he cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Agents that work the web.",
+				did: "AgentGym, his self-improving agent framework, raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
+	'metropolitan-transportation-': {
+		short: "Open Data Engineer Intern",
+		questions: ["How did he automate payroll processing?","Has he built dashboards from live data?"],
+		matches: [
+			{
+				asked: "Write Python code to support and improve open data pipelines and data infrastructure projects",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline at iA Financial Group.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Create data visualizations pulling data from the open data API",
+				did: "Turned 300+ telemetry signals into 9 Grafana dashboards and 50+ alerts, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Creating data pipelines to ensure automated refreshes of data",
+				did: "Built a PyTorch pipeline that processes 20,000+ neural response signals per second.",
+				item: "neurovision",
+			},
+		],
+	},
 }
