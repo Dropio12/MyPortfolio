@@ -7355,4 +7355,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'mackenzie-investments': {
+		short: "AI Fixed Income Intern",
+		questions: ["Has he built AI agents that people use?","Has he worked with SQL or Postgres?"],
+		matches: [
+			{
+				asked: "Have built AI systems, agents or automations, and can show them",
+				did: "AgentGym, his self-improving agent framework, raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Build Python services and data pipelines using AI coding tools such as Claude Code",
+				did: "At iA Financial Group he cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Take a business problem apart and turn it into an AI use case or an agent that does the job",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
 }
