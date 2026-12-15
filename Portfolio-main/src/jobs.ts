@@ -7418,4 +7418,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'accenture-ai-native': {
+		short: "AI Native Engineer",
+		questions: ["How does he use Claude Code and Codex in daily work?","What did he build with RAG and agents?"],
+		matches: [
+			{
+				asked: "Develop API-driven and platform-based solutions across front-end and back-end using your primary language (Python, Java, or TypeScript)",
+				did: "At Shopify he cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Demonstrated hands-on experience with Claude or comparable AI platforms (e.g., OpenAI/Codex)",
+				did: "Cherry Blossom's AI agent uses Claude models via the Anthropic API and has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Exposure to agentic AI concepts, including orchestration frameworks (LangChain, LangGraph), RAG ipelines, or AI system integration",
+				did: "He built an AI agent that checks building designs against the building code, using RAG over tens of thousands of rules and answering in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+		],
+	},
 }
