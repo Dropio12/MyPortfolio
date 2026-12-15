@@ -3067,6 +3067,27 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["cherry-blossom","shopify-visual-search","architecture-rag-agent","scale-ai"],
 		why: [fit.product, fit.review, fit.rules],
 	},
+	databricks: {
+		company: "Databricks",
+		role: "Forward Deployed Engineer- Montreal, CA",
+		roles: ["fde","ai"],
+		pinned: ["law-firm-workflow","hotel-jaro-voice","architecture-rag-agent","shopify-visual-search"],
+		why: [fit.clients, fit.law, fit.shop],
+	},
+	'databricks-forward-deployed': {
+		company: "Databricks",
+		role: "Forward Deployed Engineer- Toronto, CA",
+		roles: ["fde","ai"],
+		pinned: ["hotel-jaro-voice","law-firm-workflow","shopify-visual-search","cherry-blossom"],
+		why: [fit.clients, fit.law, fit.shop],
+	},
+	alpaca: {
+		company: "Alpaca",
+		role: "Product Manager, Detection and Surveillance",
+		roles: ["ai","fde"],
+		pinned: ["shopify-visual-search","law-firm-workflow","cherry-blossom","ia-financial"],
+		why: [fit.shop, fit.law, fit.payroll],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 

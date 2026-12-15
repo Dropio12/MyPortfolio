@@ -7166,4 +7166,67 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	databricks: {
+		short: "Forward Deployed Engineer",
+		questions: ["What has he built directly for customers?","Has he worked with data pipelines and RAG?"],
+		matches: [
+			{
+				asked: "Lead technical customer engagements by writing and shipping production-grade code, building reference architectures, and developing custom applications, data pipelines, and ML/AI integrations.",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Proven experience architecting, building, and operating production systems that combine data, AI, and applications—with a focus on reliability, security, and scale.",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, matching each photo across 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Embed directly with customer teams—working alongside stakeholders from software engineers to executives—to deeply understand technical bottlenecks and deliver high-impact solutions.",
+				did: "Built a voice AI agent for Hotel Jaro's front desk that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+		],
+	},
+	'databricks-forward-deployed': {
+		short: "Forward Deployed Engineer",
+		questions: ["What has he built directly for customers?","How does he ship AI systems to production?"],
+		matches: [
+			{
+				asked: "Lead technical customer engagements by writing and shipping production-grade code, building reference architectures, and developing custom applications, data pipelines, and ML/AI integrations.",
+				did: "Built AI tools end to end for 4 business clients, including a document workflow used by 10+ immigration law firms with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Proven experience architecting, building, and operating production systems that combine data, AI, and applications",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, matching each photo across 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Embed directly with customer teams",
+				did: "Built a voice AI agent for Hotel Jaro's front desk that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+		],
+	},
+	alpaca: {
+		short: "Product Manager",
+		questions: ["Has he worked with product managers and designers?","How did he roll out photo search safely?"],
+		matches: [
+			{
+				asked: "ship under hard deadlines and incident pressure",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "stop bad activity, not only report it after the fact",
+				did: "Cherry Blossom's agent has a verification step that checks every AI edit before a board goes to manufacturing, and it has 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "deliver case management experiences that investigators can rely on day to day",
+				did: "He built an AI document workflow used by 10+ immigration law firms, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
 }
