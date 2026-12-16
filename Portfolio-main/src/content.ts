@@ -3165,6 +3165,27 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["shopify-visual-search","shopify-infra-security","hotel-jaro-voice","cherry-blossom"],
 		why: [fit.shopOps, fit.infra, fit.shop],
 	},
+	impiricus: {
+		company: "Impiricus",
+		role: "Software Engineer",
+		roles: ["fullstack","backend"],
+		pinned: ["cherry-blossom","shopify-visual-search","ia-financial","law-firm-workflow"],
+		why: [fit.product, fit.shop, fit.payroll],
+	},
+	'cohere-forward-deployed': {
+		company: "Cohere",
+		role: "Forward Deployed Engineer - Product Infra - Performance",
+		roles: ["fde","platform"],
+		pinned: ["shopify-infra-security","shopify-visual-search","cherry-blossom","scale-ai"],
+		why: [fit.infra, fit.shopOps, fit.shopSpeed],
+	},
+	roblox: {
+		company: "Roblox",
+		role: "[2027] Software Engineer, Rendering - Early Career",
+		roles: ["backend","platform"],
+		pinned: ["shopify-infra-security","flighto","shopify-visual-search","neurovision"],
+		why: [fit.redpanda, fit.shopSpeed, fit.infra],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 

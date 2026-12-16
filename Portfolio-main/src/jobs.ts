@@ -7460,4 +7460,67 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	impiricus: {
+		short: "Full Stack Software Engineer",
+		questions: ["What has he shipped to real users?","Has he built full-stack features with a database?"],
+		matches: [
+			{
+				asked: "Design, implement, and maintain frontend and backend features, APIs, and services that support our products.",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with a TypeScript and React product and a Convex backend: 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Work with relational databases such as PostgreSQL to model data, write queries, and support data integrity and performance.",
+				did: "Found a critical privacy flaw in a database review at iA Financial Group and helped fix it, protecting 10,000+ clients' data.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Exposure to AI development tools, LLMs, or AI-driven features is a plus.",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, using image embeddings, vector search and a self-hosted LLM over 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'cohere-forward-deployed': {
+		short: "Forward Deployed Engineer",
+		questions: ["How did he cut request latency 10x?","What did he monitor at Shopify?"],
+		matches: [
+			{
+				asked: "Expand performance and latency monitoring, from time to first token to tail latency.",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Improved performance across a stack, from application code to Kubernetes resource configuration.",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Worked with product teams whose goals were not identical to yours",
+				did: "Built Shop App's photo search with another intern, PMs, designers and help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	roblox: {
+		short: "Rendering Engineer",
+		questions: ["Has he written production C++?","Has he worked on GPU or performance-sensitive code?"],
+		matches: [
+			{
+				asked: "Highly proficient in modern C++.",
+				did: "Got a security-feature PR merged into Redpanda’s open-source C++ code, unblocking Shopify’s data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Improve the performance, memory usage, and stability of our graphics pipeline across all platforms, including desktop, mobile, console, and VR.",
+				did: "Built photo search over 55M+ images in under 3 seconds at Shopify, with image embeddings, vector search and a self-hosted LLM.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Design, code, and test innovative features for our core rendering engine, navigating the full development lifecycle from initial design to production deployment.",
+				did: "Wrote FlightO in C++17: an exact search that picks the visit order and the dates for the cheapest flights through several cities.",
+				item: "flighto",
+			},
+		],
+	},
 }
