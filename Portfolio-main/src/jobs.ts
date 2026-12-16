@@ -7670,4 +7670,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'liquid-ai': {
+		short: "Vision Pre-Training Data",
+		questions: ["How did he measure AgentGym against a baseline?","What did he build for the 55M+ image search?"],
+		matches: [
+			{
+				asked: "You've worked with visual datasets or helped train or evaluate a vision model.",
+				did: "Built photo search across 55M+ images in under 3 seconds with image embeddings, vector search and a self-hosted LLM writing 7 search queries per photo.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Hands-on experience with large-scale training data.",
+				did: "Built 200+ coding tasks as AI training data at Scale AI: wrote problems and ranked model answers.",
+				item: "scale-ai",
+			},
+			{
+				asked: "choose a fair baseline, and design a test to isolate its effect",
+				did: "AgentGym, his self-improving agent framework, raised task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
+	'collaborative-robotics': {
+		short: "AI Research Engineer Intern",
+		questions: ["How does AgentGym measure agents?","What robotics hardware work has he done?"],
+		matches: [
+			{
+				asked: "Experience training ML models in Pytorch, Jax, or similar.",
+				did: "Built NeuroVision, a multimodal PyTorch pipeline that processes 20,000+ neural response signals per second.",
+				item: "neurovision",
+			},
+			{
+				asked: "Experience with implementation of ML research models and methods.",
+				did: "Built AgentGym, a self-improving agent framework on Hindsight Experience Replay and DPO, raising task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Build data pipelines and obsess over data quality.",
+				did: "Built a document workflow used by 10+ immigration law firms, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
 }
