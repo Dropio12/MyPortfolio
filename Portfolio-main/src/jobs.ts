@@ -7775,4 +7775,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	't-mobile-ai-product': {
+		short: "AI Product Innovation Intern",
+		questions: ["What voice agents has he built?","How did he measure agent quality?"],
+		matches: [
+			{
+				asked: "Hands-on experience building with LLMs or generative AI tools through coursework, research, internships or personal projects",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "experience with AI agents, RAG, voice AI or AI evaluation",
+				did: "Built a voice AI agent for Hotel Jaro's front desk that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Evaluate AI assistant quality using call transcripts and session data",
+				did: "Raised AgentGym's task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
 }
