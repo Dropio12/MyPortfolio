@@ -7817,4 +7817,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	quora: {
+		short: "ML Platform New Grad",
+		questions: ["How did he serve a model in production?","Has he been on call for a live system?"],
+		matches: [
+			{
+				asked: "Participate in the team's on-call rotation, helping resolve production issues as you grow your knowledge and ownership of the platform",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals at Shopify, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Exposure to Kubernetes, Docker, or cloud technologies like AWS",
+				did: "Cut internal request latency 10x at Shopify by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Coursework or hands-on experience with ML frameworks such as PyTorch or TensorFlow",
+				did: "Built NeuroVision, a multimodal PyTorch pipeline that processes 20,000+ neural response signals per second.",
+				item: "neurovision",
+			},
+		],
+	},
+	'careers-epeconsulting': {
+		short: "Automation Engineer",
+		questions: ["Has he built automation pipelines in Python?","What infrastructure work has he done at Shopify?"],
+		matches: [
+			{
+				asked: "Strong proficiency in Python with experience building production systems",
+				did: "At iA Financial Group he cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Solid understanding of Kubernetes and container orchestration",
+				did: "At Shopify Infrastructure Security he used kubectl to get into Kubernetes pods and wrote Terraform to manage infrastructure as code.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Hands-on experience utilizing agentic software development practices",
+				did: "On Shopify's photo search he ran a team of AI agents that tested approaches overnight in a sandbox, which hit the under-3-second target in 1 week instead of the expected 3.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
