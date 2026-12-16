@@ -7586,4 +7586,88 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	granted: {
+		short: "Design Engineer",
+		questions: ["What UI has he shipped to real users?","How does he use AI tools to prototype quickly?"],
+		matches: [
+			{
+				asked: "you ship real product in modern front-end stacks (React / React Native or similar)",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with a TypeScript backend on Convex and a React front end; it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "you use AI tools to prototype and ship fast",
+				did: "At Shopify he ran a team of AI agents that tested approaches overnight in a sandbox, which hit the under-3-second target in 1 week instead of the expected 3, and shipped photo search in 6 weeks.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Make complex, AI-driven flows feel simple and trustworthy.",
+				did: "Cherry Blossom has a verification step that checks every AI edit before a board goes to manufacturing, with 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	mongodb: {
+		short: "Software Engineer, Partner Integrations",
+		questions: ["Has he built or consumed OAuth-based APIs?","How did he run services on Kubernetes at Shopify?"],
+		matches: [
+			{
+				asked: "Solid understanding of distributed systems and experience implementing APIs and services in a microservice environment, including external-facing or third-party-consumed APIs",
+				did: "At Shopify he cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Hands-on experience with modern JavaScript libraries and frameworks",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with a TypeScript backend on Convex and a React front end; it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Improve observability, reliability, and security across partner-facing systems",
+				did: "At Shopify he built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'try-picnic': {
+		short: "Backend Engineer",
+		questions: ["How did he move services to gRPC?","What did he build on Convex?"],
+		matches: [
+			{
+				asked: "Architect and implement scalable backend systems and APIs.",
+				did: "Built search over 55M+ images in under 3 seconds with image embeddings, vector search and a self-hosted LLM, and took Shop App's photo search to 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Understanding of RESTful APIs, microservices, and distributed systems",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Familiarity with relational and/or NoSQL databases (e.g., PostgreSQL, MongoDB, Redis)",
+				did: "Rebuilt payroll processing as an automated Python and C# pipeline over SQL and MongoDB data, cutting processing time 87% for 17,000+ weekly salaries.",
+				item: "ia-financial",
+			},
+		],
+	},
+	beehiiv: {
+		short: "AI Internal Tools Engineer",
+		questions: ["What AI agents has he built for real users?","Has he built tools for non-engineering teams?"],
+		matches: [
+			{
+				asked: "Shipped tools real people use every day, including LLM-powered ones: agents, MCP servers, tool calling, prompt design and evals—not just demos.",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Build and ship the most efficient tool for each job, whether that's an agent, an MCP integration, a Slack bot, an internal app or a simple script.",
+				did: "Built an AI document workflow now used by 10+ immigration law firms, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Daily fluency with coding agents (Claude Code, Codex, Cursor or similar) and opinions on where they break.",
+				did: "At Shopify he built with Claude Code and ran a team of AI agents that tested search approaches overnight, hitting the under-3-second target in 1 week instead of 3.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
