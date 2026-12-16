@@ -7880,4 +7880,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	terrapower: {
+		short: "AI Developer Intern",
+		questions: ["How did he build the building-code RAG agent?","Has he built agents that real teams use?"],
+		matches: [
+			{
+				asked: "Work directly with Natrium project staff to understand their needs, then prototype, gather feedback, and iterate.",
+				did: "Scoped a building-code agent with an architecture firm, visited their office to see how architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Experience calling an LLM API (OpenAI, Anthropic, Azure OpenAI) or building a simple chatbot or RAG project.",
+				did: "Built an AI agent that uses RAG over tens of thousands of building-code rules and answers an architect's question in under 1 second.",
+				item: "linea",
+			},
+			{
+				asked: "Interest in large language models and generative AI, with some hands-on experimentation.",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
 }
