@@ -7523,4 +7523,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'oscar-health': {
+		short: "Technical PM Intern",
+		questions: ["How did he work with PMs and designers at Shopify?","What did he build for his law-firm clients?"],
+		matches: [
+			{
+				asked: "Have communication experience working with software engineers, developers, and/or technical teams while in school or at a previous internship",
+				did: "Built Shop App's photo search with another intern, PMs, designers and help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Develop a deep understanding of customer/user needs, facilitate communication such that users understand their relative priority and what they can expect from the Tech team at Oscar.",
+				did: "Built an AI document workflow for immigration law firms: 10+ law firms use it, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Understanding of the Software Development Lifecycle (SDLC) from ideation through sunset",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
 }
