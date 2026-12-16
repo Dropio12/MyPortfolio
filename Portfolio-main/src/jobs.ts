@@ -7796,4 +7796,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'winklevoss-capital': {
+		short: "Performance Engineering Intern",
+		questions: ["Has he worked on C++ code that has to run fast?","What math background does he have?"],
+		matches: [
+			{
+				asked: "Fluency in C or C++, and the ability to read and reason about assembly",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Find the real bottlenecks. Profile how models execute and trace where time goes: memory traffic, data movement, cache behavior and instruction throughput.",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC, and built photo search over 55M+ images that answers in under 3 seconds.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Hands-on work with SIMD intrinsics (AVX-512, NEON) or hand-tuned assembly",
+				did: "Taught 1,500+ students AI tools in hands-on workshops at 10+ universities and hackathons, across his Intel and Adobe ambassador roles.",
+				item: "intel-ambassador",
+			},
+		],
+	},
 }
