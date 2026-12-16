@@ -7901,4 +7901,67 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	lyft: {
+		short: "Product Manager, Rider App",
+		questions: ["How did he take photo search from a hackathon win to 20M+ users?","What has he built that real users run every month?"],
+		matches: [
+			{
+				asked: "Has delivered technology related projects, products or features directly in either a company or as a personal project",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, built with another intern, PMs, designers and help from 10 experienced engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience with creating dashboards for the visualization of data",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience automating recurring tasks with AI",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
+	mercor: {
+		short: "Backend Software Engineer",
+		questions: ["How did he build the law-firm document workflow?","What did he do to make Shop App's photo search reliable?"],
+		matches: [
+			{
+				asked: "Own reliability and observability for workflows where a silent failure means a corrupted result, not just a 500",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Production backend experience with strong opinions about what ages well and why",
+				did: "Built Cherry Blossom's TypeScript backend on Convex, with 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Comfort working in Python on AWS with Postgres",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+		],
+	},
+	nexxen: {
+		short: "Software Engineer 2",
+		questions: ["How did he build the payroll pipeline?","What data has he processed at scale?"],
+		matches: [
+			{
+				asked: "Build and maintain high-volume, performant and scalable data pipelines and ETLs across batch and streaming systems.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Familiarity with streaming systems such as Kafka.",
+				did: "His security-feature PR was merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Practical experience with productionizing deep learning and machine learning models.",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
 }
