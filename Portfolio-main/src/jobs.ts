@@ -7733,4 +7733,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'jobgether-product-manager': {
+		short: "Detection and Surveillance PM",
+		questions: ["Has he worked with monitoring alerts and dashboards?","How did he build the law-firm workflow?"],
+		matches: [
+			{
+				asked: "Technical fluency and confidence collaborating with engineers on detection architecture, rules and signal design, and case management systems.",
+				did: "Turned 300+ telemetry signals into 9 Grafana dashboards and 50+ alerts at Shopify.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Understanding of real-time versus batch data processing pipelines and cross-asset detection platforms.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Ability to translate complex detection requirements and regulatory expectations into clear, actionable engineering specifications.",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
+	'gauntlet-product-manager': {
+		short: "Credit Product Manager",
+		questions: ["What has he built for business clients?","Has he owned a product from idea to users?"],
+		matches: [
+			{
+				asked: "Experience working closely with engineering teams to translate complex business requirements into products.",
+				did: "Scoped a building-code agent with an architecture firm, visited their office to see how architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "A pragmatic approach to product management, with an emphasis on execution and measurable outcomes.",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience building risk management, analytics or internal tooling products.",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals at Shopify, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
