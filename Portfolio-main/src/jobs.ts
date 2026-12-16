@@ -7859,4 +7859,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	superhuman: {
+		short: "ML Research Intern",
+		questions: ["How did he train agents on their own failed runs?","What did he ship at Shopify at scale?"],
+		matches: [
+			{
+				asked: "Proficiency in Python and experience with a deep learning framework such as PyTorch",
+				did: "Built AgentGym, a self-improving agent framework on Hindsight Experience Replay and DPO, that raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Regular use of AI agents for both research and software development, with experience validating generated code and experimental results",
+				did: "Built 200+ coding tasks as AI training data at Scale AI and reviewed AI-written code in 4 languages.",
+				item: "scale-ai",
+			},
+			{
+				asked: "make them practical to use at production-scale",
+				did: "Took Shop App's photo search from a hackathon win to 20M+ users, with search over 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
