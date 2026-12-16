@@ -7712,4 +7712,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	hud: {
+		short: "Research Engineer Intern",
+		questions: ["How did AgentGym measure its 38% gain?","What did he build as AI training data at Scale AI?"],
+		matches: [
+			{
+				asked: "Have hands-on experience with LLMs, agents, evals, or RL, through research, coursework, or your own projects",
+				did: "Built AgentGym, a self-improving agent framework using Hindsight Experience Replay and DPO that raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Turn real-world workflows into tasks, rubrics, and benchmarks that are realistic, gradable, and useful for RL training",
+				did: "At Scale AI he built 200+ coding tasks as AI training data, writing problems and ranking model answers.",
+				item: "scale-ai",
+			},
+			{
+				asked: "A background in competitive programming, Olympiad medaling, or unusually strong independent projects",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
 }
