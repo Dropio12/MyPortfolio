@@ -7544,4 +7544,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	openai: {
+		short: "Full-Stack Engineer, Youth Well-Being",
+		questions: ["Has he shipped a consumer product to millions of users?","What has he built with AI agents?"],
+		matches: [
+			{
+				asked: "building and shipping high-quality consumer products at scale",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Are comfortable working across the stack",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with a TypeScript backend on Convex and a React front end; it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Experience building products that handle sensitive user data or require a high degree of user trust.",
+				did: "At iA Financial he caught a critical privacy flaw in a database review and helped fix it, protecting the personal data of 10,000+ clients.",
+				item: "ia-financial",
+			},
+		],
+	},
+	'empire-state-realty-trust': {
+		short: "AI Intern",
+		questions: ["How did he build the building-code RAG agent?","How does he measure whether an AI agent works?"],
+		matches: [
+			{
+				asked: "Build and run evaluation sets to measure answer accuracy, citation quality, and hallucination rate",
+				did: "AgentGym, his self-improving agent framework, raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "retrieval-augmented generation (RAG) or AI agent development through coursework, research, or personal projects",
+				did: "Built an AI agent that uses RAG over tens of thousands of building-code rules and answers an architect's question in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Support the integration of Microsoft Copilot, Claude, ChatGPT, and other AI tools into existing systems to enhance workflow efficiency",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
 }

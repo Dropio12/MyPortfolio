@@ -3193,6 +3193,20 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["shopify-visual-search","law-firm-workflow","cherry-blossom","ia-financial"],
 		why: [fit.shop, fit.clients, fit.product],
 	},
+	openai: {
+		company: "OpenAI",
+		role: "Software Engineer, Youth Well-Being",
+		roles: ["fullstack","ai"],
+		pinned: ["shopify-visual-search","cherry-blossom","ia-financial","used-car-deal-finder"],
+		why: [fit.shop, fit.product, fit.lean],
+	},
+	'empire-state-realty-trust': {
+		company: "Empire State Realty Trust",
+		role: "AI Intern",
+		roles: ["ai","fde"],
+		pinned: ["architecture-rag-agent","agentgym","cherry-blossom","linea"],
+		why: [fit.rules, fit.agents, fit.product],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 
