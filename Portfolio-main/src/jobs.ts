@@ -8279,4 +8279,88 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	planetlabs: {
+		short: "Edge AI Intern",
+		questions: ["Has he run models on a GPU?","How did he measure AgentGym's gain?"],
+		matches: [
+			{
+				asked: "Experience with computer vision, machine learning, and deep learning-based approaches",
+				did: "Built photo search that matches each photo across 55M+ images in under 3 seconds, with image embeddings, vector search and a self-hosted LLM.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience working with Python and version control tools like Git",
+				did: "Built NeuroVision in Python and PyTorch, a multimodal pipeline that handles 20,000+ neural response signals per second.",
+				item: "neurovision",
+			},
+			{
+				asked: "Experience leading machine learning projects end-to-end from ideation, data curation, model development, validation and testing.",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
+	prophet: {
+		short: "AI Foundry Software Intern",
+		questions: ["What agents has he built and how did he measure them?","Has he built with MCP?"],
+		matches: [
+			{
+				asked: "You've built at least one tool that people used",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "You've built a web application end to end",
+				did: "Built the Used-Car Deal Finder as a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers, with 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+			{
+				asked: "A habit of measuring your own work",
+				did: "Raised AgentGym's task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
+	twitch: {
+		short: "Software Engineer I",
+		questions: ["Has he worked in Go and TypeScript?","What has he shipped to millions of users?"],
+		matches: [
+			{
+				asked: "Write and maintain code in Go, TypeScript, or other languages in our stack",
+				did: "He built the Used-Car Deal Finder (2,000+ users) at Hack the North 2026, then rebuilt it as a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers.",
+				item: "used-car-deal-finder",
+			},
+			{
+				asked: "Demonstrated ability to translate business and product requirements into technical solutions, ideally in monetization or high-traffic consumer products",
+				did: "He took Shop App's photo search from his hackathon win to 20M+ users, matching each photo across 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Proficient experience level in one or more of the following language: Go, Typescript, Ruby, Java, C++",
+				did: "He wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	'mercor-member-of': {
+		short: "Fraud Engineering MTS",
+		questions: ["How did he measure that AgentGym's agents actually improved?","How did he take Shop App's photo search into production?"],
+		matches: [
+			{
+				asked: "Strong software engineering fundamentals, strong Python and SQL, and experience building production systems at scale.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Design and deploy machine learning models and AI agents that make decisions in live detection systems.",
+				did: "Raised task success 38% over the base agent across 24,000 traces with AgentGym, his self-improving agent framework.",
+				item: "agentgym",
+			},
+			{
+				asked: "Build the evaluations and experiments that show what works, and take promising research into production.",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
