@@ -8090,4 +8090,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	cyngyn: {
+		short: "Software Engineer Autonomy",
+		questions: ["Has he worked in C++ on a team?","Is he open to relocating to Mountain View?"],
+		matches: [
+			{
+				asked: "Proficiency writing C++ in a collaborative software environment",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Proficiency in Python.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Contribute to tooling and metrics for performance validation and continuous testing frameworks.",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'mistral-ai': {
+		short: "AI Scientist, RSI",
+		questions: ["How does AgentGym learn from failed runs?","What did he train with PyTorch?"],
+		matches: [
+			{
+				asked: "Build agents and harnesses with strong research taste",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Hands-on experience with AI frameworks like PyTorch or JAX",
+				did: "Built a multimodal PyTorch pipeline that turns video and audio into 20,000+ neural response signals per second.",
+				item: "neurovision",
+			},
+			{
+				asked: "Strong engineering competence: ability to design complex software systems and transition them into production environments.",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, searching 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
