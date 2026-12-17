@@ -8069,4 +8069,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'samsung-research-america': {
+		short: "Speech Research Intern",
+		questions: ["How did AgentGym measure its 38% gain?","How does the hotel voice agent turn speech into text?"],
+		matches: [
+			{
+				asked: "Proficiency in PyTorch and a solid understanding of Transformer/Conformer architectures.",
+				did: "Built NeuroVision, a multimodal PyTorch pipeline that processes 20,000+ neural response signals per second.",
+				item: "neurovision",
+			},
+			{
+				asked: "design and test targeted training strategies (e.g., fine-tuning or freezing specific layers) to address the identified issues.",
+				did: "Built AgentGym on Hindsight Experience Replay and DPO; it raised task success 38% over the base agent across 24,000 traces, with 98% lower compute cost.",
+				item: "agentgym",
+			},
+			{
+				asked: "Basic knowledge of ASR (CTC/RNN-T, WER evaluation, etc.).",
+				did: "Built Hotel Jaro's front-desk voice agent with Whisper speech-to-text; it handled 1,000+ guest calls, 80% with no staff.",
+				item: "hotel-jaro-voice",
+			},
+		],
+	},
 }
