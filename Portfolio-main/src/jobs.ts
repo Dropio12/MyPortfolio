@@ -8006,4 +8006,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'multiply-labs': {
+		short: "Planning Software Engineer",
+		questions: ["How does FlightO pick the cheapest trip?","What has he built in C++?"],
+		matches: [
+			{
+				asked: "Solid data structures and algorithms, especially graphs and search",
+				did: "Built FlightO, which finds the cheapest flights for a trip through several cities: an exact search picks the visit order and the dates, in C++.",
+				item: "flighto",
+			},
+			{
+				asked: "Strong Python: idiomatic, well-tested code",
+				did: "Built AgentGym in Python, a self-improving agent framework that raised task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Take a well-scoped task from an open question to merged, tested code",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
 }
