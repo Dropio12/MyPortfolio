@@ -8027,4 +8027,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	apple: {
+		short: "AIML Research Resident",
+		questions: ["How did he measure AgentGym's 38% gain?","Has he trained or fine-tuned models himself?"],
+		matches: [
+			{
+				asked: "Candidates should have experience completing a moderate-sized software project",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "RL-based post-training against objectives that can't be differentiated",
+				did: "Built AgentGym, a self-improving agent framework on Hindsight Experience Replay and DPO, that raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Large Language Models / Generative AI",
+				did: "Built 200+ coding tasks as AI training data at Scale AI: wrote problems and ranked model answers.",
+				item: "scale-ai",
+			},
+		],
+	},
 }
