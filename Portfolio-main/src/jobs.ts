@@ -8195,4 +8195,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	clear: {
+		short: "Data Engineer I",
+		questions: ["How did he automate the payroll pipeline?","What monitoring has he built for production systems?"],
+		matches: [
+			{
+				asked: "Build and maintain SQL and Python pipelines that deliver reliable datasets to Snowflake.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Add automated data quality checks and monitor pipeline runs and dataset freshness.",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Debugging data issues methodically and using tests and version control to make changes safely.",
+				did: "Reviewed AI-written code in 4 languages at Scale AI, catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+		],
+	},
+	hellohera: {
+		short: "Foundations Software Engineer",
+		questions: ["How did he build the Cherry Blossom backend?","What did he do to cut latency 10x at Shopify?"],
+		matches: [
+			{
+				asked: "Proven experience designing maintainable, high-performance systems across cloud infrastructure (AWS or similar), SQL and non-SQL databases, consumer-scale APIs, and service-oriented architecture.",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "use LLMs to turn unstructured insurer responses (like letters and denials) into structured learnings",
+				did: "Built an AI document workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "shipping pragmatic foundations close to the product and real users",
+				did: "Built an AI agent that designs circuit boards from plain English: 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
 }
