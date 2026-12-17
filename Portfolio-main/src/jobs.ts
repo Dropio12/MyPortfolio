@@ -8153,4 +8153,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'gauntlet-networks': {
+		short: "Early Career Software Engineer",
+		questions: ["Has he worked on production backend services?","What has he built with LLMs and agents?"],
+		matches: [
+			{
+				asked: "Experience building AI-powered applications, agents, or LLM integrations.",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Experience developing backend services, APIs, distributed systems, or event-driven architectures.",
+				did: "At Shopify he cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Meaningful open-source contributions, hackathon projects, published research, or technically sophisticated personal projects.",
+				did: "Built the Used-Car Deal Finder, a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers, with 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
+	'robinhood-compute': {
+		short: "Compute Platform Engineer",
+		questions: ["What infrastructure work did he do at Shopify?","Has he worked with Kubernetes and Terraform?"],
+		matches: [
+			{
+				asked: "Identify performance bottlenecks in production environments and implement automated solutions to enhance platform availability.",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Experience deploying, debugging, and managing large-scale distributed systems or containerized platforms in a production environment.",
+				did: "Took Shop App's photo search to 20M+ users and built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Your work will directly help our infrastructure scale efficiently while maintaining a high standard of safety and system uptime.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline, and found a critical privacy flaw protecting 10,000+ clients' data.",
+				item: "ia-financial",
+			},
+		],
+	},
 }
