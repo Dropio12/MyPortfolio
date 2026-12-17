@@ -7964,4 +7964,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'disco-junior-ai': {
+		short: "Junior AI Product Engineer",
+		questions: ["How did he build Cherry Blossom?","How does he check what AI coding tools write?"],
+		matches: [
+			{
+				asked: "You've built something on your own that actually works",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Comfortable with JavaScript or TypeScript, Python and SQL, and working with APIs.",
+				did: "Rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers; it has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+			{
+				asked: "Turn failures you find into eval cases and automated checks.",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
+	'cohere-forward-deployed-2': {
+		short: "Forward Deployed Infra Engineer",
+		questions: ["Has he used Terraform and Kubernetes in production?","What did he ship to customers at Cherry Blossom?"],
+		matches: [
+			{
+				asked: "Run safe, repeatable upgrades across customer environments, with progressive rollouts and clear rollback paths.",
+				did: "Shipped Shop App's photo search behind feature flags with an A/B test, rolling it out to millions of users step by step while watching for problems.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Maintain the infrastructure of managed environments as code, with Terraform, Helm and GitOps.",
+				did: "At Shopify he wrote Terraform to manage infrastructure as code, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Written software in Python or Go.",
+				did: "Rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers; it has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
 }
