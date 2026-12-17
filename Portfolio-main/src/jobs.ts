@@ -8132,4 +8132,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	genentech: {
+		short: "ML Scientist",
+		questions: ["Has he trained models with reinforcement learning?","What did he measure in AgentGym?"],
+		matches: [
+			{
+				asked: "reinforcement learning",
+				did: "Raised an AI agent framework's task success 38% over the base agent across 24,000 traces, using Hindsight Experience Replay plus DPO.",
+				item: "agentgym",
+			},
+			{
+				asked: "Experience developing open-source packages preferred.",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Excellent skills in technical writing & communication",
+				did: "Taught AI tools in hands-on workshops at 10+ universities and hackathons to 1,500+ students across his Intel and Adobe ambassador roles.",
+				item: "intel-ambassador",
+			},
+		],
+	},
 }
