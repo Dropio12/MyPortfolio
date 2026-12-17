@@ -8237,4 +8237,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'triumph-labs': {
+		short: "Data Engineer",
+		questions: ["What data pipelines has he built?","Has he worked with data streaming?"],
+		matches: [
+			{
+				asked: "Building and improving software systems to support Triumph's growing data needs.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Working across teams to take complex technical problems from idea to production.",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Partnering with Data Science to help bring data-driven solutions into production.",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
+	simpleclosure: {
+		short: "Forward Deployed Engineer",
+		questions: ["What has he delivered directly to clients?","Has he built data pipelines for AI training data?"],
+		matches: [
+			{
+				asked: "you write Python and SQL",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline, and found a critical privacy flaw in a database review.",
+				item: "ia-financial",
+			},
+			{
+				asked: "forward deployed, implementation, professional services, or other customer-facing engineering role",
+				did: "Built an AI document workflow end to end for immigration law firms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "hands-on work producing training or evaluation data for models",
+				did: "Built 200+ coding tasks as AI training data, writing problems and ranking model answers.",
+				item: "scale-ai",
+			},
+		],
+	},
 }
