@@ -8048,4 +8048,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'hanover-park': {
+		short: "Product Engineer",
+		questions: ["How did he build Cherry Blossom's TypeScript backend?","Has he shipped LLM features to real users?"],
+		matches: [
+			{
+				asked: "Strong TypeScript, React, and backend engineering skills, with the ability to own complex features from database to UI",
+				did: "Built Cherry Blossom with a TypeScript backend on Convex; it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "You've shipped production LLM-powered features",
+				did: "Took Shop App's photo search, with a self-hosted LLM writing 7 search queries per photo, from his hackathon win to 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "A track record of independently shipping meaningful products quickly",
+				did: "Built the Used-Car Deal Finder at Hack the North 2026, rebuilt as a Go crawler and a Rust pricing engine on Cloudflare Workers, and it has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
 }
