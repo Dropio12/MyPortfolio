@@ -8363,4 +8363,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	workwhilejobs: {
+		short: "Backend Engineer",
+		questions: ["What has he built in Python?","Has he handled money or payroll data?"],
+		matches: [
+			{
+				asked: "Deep experience in backend development in Python, with a strong sense of how backend systems shape user-facing experiences",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Comfort working with banking, card, or payments partner APIs and the messy reality of third-party integrations",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Take the lead on key initiatives, guiding projects from design through implementation, delivery, and ongoing improvement",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
