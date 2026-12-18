@@ -8573,4 +8573,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'accenture-ai-ml': {
+		short: "AI Safety Scientist Intern",
+		questions: ["How does AgentGym find why agents fail?","What did he secure at Shopify?"],
+		matches: [
+			{
+				asked: "Build AI safety into Accenture offerings through runtime protection, AI security, agent safeguards, monitoring, and incident readiness",
+				did: "Built Cherry Blossom's verification step that checks every AI edit before a board goes to manufacturing, used by 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "build data flywheels that turn real-world interactions, failures, and adversarial signals into more secure and reliable AI agents",
+				did: "Built AgentGym, whose proxy logs every step of every run and learns from the agent's failures, raising task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "evaluate, secure, and govern real-world AI systems",
+				did: "Built 200+ coding tasks as AI training data and reviewed AI-written code in 4 languages, catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+		],
+	},
 }
