@@ -8510,4 +8510,67 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	anthropic: {
+		short: "Applied AI Associate",
+		questions: ["Has he built agents with Claude?","Has he worked directly with customers?"],
+		matches: [
+			{
+				asked: "Experience designing and building agents",
+				did: "AgentGym, his self-improving agent framework, raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Comfort presenting technical concepts and adapting communication style for different audiences",
+				did: "Taught AI tools in hands-on workshops at 10+ universities and hackathons, reaching 1,500+ students across his Intel and Adobe ambassador roles.",
+				item: "intel-ambassador",
+			},
+			{
+				asked: "Demonstrated ability to build functional applications, tools, or technical projects",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	sephora: {
+		short: "Applied AI Intern",
+		questions: ["How did he build the RAG search in Linea?","How did he measure AgentGym's 38% gain?"],
+		matches: [
+			{
+				asked: "Experience developing applications with large language models, retrieval-augmented generation, embeddings, vector databases, tool calling, or agentic frameworks.",
+				did: "Built Linea, where building-code and permit data (500K+ nodes) is searched with GraphRAG and vector search through an MCP server.",
+				item: "linea",
+			},
+			{
+				asked: "Build agentic AI solutions capable of reasoning, retrieving information, using tools, and orchestrating multi-step workflows.",
+				did: "Built an AI agent for an architecture firm that checks building designs against the building code, using RAG over tens of thousands of rules and answering in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Demonstrated experience building and evaluating machine learning or deep learning models.",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
+	'amazon-development-early': {
+		short: "Robotics Software Engineer",
+		questions: ["Has he worked on large distributed systems?","What C++ has he written?"],
+		matches: [
+			{
+				asked: "Build and maintain resilient distributed systems that are scalable, fault-tolerant, and cost-effective",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, matching each photo across 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "contributing to open-source projects",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
 }
