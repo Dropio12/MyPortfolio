@@ -8594,4 +8594,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	eulerity: {
+		short: "Forward Deployed Engineer Intern",
+		questions: ["What has he built for real clients?","How does he review AI-written code?"],
+		matches: [
+			{
+				asked: "Work directly with our clients to deploy our APIs, SDKs, and UXs into their existing architectures",
+				did: "Built AI tools end to end for 4 business clients, including a document workflow used by 10+ immigration law firms with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Build working integrations, automations, and AI agents that connect our platform to client systems and third-party APIs, and own them through to production",
+				did: "Built a voice AI agent for Hotel Jaro's front desk that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Hands-on experience with LLM APIs or AI automation workflows, and rigor about reviewing AI-generated code before you ship it",
+				did: "Built 200+ coding tasks as AI training data and reviewed AI-written code in 4 languages.",
+				item: "scale-ai",
+			},
+		],
+	},
+	'eulerity-ai-first': {
+		short: "Product Manager Intern",
+		questions: ["How has he run product work at Cherry Blossom?","How does he use AI tools to build?"],
+		matches: [
+			{
+				asked: "You've shipped something real",
+				did: "Cherry Blossom, an AI agent that designs circuit boards from plain English, has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Experience with LLMs, AI agent frameworks, or AI-assisted product development",
+				did: "AgentGym, his self-improving agent framework, raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Prototype your ideas yourself with AI tools, so the team reacts to something that runs instead of a document",
+				did: "Built the Used-Car Deal Finder at Hack the North 2026, which prices each listing against similar local ones and has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
 }
