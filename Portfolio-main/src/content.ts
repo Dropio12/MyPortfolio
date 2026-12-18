@@ -3473,6 +3473,41 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["ia-financial","shopify-visual-search","cherry-blossom","law-firm-workflow"],
 		why: [fit.payroll, fit.shop, fit.product],
 	},
+	gradial: {
+		company: "Gradial",
+		role: "Software Engineer, AI Agents",
+		roles: ["ai"],
+		pinned: ["cherry-blossom","agentgym","scale-ai","shopify-visual-search"],
+		why: [fit.agents, fit.product, fit.shop],
+	},
+	'planet-labs-radiometry-calibration': {
+		company: "Planet Labs",
+		role: "Intern, Radiometry Software Engineering - Calibration & Validation",
+		roles: ["ai","backend"],
+		pinned: ["neurovision","agentgym","used-car-deal-finder","shopify-visual-search"],
+		why: [fit.multimodal, fit.agents, fit.payroll],
+	},
+	'planet-labs-gtm-business': {
+		company: "Planet Labs",
+		role: "Intern, GTM Business Systems & Automation",
+		roles: ["backend","fullstack"],
+		pinned: ["law-firm-workflow","ia-financial","used-car-deal-finder","cherry-blossom"],
+		why: [fit.law, fit.payroll, fit.lean],
+	},
+	'nooks-member-of': {
+		company: "Nooks",
+		role: "Member of Technical Staff",
+		roles: ["ai"],
+		pinned: ["agentgym","shopify-visual-search","cherry-blossom","neurovision"],
+		why: [fit.agents, fit.shop, fit.multimodal],
+	},
+	'nvidia-technology-ai': {
+		company: "NVIDIA",
+		role: "Developer Technology Engineer, AI - New College Grad 2026",
+		roles: ["ai","backend"],
+		pinned: ["neurovision","shopify-infra-security","agentgym","cherry-blossom"],
+		why: [fit.redpanda, fit.multimodal, fit.agents],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 

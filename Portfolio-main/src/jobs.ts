@@ -8384,4 +8384,109 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	gradial: {
+		short: "AI Agents Engineer",
+		questions: ["How did AgentGym learn from failed runs?","What did he build at Cherry Blossom?"],
+		matches: [
+			{
+				asked: "Build the core components of Gradial’s agents, including planning, tool use, execution, and recovery across multi-step workflows.",
+				did: "Built the AI agent behind Cherry Blossom, which designs circuit boards from plain English with a step that checks every AI edit before a board goes to manufacturing; it has 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Design and run model training and post-training experiments to improve behaviors such as tool selection, instruction following, and task completion.",
+				did: "Built AgentGym, a self-improving agent framework using Hindsight Experience Replay and DPO that raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Build and curate training and evaluation datasets from agent traces, failure cases, and representative customer workflows.",
+				did: "At Scale AI he built 200+ coding tasks as AI training data and reviewed AI-written code in 4 languages.",
+				item: "scale-ai",
+			},
+		],
+	},
+	'planet-labs-radiometry-calibration': {
+		short: "Radiometry Software Intern",
+		questions: ["Has he built data pipelines in Python?","How did he measure AgentGym's results?"],
+		matches: [
+			{
+				asked: "Experience building software with scientific computing in Python (e.g., NumPy, SciPy, Pandas, or similar)",
+				did: "Built a multimodal PyTorch pipeline in Python that turns a video's picture and sound into 20,000+ neural response signals per second.",
+				item: "neurovision",
+			},
+			{
+				asked: "Experience conducting research projects and clearly presenting research findings",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Programming in Rust",
+				did: "Rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers, with 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
+	'planet-labs-gtm-business': {
+		short: "GTM Systems Intern",
+		questions: ["What has he automated for clients?","Has he built integrations between APIs?"],
+		matches: [
+			{
+				asked: "eliminate manual data entry, and deploy AI-driven automations that improve efficiency",
+				did: "Built an AI document workflow for immigration law firms: 10+ firms use it, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "isolate repetitive administrative bottlenecks",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Foundational proficiency in Go, Python, JavaScript/Node.js, or SQL.",
+				did: "Rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine on Cloudflare Workers, now with 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
+	'nooks-member-of': {
+		short: "Member of Technical Staff",
+		questions: ["How did he train models in AgentGym?","What did he build at Cherry Blossom?"],
+		matches: [
+			{
+				asked: "Build evaluations that show whether a model is ready to ship.",
+				did: "AgentGym, his self-improving agent framework, raised task success 38% over the base agent without the loop, measured on 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Own the path from research to production.",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "investigate failures that surface in real customer use",
+				did: "Built Cherry Blossom's AI agent, which has 2,000+ monthly users and 10,000+ boards built, with a verification step that checks every AI edit before a board goes to manufacturing.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	'nvidia-technology-ai': {
+		short: "AI Developer Technology Engineer",
+		questions: ["What has he built in C++?","What has he run on a GPU?"],
+		matches: [
+			{
+				asked: "strong knowledge of C/C++, software design, programming techniques, and AI algorithms",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Experience with parallel programming, ideally CUDA C/C++",
+				did: "Built NeuroVision's multimodal PyTorch pipeline, which turns video and audio into 20,000+ neural response signals per second on a 48GB VRAM GPU.",
+				item: "neurovision",
+			},
+			{
+				asked: "Study and develop state of the art techniques in deep learning, machine learning",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
 }
