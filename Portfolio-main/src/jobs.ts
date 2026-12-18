@@ -8489,4 +8489,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'samsung-research-america-voice': {
+		short: "Speech Research Intern",
+		questions: ["How did he build the hotel voice agent?","Has he trained neural networks in PyTorch?"],
+		matches: [
+			{
+				asked: "Python and PyTorch, with experience training neural networks",
+				did: "In AgentGym, built in Python and PyTorch, self-hosted models train with DPO on pairs made from agent failures, raising task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Android app development or on-device ML (TensorFlow Lite, ONNX)",
+				did: "Rebuilt Translator-AI as an Android app in Kotlin, where Google's ML Kit reads the text, detects the language and translates on the phone.",
+				item: "translator-ai",
+			},
+			{
+				asked: "The intern will work across simulation, training, evaluation and real-time deployment",
+				did: "Built a hotel's front-desk voice AI agent, where Whisper turns the guest's speech into text and ElevenLabs speaks the reply; it has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+		],
+	},
 }
