@@ -8909,4 +8909,109 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'blossom-health-member-of': {
+		short: "Member of Technical Staff",
+		questions: ["Has he built backend services in TypeScript?","How did he take photo search to 20M+ users?"],
+		matches: [
+			{
+				asked: "You've demonstrated meaningful technical ownership, independently delivering complex features or systems from concept to production.",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "You have experience designing, building, or scaling distributed systems, backend infrastructure, APIs, or complex software applications.",
+				did: "Cut internal request latency 10x at Shopify by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "You're highly proficient in Python and/or TypeScript, with experience building production applications and backend services.",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	'blossom-health-role': {
+		short: "Software Engineer",
+		questions: ["How has he built AI workflows for real clients?","What has he shipped in TypeScript and Python?"],
+		matches: [
+			{
+				asked: "Develop AI-native functionality: Integrate intelligent automation, LLM-powered capabilities, and AI-driven workflows into real-world healthcare products.",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "You're highly proficient in Python and/or TypeScript, with experience building and shipping production software.",
+				did: "He wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Own engineering projects end-to-end: Take features from initial problem definition and technical design through development, testing, deployment, and iteration.",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	inferact: {
+		short: "Post-Training Infrastructure",
+		questions: ["Has he fine-tuned and served LLMs with vLLM?","How did AgentGym train agents on failed runs?"],
+		matches: [
+			{
+				asked: "Applied knowledge of PPO, GRPO, or related post-training approaches.",
+				did: "Built AgentGym, a self-improving agent framework on Hindsight Experience Replay and DPO that raised task success 38% over the base agent.",
+				item: "agentgym",
+			},
+			{
+				asked: "Make long-running workloads resilient through effective checkpointing, automated recovery, observability, and incident response.",
+				did: "At Shopify he built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "contribute to vLLM and related open-source projects",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	judgmentlabs: {
+		short: "Deployment Engineer",
+		questions: ["What has he deployed for customers?","How does he measure and improve AI agents?"],
+		matches: [
+			{
+				asked: "Experience deploying AI or LLM-based systems into real production environments.",
+				did: "Built a voice AI agent for Hotel Jaro's front desk that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "Comfort owning customer engagements end-to-end, from the first call through successful production adoption.",
+				did: "Scoped a building-code agent with an architecture firm, visited their office to see how architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Comfort prototyping and shipping changes quickly with coding agents.",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'mercor-backend-infrastructure': {
+		short: "Backend Infrastructure Engineer",
+		questions: ["How did he move Shopify's services to gRPC?","What did he build on the Cherry Blossom backend?"],
+		matches: [
+			{
+				asked: "Improve the performance and efficiency of hot paths, and make architectural changes that bend the cost curve.",
+				did: "Cut internal request latency 10x at Shopify by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "write code you're proud of in Python or Go",
+				did: "Rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers; it has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+			{
+				asked: "you see a gap, write the proposal, ship it, and stand behind it in production",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }

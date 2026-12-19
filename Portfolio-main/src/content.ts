@@ -3648,6 +3648,41 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["shopify-visual-search","cherry-blossom","ia-financial","law-firm-workflow"],
 		why: [fit.payroll, fit.shop, fit.product],
 	},
+	'blossom-health-member-of': {
+		company: "Blossom Health",
+		role: "Member of Technical Staff",
+		roles: ["backend","fullstack"],
+		pinned: ["cherry-blossom","shopify-visual-search","shopify-infra-security","law-firm-workflow"],
+		why: [fit.product, fit.infra, fit.shopSpeed],
+	},
+	'blossom-health-role': {
+		company: "Blossom Health",
+		role: "Software Engineer",
+		roles: ["backend","fullstack"],
+		pinned: ["cherry-blossom","law-firm-workflow","shopify-visual-search","hotel-jaro-voice"],
+		why: [fit.product, fit.law, fit.shop],
+	},
+	inferact: {
+		company: "Inferact",
+		role: "Member of Technical Staff, Post-Training Infrastructure",
+		roles: ["ai","platform"],
+		pinned: ["agentgym","shopify-infra-security","shopify-visual-search","cherry-blossom"],
+		why: [fit.agents, fit.infra, fit.shopSpeed],
+	},
+	judgmentlabs: {
+		company: "Judgment Labs",
+		role: "Member of Technical Staff, Deployment Engineer",
+		roles: ["fde","ai"],
+		pinned: ["hotel-jaro-voice","architecture-rag-agent","agentgym","shopify-visual-search"],
+		why: [fit.voice, fit.agents, fit.clients],
+	},
+	'mercor-backend-infrastructure': {
+		company: "Mercor",
+		role: "Backend Software Engineer, Infrastructure",
+		roles: ["backend","platform"],
+		pinned: ["shopify-infra-security","shopify-visual-search","used-car-deal-finder","cherry-blossom"],
+		why: [fit.infra, fit.shopSpeed, fit.lean],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 
