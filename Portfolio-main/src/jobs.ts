@@ -8636,4 +8636,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'twitch-i-product': {
+		short: "Software Engineer I",
+		questions: ["How did he build search over 55M+ images in under 3 seconds?","Has he run an A/B test on a launch?"],
+		matches: [
+			{
+				asked: "Proficiency in at least one backend language (Go, Java, Python or similar) and front-end stack (React, GraphQL), and willingness to work across both",
+				did: "Wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Design, build, and ship backend services that retrieve and rank content at high request volume and low latency.",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, matching each photo across 55M+ images in under 3 seconds with image embeddings and vector search.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Take features from design through launch and A/B test, and use the results to decide what ships.",
+				did: "Shipped Shop App's photo search in 6 weeks behind feature flags with an A/B test, rolling it out step by step to millions of users while watching for problems.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'mirego-role': {
+		short: "Software Developer Intern",
+		questions: ["What has he shipped to real users on mobile or web?","Can he work in French?"],
+		matches: [
+			{
+				asked: "You'll use cutting-edge technologies and tools to develop web or mobile applications within an experienced and passionate team.",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, with help from 10 experienced engineers, with Swift and Kotlin clients.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "You can tell us about your personal, internship, or academic projects (ideally those completed beyond academic requirements).",
+				did: "Built the Used-Car Deal Finder at Hack the North 2026 as a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers; it has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+			{
+				asked: "You show initiative, autonomy, and you're not afraid to ask questions or propose ideas.",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with a TypeScript backend on Convex; it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
 }
