@@ -8720,4 +8720,109 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'qualtrics-ii-persist': {
+		short: "Software Engineer II",
+		questions: [],
+		matches: [
+			{
+				asked: "Build scalable, reliable backend services and web interfaces to solve customer problems",
+				did: "Wrote Cherry Blossom's TypeScript backend on Convex; its AI agent designs circuit boards from plain English for 2,000+ monthly users, with 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Exposure to web infrastructure and distributed systems",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Has contributed to scalable, fast, robust web-based solutions that solve complex business problems",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, searching 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	gitlab: {
+		short: "Backend Engineer (Python)",
+		questions: [],
+		matches: [
+			{
+				asked: "Experience building and maintaining production Python applications",
+				did: "At iA Financial Group he cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Experience evaluating large language model (LLM) systems, such as benchmarking agents or workflows",
+				did: "AgentGym, his self-improving agent framework, raised task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "using metrics, logs, and traces to investigate run quality, token usage, latency, and cost",
+				did: "At Shopify he built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	block: {
+		short: "Cloud Infrastructure Engineer",
+		questions: [],
+		matches: [
+			{
+				asked: "Help engineers spot risky changes before they reach production.",
+				did: "Diagnosed and fixed a major Google Cloud firewall misconfiguration affecting 75+ resources at Shopify.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Hands-on Terraform experience",
+				did: "At Shopify he wrote Terraform to manage infrastructure as code, working in Linux and Bash and using kubectl to get into Kubernetes pods.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Investigate production incidents, improve monitoring",
+				did: "At Shopify he built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	thinkofus: {
+		short: "Full-Stack Engineer",
+		questions: [],
+		matches: [
+			{
+				asked: "Experience building and operating full-stack web applications and APIs in production.",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with a TypeScript backend on Convex, 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Experience with .NET/C# and Azure, or transferable experience in modern stacks such as TypeScript/Node.js or Python and cloud platforms.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries at iA Financial Group, with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "You bring a security and privacy reflex to everything you build",
+				did: "Fixed a firewall misconfiguration affecting 75+ Google Cloud resources at Shopify, and cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	'thinkofus-data-focused': {
+		short: "Data-Focused Software Engineer",
+		questions: [],
+		matches: [
+			{
+				asked: "Build and maintain pipelines that move data from our products into our analytics platform (Databricks).",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries by rebuilding it as an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Experience building and maintaining full-stack software or backend services in production.",
+				did: "Built Cherry Blossom's TypeScript backend on Convex, which has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Experience integrating application software with data platforms, event streams, analytics systems, or external APIs.",
+				did: "His security-feature PR was merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
 }

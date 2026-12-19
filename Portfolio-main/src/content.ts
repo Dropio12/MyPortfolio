@@ -3585,6 +3585,41 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["shopify-infra-security","shopify-visual-search","ia-financial","cherry-blossom"],
 		why: [fit.redpanda, fit.shopOps, fit.payroll],
 	},
+	'qualtrics-ii-persist': {
+		company: "Qualtrics",
+		role: "Software Engineer II - Persist & Connect",
+		roles: ["backend","fullstack"],
+		pinned: ["cherry-blossom","shopify-visual-search","shopify-infra-security","law-firm-workflow"],
+		why: [fit.shopSpeed, fit.infra, fit.product],
+	},
+	gitlab: {
+		company: "GitLab",
+		role: "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
+		roles: ["backend","ai"],
+		pinned: ["agentgym","shopify-visual-search","ia-financial","cherry-blossom"],
+		why: [fit.agents, fit.shopOps, fit.payroll],
+	},
+	block: {
+		company: "Block",
+		role: "Software Engineer, Cloud Infrastructure — Platform Foundations",
+		roles: ["platform","backend"],
+		pinned: ["shopify-infra-security","shopify-visual-search","cherry-blossom","ia-financial"],
+		why: [fit.infra, fit.shopOps, fit.shop],
+	},
+	thinkofus: {
+		company: "thinkofus",
+		role: "AI- Enabled Full-Stack Engineer",
+		roles: ["fullstack","backend"],
+		pinned: ["cherry-blossom","ia-financial","shopify-infra-security","law-firm-workflow"],
+		why: [fit.product, fit.payroll, fit.infra],
+	},
+	'thinkofus-data-focused': {
+		company: "Think of Us",
+		role: "Data-Focused Software Engineer",
+		roles: ["backend","fullstack"],
+		pinned: ["ia-financial","cherry-blossom","law-firm-workflow","shopify-infra-security"],
+		why: [fit.payroll, fit.product, fit.law],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 
