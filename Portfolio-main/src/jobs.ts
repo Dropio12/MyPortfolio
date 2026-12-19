@@ -8825,4 +8825,88 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	unconventionalinc: {
+		short: "Member of Technical Staff",
+		questions: ["Has he worked with circuit simulation?","What has he built in PyTorch?"],
+		matches: [
+			{
+				asked: "Writing performance-critical code using C++ and Python",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Knowledge of artificial intelligence/machine learning, including the internals of deep learning frameworks",
+				did: "Built a multimodal PyTorch pipeline that turns video and audio into 20,000+ neural response signals per second on a 48GB VRAM GPU.",
+				item: "neurovision",
+			},
+			{
+				asked: "physics-based simulations of analog circuits",
+				did: "Built Cherry Blossom's board agent, which edits, simulates and checks a circuit board before it is ordered, drawing on 15,000 past circuits.",
+				item: "cherry-hardware-agent",
+			},
+		],
+	},
+	abridge: {
+		short: "Machine Learning MTS",
+		questions: ["Which medical NLP problem would a new MTS own first?","How does the Science team measure a model before it ships to clinicians?"],
+		matches: [
+			{
+				asked: "Strong programming skills with proven experience crafting, prototyping, and delivering machine learning solutions into production.",
+				did: "At Shopify he took Shop App's photo search to 20M+ users, searching 55M+ images in under 3 seconds with image embeddings, vector search and a self-hosted LLM.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience with deep learning libraries (e.g. PyTorch, Jax, Tensorflow) and platforms, multi-GPU training, and statistical analyses of observational and experimental data.",
+				did: "AgentGym raised task success 38% over the base agent across 24,000 traces, using Hindsight Experience Replay plus DPO.",
+				item: "agentgym",
+			},
+			{
+				asked: "Significant real-world impact, as demonstrated through open source contributions and deployed technology.",
+				did: "Cherry Blossom, an AI agent that designs circuit boards from plain English, has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	'blossom-health': {
+		short: "Applied AI Engineer",
+		questions: ["How did you test and monitor the hotel voice agent?","How do you check an agent's answers before they reach users?"],
+		matches: [
+			{
+				asked: "building and shipping LLM-powered applications or AI products in production",
+				did: "Built a voice AI agent for a hotel front desk that handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "retrieval-augmented generation (RAG), structured outputs",
+				did: "Built an agent that checks building designs against the building code, using RAG over tens of thousands of rules and answering in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Develop evaluation frameworks, observability, and feedback loops",
+				did: "Built AgentGym, which logs every step of every agent run, scores each run and turns failures into training data, raising task success 38%.",
+				item: "agentgym",
+			},
+		],
+	},
+	'jobgether-product-manager-2': {
+		short: "Credit Product Manager",
+		questions: ["Has he worked with product managers and designers?","What has he built for a financial company?"],
+		matches: [
+			{
+				asked: "Experience collaborating closely with engineering teams to translate complex business requirements into practical, scalable products.",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Identify opportunities to improve institutional-facing products, risk management infrastructure, analytics, and internal tooling.",
+				did: "Cut iA Financial Group's payroll processing time 87% for 17,000+ weekly salaries with an automated pipeline in Python and C#.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Regular use of AI tools to enhance research, analysis, prototyping, and product workflows.",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, which has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
 }
