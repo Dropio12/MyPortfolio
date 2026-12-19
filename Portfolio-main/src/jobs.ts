@@ -8678,4 +8678,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	opusclip: {
+		short: "Product Manager Intern",
+		questions: ["How did he ship photo search to 20M+ users?","What has he built that works with video?"],
+		matches: [
+			{
+				asked: "Test AI feature quality: run test cases and blind tests, and flag what needs to be improved.",
+				did: "At Scale AI he built 200+ coding tasks as AI training data and reviewed AI-written code in 4 languages, catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Query data from Mixpanel to answer product questions and track how launches perform.",
+				did: "At Shopify he turned 300+ telemetry signals into 9 Grafana dashboards and 50+ alerts to watch how photo search ran for 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Good taste in video and social content.",
+				did: "He built NeuroVision, which predicts how viewers' brains respond to a video and suggests edits, in a PyTorch pipeline over 20,000+ neural response signals per second.",
+				item: "neurovision",
+			},
+		],
+	},
+	benchling: {
+		short: "Data Platform Engineer",
+		questions: ["What has he built with data streaming?","Has he been on call for a production system?"],
+		matches: [
+			{
+				asked: "Build and maintain distributed data systems that stream, move, and transform Benchling data at scale",
+				did: "His security-feature PR was merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Help keep our pipelines reliable by adding monitoring and alerting, investigating issues, and joining the on-call rotation",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals at Shopify, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "A desire to have ownership over building key pieces of product and/or platform.",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
 }
