@@ -3690,6 +3690,41 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["law-firm-workflow","hotel-jaro-voice","cherry-blossom","shopify-visual-search"],
 		why: [fit.law, fit.voice, fit.clients],
 	},
+	'salesforce-pm': {
+		company: "Salesforce",
+		role: "Summer 2027 Intern - Product & Program Management",
+		roles: ["fde","ai"],
+		pinned: ["shopify-visual-search","law-firm-workflow","architecture-rag-agent","cherry-blossom"],
+		why: [fit.shop, fit.clients, fit.shopOps],
+	},
+	proofpoint: {
+		company: "Proofpoint",
+		role: "AI Engineer Intern",
+		roles: ["ai","fullstack"],
+		pinned: ["law-firm-workflow","shopify-visual-search","valorant-spike-predictor","agentgym"],
+		why: [fit.law, fit.shopSpeed, fit.agents],
+	},
+	virtu: {
+		company: "Virtu Financial",
+		role: "Internship – Site Reliability Engineer",
+		roles: ["platform","backend"],
+		pinned: ["shopify-infra-security","shopify-visual-search","ia-financial","used-car-deal-finder"],
+		why: [fit.infra, fit.shopOps, fit.payroll],
+	},
+	hedge: {
+		company: "Hedge",
+		role: "Software Engineer, New Grad",
+		roles: ["ai","fullstack"],
+		pinned: ["cherry-blossom","shopify-visual-search","law-firm-workflow","agentgym"],
+		why: [fit.product, fit.shop, fit.law],
+	},
+	nintendo: {
+		company: "Nintendo",
+		role: "Assoc Engineer (NTD)",
+		roles: ["backend","platform"],
+		pinned: ["shopify-infra-security","flighto","cherry-hardware-agent","ia-financial"],
+		why: [fit.redpanda, fit.hardware, fit.payroll],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 

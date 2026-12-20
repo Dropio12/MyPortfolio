@@ -9035,4 +9035,109 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'salesforce-pm': {
+		short: "Product & Program Management",
+		questions: ["How does he turn customer feedback into product requirements?","How did he plan and roll out photo search at Shopify?"],
+		matches: [
+			{
+				asked: "Partner with Product Managers to support product discovery, requirements gathering, and feature planning.",
+				did: "He scoped a building-code agent with an architecture firm in a design doc, visited their office to see how the architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Help synthesize Voice of the Customer (VOC), stakeholder feedback, research, and product insights into actionable themes for building Digital Sales Room for Customer Self-serve.",
+				did: "He turned immigration forms into one guided questionnaire that applicants answer themselves in English, French, Spanish, Chinese or Hindi; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Support release readiness by coordinating status, documentation, dependencies, communications, and follow-up actions.",
+				did: "At Shopify, photo search shipped in 6 weeks behind feature flags with an A/B test and rolled out to millions of users step by step; he built its 9 Grafana dashboards and wrote runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	proofpoint: {
+		short: "AI Engineer Intern",
+		questions: ["What machine learning models has he trained and evaluated?","How did he build AI tools for business clients?"],
+		matches: [
+			{
+				asked: "Experience with machine learning and statistical modeling, including regression, classification, feature engineering, and model evaluation, through coursework or projects.",
+				did: "Built a Valorant predictor end to end: round-history features, one XGBoost model per map, scored with accuracy and log-loss against a most-common-site baseline.",
+				item: "valorant-spike-predictor",
+			},
+			{
+				asked: "Experience or coursework involving LLMs, RAG, embeddings or vector search, prompt engineering, or LLM APIs such as OpenAI or Anthropic.",
+				did: "Built the matching for Shop App's photo search: 55M+ images searched in under 3 seconds with image embeddings, vector search and a self-hosted LLM writing 7 search queries per photo.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "translate business problems into scalable technical solutions that deliver measurable value",
+				did: "Built AI tools end to end for 4 business clients; his immigration-forms workflow, with FastAPI services, is used by 10+ law firms and saves about 8 hours per client.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
+	virtu: {
+		short: "Site Reliability Engineer Intern",
+		questions: ["Has he worked in Linux and Bash?","Has he built low-latency services?"],
+		matches: [
+			{
+				asked: "Excellent working knowledge of Linux environments",
+				did: "At Shopify he worked day to day in Linux and Bash, writing scripts and using kubectl to get into Kubernetes pods.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Interest in high transaction environments and/or low-latency systems.",
+				did: "At Shopify he cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "managing the deployment, maintenance, and enhancement of a sophisticated electronic trading system",
+				did: "He shipped Shop App's photo search behind feature flags, rolling it out to millions of users step by step, and built 50+ alerts and 9 Grafana dashboards with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	hedge: {
+		short: "New Grad Software Engineer",
+		questions: ["How did he build the law-firm forms app?","How does he test AI agents?"],
+		matches: [
+			{
+				asked: "Show us something you built that someone else used.",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English; it has 2,000+ monthly users, including people at Tesla, Microsoft, LEGO and Plaid.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Tools that turn emails, PDFs, and carrier responses into records brokers can check and update.",
+				did: "Wrote the code that reads official immigration PDF forms and writes clients' answers back into them; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Tests that replay difficult submissions and measure how often our agents get the details right.",
+				did: "Built AgentGym, whose proxy logs every step of every agent run and scores each run; task success rose 38% over the base agent, measured on 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
+	nintendo: {
+		short: "Associate Engineer",
+		questions: ["What has he built in C++?","Has he worked close to hardware?"],
+		matches: [
+			{
+				asked: "Solid understanding of C, C++ or C# (or equivalent)",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Learns and contributes to the testing framework",
+				did: "Wrote FlightO, a C++17 command line program built with CMake and tested with CTest; it plans 8 cities over a 90-day window in about 20 ms.",
+				item: "flighto",
+			},
+			{
+				asked: "Implements hardware solutions to defined specifications",
+				did: "Built additions to Cherry Blossom's board agent so it runs circuit simulations and electrical, design-rule, thermal and EMC checks before a board is ordered.",
+				item: "cherry-hardware-agent",
+			},
+		],
+	},
 }
