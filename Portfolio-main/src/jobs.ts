@@ -9014,4 +9014,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	parambil: {
+		short: "Forward Deployed Engineer",
+		questions: ["How did he build the law-firm workflow?","What voice agents has he built?"],
+		matches: [
+			{
+				asked: "Extend our Filevine, SmartAdvocate and Litify integrations, and write agent workflows",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Onboard firms: connect their systems, build their Case Guides and apply them to live cases",
+				did: "Built AI tools end to end for 4 business clients, from immigration law firms to an architecture firm and Hotel Jaro.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Comfort with TypeScript or Python, APIs and SQL",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, in TypeScript and React; it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
 }
