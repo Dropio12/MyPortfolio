@@ -9161,4 +9161,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'mercor-member-of-2': {
+		short: "Evals Platform Engineer",
+		questions: ["How did AgentGym measure agent runs?","What does Cherry Blossom's verification step check?"],
+		matches: [
+			{
+				asked: "Experience building evaluation suites for LLM or agent systems",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent across 24,000 traces measured.",
+				item: "agentgym",
+			},
+			{
+				asked: "Build verifiers over agent trajectories and outputs, calibrated and hard to game.",
+				did: "Built Cherry Blossom's verification step that checks every AI edit before a board goes to manufacturing, for an agent with 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Strong software engineering fundamentals, and the ability to work independently on ambiguous, loosely specified problems.",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, built with another intern, PMs, designers and help from 10 experienced engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
