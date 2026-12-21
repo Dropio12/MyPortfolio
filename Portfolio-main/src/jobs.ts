@@ -9140,4 +9140,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'actively-ai': {
+		short: "Applied Research Engineer",
+		questions: ["What did AgentGym's DPO training change?","How did he measure the 38% gain?"],
+		matches: [
+			{
+				asked: "Strong exposure or interest in advancing ML systems through post-training, alignment, or related methods",
+				did: "Built AgentGym, a self-improving agent framework using Hindsight Experience Replay and DPO, which raised task success 38% over the base agent.",
+				item: "agentgym",
+			},
+			{
+				asked: "Strong fundamentals in probability, statistics, and ML theory.",
+				did: "Was a teaching assistant in Probability & Statistics and in Theory of Computation, helping 500+ students.",
+				item: "laval-ta",
+			},
+			{
+				asked: "Build evals that actually capture what matters.",
+				did: "Built 200+ coding tasks as AI training data, writing problems and ranking model answers, and caught bugs in AI-written code across 4 languages.",
+				item: "scale-ai",
+			},
+		],
+	},
 }
