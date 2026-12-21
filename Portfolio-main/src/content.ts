@@ -3739,6 +3739,34 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["agentgym","cherry-blossom","shopify-visual-search","scale-ai"],
 		why: [fit.agents, fit.product, fit.shop],
 	},
+	'royal-bank-of-canada-data': {
+		company: "Royal Bank of Canada",
+		role: "Data Engineer - New Grad",
+		roles: ["backend","platform"],
+		pinned: ["law-firm-workflow","ia-financial","shopify-visual-search","shopify-infra-security"],
+		why: [fit.law, fit.payroll, fit.shopSpeed],
+	},
+	'royal-bank-of-canada-role': {
+		company: "Royal Bank of Canada",
+		role: "Software Engineer - New Grad",
+		roles: ["fullstack","backend"],
+		pinned: ["shopify-visual-search","ia-financial","scale-ai","shopify-infra-security"],
+		why: [fit.shop, fit.payroll, fit.review],
+	},
+	'royal-bank-of-canada-machine-learning': {
+		company: "Royal Bank of Canada",
+		role: "Machine Learning Software Engineer - New Grad",
+		roles: ["ai","backend"],
+		pinned: ["agentgym","cherry-blossom","shopify-visual-search","shopify-infra-security"],
+		why: [fit.agents, fit.shop, fit.shopSpeed],
+	},
+	'jobgether-intermediate-backend': {
+		company: "jobgether",
+		role: "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
+		roles: ["backend","ai"],
+		pinned: ["agentgym","shopify-visual-search","ia-financial","law-firm-workflow"],
+		why: [fit.agents, fit.shopOps, fit.payroll],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 

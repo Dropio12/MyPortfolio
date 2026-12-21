@@ -9182,4 +9182,88 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'royal-bank-of-canada-data': {
+		short: "Data Engineer New Grad",
+		questions: ["How did he build the ETL pipelines for the law firms?","Has he worked with large datasets?"],
+		matches: [
+			{
+				asked: "utilizing efficient querying techniques and data management processes to ensure timely and accurate reporting",
+				did: "Built search over 55M+ images in under 3 seconds, with image embeddings, vector search and a self-hosted LLM.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Collaborates with stakeholders to assess current versus ideal processes and outcomes",
+				did: "Built an AI document workflow used by 10+ immigration law firms, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Generates ideas to enhance processes within own work area",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+		],
+	},
+	'royal-bank-of-canada-role': {
+		short: "New Grad Software Engineer",
+		questions: ["What did he ship at Shopify?","What has he built in a bank setting?"],
+		matches: [
+			{
+				asked: "Participates in testing and debugging processes, ensuring the accuracy and functionality of software programs",
+				did: "Caught bugs, test gaps and Git issues in AI-written code across 4 languages: Python, JavaScript/React, Java, C++.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Collaborates with internal teams and stakeholders to gather requirements",
+				did: "Built Shop App's photo search with another intern, PMs, designers and help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "resolves business, operational and technical software development related problems",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+		],
+	},
+	'royal-bank-of-canada-machine-learning': {
+		short: "ML Software Engineer",
+		questions: ["How did AgentGym measure the 38% gain?","How does Cherry Blossom check each AI edit before a board is built?"],
+		matches: [
+			{
+				asked: "Develops and implements advanced AI driven solutions, leveraging expertise in natural language to solve complex engineering challenges.",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English and flags mistakes before manufacturing, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Executes research strategies, data collection, analysis, and modeling to support high impact technology consulting engagements aligned with organizational goals.",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent across 24,000 traces measured.",
+				item: "agentgym",
+			},
+			{
+				asked: "Independently resolves AI Engineering related problems by identifying areas for improvement and implementing solutions that enhance efficiency within scope of responsibility.",
+				did: "At Shopify he cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	'jobgether-intermediate-backend': {
+		short: "Python Backend Engineer",
+		questions: ["How did he measure AgentGym's 38% gain?","What did he build with Python and FastAPI?"],
+		matches: [
+			{
+				asked: "Evaluate AI agents and workflows before and after product releases",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Develop dashboards and alerts to monitor evaluation success rates, execution duration, token usage, and costs",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals at Shopify, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "production Python applications, including services, command-line tools, APIs, and asynchronous or batch-processing data pipelines",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries at iA Financial Group with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+		],
+	},
 }
