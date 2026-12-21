@@ -9266,4 +9266,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	't-mobile-product-manager': {
+		short: "Product Manager Intern",
+		questions: ["Has he worked with PMs and designers?","What has he built for real customers?"],
+		matches: [
+			{
+				asked: "A broad thinker who enjoys going from zero to one and building from scratch",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, which has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Gather and document requirements with partners across engineering, design, and the business",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, built with another intern, PMs, designers and help from 10 experienced engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "We use AI to solve real problems for customers, not for the sake of the technology",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
 }
