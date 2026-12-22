@@ -9308,4 +9308,88 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	january: {
+		short: "Software Engineer",
+		questions: ["What has he built in Python or Go?","Has he monitored and fixed code in production?"],
+		matches: [
+			{
+				asked: "Solid proficiency in at least one backend language (Python, Java, Go, or similar), with the ability to write clean, testable code",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Experience seeing your work through in production: monitoring it and fixing it when it broke",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Working knowledge of APIs, databases, and web technologies",
+				did: "Built Cherry Blossom with a TypeScript backend on Convex and React: 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	braintrust: {
+		short: "Managed Agents Engineer",
+		questions: ["What did he build in the TypeScript backend of Cherry Blossom?","Has he worked with MCP servers and agent proxies?"],
+		matches: [
+			{
+				asked: "Experience building agents, or agent infrastructure such as sandboxes, MCP, AI gateways",
+				did: "Built AgentGym, a proxy that sits between an agent and its model provider and logs every step of every run, with 10,000+ runs saved and task success up 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "An MCP server that exposes tools for agents to create datasets, run evals, create automations, and more in Braintrust",
+				did: "Built an MCP server for Linea that searches 500K+ building-code and permit nodes with GraphRAG and vector search.",
+				item: "linea",
+			},
+			{
+				asked: "Ensure agent execution is secure by default",
+				did: "At Shopify he fixed a firewall misconfiguration affecting 75+ Google Cloud resources, and his security-feature PR was merged into Redpanda's open-source C++ code.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	kodiak: {
+		short: "Software Intern",
+		questions: ["How did he get photo search to 20M+ users?","What systems code has he written?"],
+		matches: [
+			{
+				asked: "so the work is hands-on, practical, and tied to real-world results",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, matching each photo across 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "comfortable with ambiguity",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, which has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "who can communicate clearly and own their work from start to finish",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	peloton: {
+		short: "Machine Learning Engineer",
+		questions: ["What PyTorch models has he trained?","How did he make photo search fast over 55M+ images?"],
+		matches: [
+			{
+				asked: "Developing machine learning and computer vision systems using PyTorch, Python, and C++",
+				did: "Built a multimodal PyTorch pipeline that turns video and audio into 20,000+ neural response signals per second.",
+				item: "neurovision",
+			},
+			{
+				asked: "Evaluating model performance using quantitative metrics and experimentation, including precision, recall, mAP, and latency",
+				did: "AgentGym, his self-improving agent framework, raised task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "build/train/deploy deep learning models",
+				did: "Built search over 55M+ images in under 3 seconds with image embeddings, vector search and a self-hosted LLM, and took it to 20M+ Shop App users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
