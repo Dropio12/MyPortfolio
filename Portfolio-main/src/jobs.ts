@@ -9518,4 +9518,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	mudflap: {
+		short: "Rails Software Engineer",
+		questions: ["Has he worked with Ruby on Rails?","What has he shipped to real users?"],
+		matches: [
+			{
+				asked: "Build and scale production-grade web applications and APIs using Ruby on Rails.",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, matching each photo across 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Professional experience building web applications or APIs.",
+				did: "Built a TypeScript backend on Convex for Cherry Blossom, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Solid understanding of SQL databases (we use Postgres/AWS Aurora).",
+				did: "Found a critical privacy flaw in a database review at iA Financial Group and helped fix it, protecting 10,000+ clients' data.",
+				item: "ia-financial",
+			},
+		],
+	},
+	'waymo-machine-learning': {
+		short: "Machine Learning Intern",
+		questions: ["How did he measure AgentGym against the base agent?","What did he build in NeuroVision's video pipeline?"],
+		matches: [
+			{
+				asked: "Hands-on experience training deep learning models for computer vision or video understanding.",
+				did: "Built NeuroVision, a multimodal PyTorch pipeline that handles 20,000+ neural response signals per second to predict how an audience responds to a video.",
+				item: "neurovision",
+			},
+			{
+				asked: "Experience designing experiments and evaluating models with quantitative metrics.",
+				did: "Measured AgentGym over 24,000 traces and raised task success 38% over the base agent.",
+				item: "agentgym",
+			},
+			{
+				asked: "Experience with generative video or image models (for example diffusion models)",
+				did: "Built Linea, which pairs diffusion models with search over 500K+ building-code and permit nodes.",
+				item: "linea",
+			},
+		],
+	},
 }
