@@ -9413,4 +9413,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'rox-data-corp': {
+		short: "Product Manager",
+		questions: ["Has he owned a product's roadmap?","How does he work with customers?"],
+		matches: [
+			{
+				asked: "You're energized by time with customers and turn what you hear into scope engineers can build",
+				did: "Built an AI workflow for immigration law firms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Exposure to AI or agent products",
+				did: "Built the AI agent behind Cherry Blossom, which designs circuit boards from plain English and has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Partner with engineering on weekly planning, MVP scoping, and early calls on tradeoffs",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
