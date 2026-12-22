@@ -9287,4 +9287,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'echo-neurotechnologies': {
+		short: "ML Intern",
+		questions: ["How did he measure AgentGym's 38% gain?","What does NeuroVision predict, and how?"],
+		matches: [
+			{
+				asked: "Proficiency in Python and PyTorch",
+				did: "Built a multimodal PyTorch pipeline that turns a video's picture and sound into 20,000+ neural response signals per second.",
+				item: "neurovision",
+			},
+			{
+				asked: "Contributing to large-scale modeling efforts requiring modern ML methods",
+				did: "Built AgentGym, a self-improving agent framework using Hindsight Experience Replay and DPO, that raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Experience accelerating workflows with AI tools",
+				did: "Built an AI document workflow that 10+ immigration law firms use, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
 }
