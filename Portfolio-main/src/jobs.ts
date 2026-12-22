@@ -9434,4 +9434,88 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	centific: {
+		short: "AI R&D Trainee",
+		questions: ["How did he build the Cherry Blossom board agent?","Has he worked with multimodal models?"],
+		matches: [
+			{
+				asked: "translating text prompts into structured, editable vector formats compatible with PowerPoint",
+				did: "Built an AI agent that designs circuit boards from plain English and flags mistakes before manufacturing: 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "enhance the existing agent's capabilities to achieve more robust, end-to-end presentation generation",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Participate in the \"Multimodal PPT Agent\" initiative",
+				did: "Built NeuroVision, a multimodal PyTorch pipeline that turns video and audio into 20,000+ neural response signals per second.",
+				item: "neurovision",
+			},
+		],
+	},
+	'braintrust-client-infrastructure': {
+		short: "Client Infrastructure Engineer",
+		questions: ["Has he built tools that record what AI agents do?","Has he worked in open-source code?"],
+		matches: [
+			{
+				asked: "Integrate with major AI providers, frameworks, and platforms our customers rely on",
+				did: "Built a proxy between AI agents and their model that logs every step, with 10,000+ runs saved to find why they fail.",
+				item: "agentgym",
+			},
+			{
+				asked: "contributed to popular open source projects",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "familiar with tracing and observability tools like OpenTelemetry",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'lambda-role': {
+		short: "Software Engineer",
+		questions: ["What did he run on Kubernetes at Shopify?","Has he been on call for a service?"],
+		matches: [
+			{
+				asked: "Build the alerts, dashboards, and runbooks for what you ship, and hold it to its service level objective (SLO).",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Are fluent in Go, Python, or a comparable language, including its concurrency, error handling, and testing.",
+				did: "Rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers; it has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+			{
+				asked: "Improve the latency, throughput, and reliability of the services you work on.",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	tractionrec: {
+		short: "Mobile Developer",
+		questions: ["What has he shipped on iOS and Android?","Has he put AI agents into a user-facing app?"],
+		matches: [
+			{
+				asked: "Native iOS (Swift, SwiftUI) and/or Android (Kotlin) experience",
+				did: "Shop App's photo search shipped on iOS and Android to 20M+ Shop App users, with Swift and Kotlin clients.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience integrating LLMs or AI agents into user-facing apps",
+				did: "Built the AI agent behind Cherry Blossom, which designs circuit boards from plain English: 2,000+ monthly users, including people at Tesla, Microsoft, LEGO and Plaid.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Design and ship new mobile features across our existing and emerging products",
+				did: "Rebuilt Translator-AI as an Android app in Kotlin, with on-device ML Kit translating the text inside a photo.",
+				item: "translator-ai",
+			},
+		],
+	},
 }
