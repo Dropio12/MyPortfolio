@@ -9392,4 +9392,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'jobgether-iv': {
+		short: "Software Engineer IV",
+		questions: ["How does he find and fix bugs in code?","What has he built in Java or C#?"],
+		matches: [
+			{
+				asked: "Develop software applications based on approved technical and functional design documents.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline at iA Financial Group.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Perform initial problem analysis, identify application issues, and implement appropriate corrections.",
+				did: "At Scale AI he caught bugs, test gaps and Git issues in AI-written code across 4 languages: Python, JavaScript/React, Java, C++.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Ability to work collaboratively within a development team and contribute to shared project objectives.",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, with help from 10 experienced engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }

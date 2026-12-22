@@ -3809,6 +3809,13 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["shopify-visual-search","agentgym","neurovision","cherry-blossom"],
 		why: [fit.shopSpeed, fit.agents, fit.multimodal],
 	},
+	'jobgether-iv': {
+		company: "jobgether",
+		role: "Software Engineer IV",
+		roles: ["backend","fullstack"],
+		pinned: ["ia-financial","scale-ai","shopify-visual-search","shopify-infra-security"],
+		why: [fit.payroll, fit.review, fit.shop],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 
