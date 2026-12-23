@@ -9644,4 +9644,67 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	tailscale: {
+		short: "Backend Engineer",
+		questions: ["Has he built or run a backend service in Go?","What did he do on the gRPC move at Shopify?"],
+		matches: [
+			{
+				asked: "Experience designing and building APIs, whether public, partner-facing or internal",
+				did: "He wrote Cherry Blossom's TypeScript backend on Convex, with 10,000+ boards built and 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Experience with distributed systems, microservices or event-driven architectures",
+				did: "At Shopify he cut internal request latency 10x by moving services from HTTP/1 to gRPC, and got a security-feature PR merged into Redpanda's open-source C++ code.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Strong Go proficiency, or production experience in another language and a willingness to work in Go",
+				did: "He rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine on Cloudflare Workers, and it has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
+	oddball: {
+		short: "Database Developer",
+		questions: ["Has he built data pipelines?","Which databases has he used?"],
+		matches: [
+			{
+				asked: "Develops ETL workflows to ingest and transform data across modern and legacy systems",
+				did: "Built an AI document workflow for immigration law firms that 10+ law firms use, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Python for data processing and automation",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Experience with data modeling and schema design",
+				did: "Wrote Cherry Blossom's TypeScript backend on Convex, with 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	'tailscale-privileged-access': {
+		short: "Software Engineer, PAM",
+		questions: ["Has he written Go services?","Has he done on-call and monitoring work?"],
+		matches: [
+			{
+				asked: "Strong software engineering fundamentals and professional experience with Go.",
+				did: "Rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers; it has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+			{
+				asked: "Experience with DevOps or production operations, including infrastructure, deployment, observability, incident response, and troubleshooting.",
+				did: "At Shopify he built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience building backend or networked services, with a solid understanding of TCP/IP, proxies, or application protocols.",
+				did: "At Shopify he cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
 }
