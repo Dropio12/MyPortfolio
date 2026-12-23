@@ -9728,4 +9728,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	starbucks: {
+		short: "Full Stack Engineer I",
+		questions: ["How did he build Cherry Blossom's web app?","Has he shipped features to many users?"],
+		matches: [
+			{
+				asked: "Foundational ability to build web interfaces with JavaScript or TypeScript; exposure to React or another modern front-end framework.",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, in TypeScript and React; it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Basic SQL and relational database concepts, such as writing queries and understanding tables and relationships",
+				did: "Found a critical privacy flaw while reviewing SQL databases and helped fix it, protecting 10,000+ clients' personal data.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Experience participating in code reviews, pairing, writing technical documentation or delivering software in a collaborative team or open-source project.",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
 }
