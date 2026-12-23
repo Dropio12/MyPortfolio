@@ -9980,4 +9980,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'samsung-research-america-research-agentic': {
+		short: "Agentic Browser Research",
+		questions: ["How does AgentGym measure agent success?","Has he built agents that use tools over MCP?"],
+		matches: [
+			{
+				asked: "Experience evaluating AI model, system performance and designing AI benchmarks",
+				did: "Measured AgentGym's task success at +38% over the base agent, across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Experience with MCP, tool calling and agentic skills integrations",
+				did: "Built an MCP server with GraphRAG and vector search over 500K+ building-code and permit nodes.",
+				item: "linea",
+			},
+			{
+				asked: "Proficiency in Python and JavaScript/TypeScript",
+				did: "Built Cherry Blossom in TypeScript and React: 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
 }
