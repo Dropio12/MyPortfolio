@@ -9707,4 +9707,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	chime: {
+		short: "Full Stack Engineer",
+		questions: ["How did he take photo search to 20M+ users?","What did he build on Cherry Blossom's backend?"],
+		matches: [
+			{
+				asked: "Proven experience with Ruby on Rails or comparable frameworks",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, matching each photo across 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Familiarity with modern front-end technologies (e.g., React, React Native, or TypeScript-based frameworks)",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with a TypeScript backend on Convex, 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "You will own projects end-to-end, from shaping architecture and designing APIs to building polished front-end experiences",
+				did: "Built a document workflow used by 10+ immigration law firms, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
 }
