@@ -9749,4 +9749,130 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'g2i-machine-learning': {
+		short: "ML Task Engineer",
+		questions: ["How did he build the coding tasks at Scale AI?","How did he measure AgentGym's 38% gain?"],
+		matches: [
+			{
+				asked: "Design original coding tasks from your field",
+				did: "Built 200+ coding tasks as AI training data: wrote problems and ranked model answers.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Hands-on experience in at least one of these: applied machine learning, GPU programming, TPU and XLA, ML infrastructure",
+				did: "AgentGym, his self-improving agent framework, raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Work with large codebases and real build, test and refine cycles",
+				did: "Got a security-feature PR merged into Redpanda’s open-source C++ code, unblocking Shopify’s data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	'g2i-control-positioning': {
+		short: "Software Engineer, AI Tasks",
+		questions: ["What coding tasks has he written for AI models?","What hardware has he worked on?"],
+		matches: [
+			{
+				asked: "Design original coding tasks from your field",
+				did: "Built 200+ coding tasks as AI training data: wrote problems and ranked model answers.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Work with large codebases and real build, test and refine cycles.",
+				did: "Got a security-feature PR merged into Redpanda’s open-source C++ code, unblocking Shopify’s data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "You write code as part of that work. Python, TypeScript, Java and Go are especially useful",
+				did: "Reviewed AI-written code in 4 languages (Python, JavaScript/React, Java, C++) at Scale AI, and wrote Cherry Blossom's backend in TypeScript on Convex.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	'g2i-systems-compilers': {
+		short: "Systems Software Engineer",
+		questions: ["What systems or C++ code has he worked on?","How did he build the coding tasks at Scale AI?"],
+		matches: [
+			{
+				asked: "Design original coding tasks from your field",
+				did: "Built 200+ coding tasks as AI training data: wrote problems and ranked model answers.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Work with large codebases and real build, test and refine cycles.",
+				did: "Got a security-feature PR merged into Redpanda’s open-source C++ code, unblocking Shopify’s data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "You write code as part of that work. Python, TypeScript, Java and Go are especially useful",
+				did: "Rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers; it has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
+	'g2i-scientific-computing': {
+		short: "Scientific Computing Engineer",
+		questions: ["Which of the listed fields do your accepted tasks come from most often?","Is the contract open to people living in Canada?"],
+		matches: [
+			{
+				asked: "Design original coding tasks from your field",
+				did: "At Scale AI he built 200+ coding tasks as AI training data: wrote problems and ranked model answers.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Hands-on experience in at least one of these: physics, chemistry and materials science, quantum computing, weather and climate, bioinformatics, electronic design automation",
+				did: "Cherry Blossom's board agent edits, simulates and checks a circuit board before it is ordered, drawing on 15,000 past circuits.",
+				item: "cherry-hardware-agent",
+			},
+			{
+				asked: "You write code as part of that work. Python, TypeScript, Java and Go are especially useful",
+				did: "Cherry Blossom has a TypeScript backend on Convex with a verification step that checks every AI edit, and 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	'g2i-graphics-media': {
+		short: "Graphics and Media Engineer",
+		questions: ["What video or image work has he done?","How did he build AI coding tasks at Scale AI?"],
+		matches: [
+			{
+				asked: "Hands-on experience in at least one of these: computer graphics, simulation and game engines, audio and video, computer vision, signal processing",
+				did: "Built the image-matching engine behind Shop App's photo search: image embeddings and vector search find similar products across 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Design original coding tasks from your field",
+				did: "At Scale AI he built 200+ coding tasks as AI training data: wrote problems and ranked model answers.",
+				item: "scale-ai",
+			},
+			{
+				asked: "You write code as part of that work. Python, TypeScript, Java and Go are especially useful",
+				did: "He wrote Cherry Blossom's TypeScript backend on Convex for its React app, where an AI agent designs circuit boards for 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	'g2i-data-databases': {
+		short: "Data & Databases Engineer",
+		questions: ["How did he build the payroll pipeline?","What kinds of coding tasks did he write at Scale AI?"],
+		matches: [
+			{
+				asked: "Hands-on experience in at least one of these: databases and storage engines, distributed data processing, data pipelines and workflows",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline, and found a critical privacy flaw in a database review.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Design original coding tasks from your field",
+				did: "Built 200+ coding tasks as AI training data: wrote problems and ranked model answers.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Work with large codebases and real build, test and refine cycles",
+				did: "Got a security-feature PR merged into Redpanda’s open-source C++ code, unblocking Shopify’s data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
 }

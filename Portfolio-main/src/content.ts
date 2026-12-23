@@ -3928,6 +3928,48 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["cherry-blossom","shopify-visual-search","ia-financial","law-firm-workflow"],
 		why: [fit.product, fit.shop, fit.law],
 	},
+	'g2i-machine-learning': {
+		company: "g2i",
+		role: "Software Engineer, Machine Learning and Accelerators (AI Task Creation)",
+		roles: ["ai","backend"],
+		pinned: ["scale-ai","agentgym","cherry-blossom","shopify-infra-security"],
+		why: [fit.review, fit.agents, fit.product],
+	},
+	'g2i-control-positioning': {
+		company: "g2i",
+		role: "Software Engineer, Control, Positioning and Embedded Systems (AI Task Creation)",
+		roles: ["ai","backend"],
+		pinned: ["scale-ai","cherry-blossom","shopify-infra-security","agentgym"],
+		why: [fit.review, fit.hardware, fit.redpanda],
+	},
+	'g2i-systems-compilers': {
+		company: "g2i",
+		role: "Software Engineer, Systems, Compilers and Runtimes (AI Task Creation)",
+		roles: ["backend","platform"],
+		pinned: ["scale-ai","shopify-infra-security","used-car-deal-finder","flighto"],
+		why: [fit.redpanda, fit.review, fit.infra],
+	},
+	'g2i-scientific-computing': {
+		company: "g2i",
+		role: "Software Engineer, Scientific Computing and Simulation (AI Task Creation)",
+		roles: ["ai","backend"],
+		pinned: ["scale-ai","cherry-hardware-agent","cherry-blossom","agentgym"],
+		why: [fit.hardware, fit.review, fit.agents],
+	},
+	'g2i-graphics-media': {
+		company: "g2i",
+		role: "Software Engineer, Graphics, Media and Signal Processing (AI Task Creation)",
+		roles: ["ai","backend"],
+		pinned: ["scale-ai","shopify-visual-search","neurovision","cherry-blossom"],
+		why: [fit.shopSpeed, fit.multimodal, fit.review],
+	},
+	'g2i-data-databases': {
+		company: "g2i",
+		role: "Software Engineer, Data, Databases and Storage (AI Task Creation)",
+		roles: ["backend","ai"],
+		pinned: ["scale-ai","ia-financial","law-firm-workflow","shopify-visual-search"],
+		why: [fit.review, fit.payroll, fit.shopSpeed],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 
