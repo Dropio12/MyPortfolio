@@ -9875,4 +9875,109 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'mercor-member-of-3': {
+		short: "Intelligence Index MTS",
+		questions: ["How did he measure AgentGym's results?","What did he review at Scale AI?"],
+		matches: [
+			{
+				asked: "Prior experience working on AI evaluations, benchmarks, or indices",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent across 24,000 traces measured.",
+				item: "agentgym",
+			},
+			{
+				asked: "an understanding of AI evaluation methodologies",
+				did: "At Scale AI he wrote 200+ coding tasks as AI training data, ranked model answers and reviewed AI-written code in 4 languages.",
+				item: "scale-ai",
+			},
+			{
+				asked: "communicate complex technical concepts to a broad audience",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, with help from 10 experienced engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'granted-growth-full': {
+		short: "Growth Engineer, Full-Stack",
+		questions: ["What has he shipped to real consumer users?","Has he built a TypeScript backend and APIs?"],
+		matches: [
+			{
+				asked: "Strong TypeScript and React skills, with a real eye for UX and product detail",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with a TypeScript backend on Convex, 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Turn AI capabilities into clear, intuitive product surfaces",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Comfort in fast-paced, high-autonomy environments, with clear communication and a hunger to grow into more scope",
+				did: "Rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine on Cloudflare Workers, now with 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
+	'stuut-ai': {
+		short: "Applied AI Fullstack",
+		questions: ["How does he build and check AI agents?","Has he worked directly with customers?"],
+		matches: [
+			{
+				asked: "Have built an agent that calls tools and takes real actions, at work or on your own.",
+				did: "He built Cherry Blossom's AI agent, which designs circuit boards from plain English for 2,000+ monthly users, with a verification step that checks every AI edit before a board goes to manufacturing.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Ask \"how would we know if this is wrong?\" before you ship, and answer it with evals and traces.",
+				did: "He built AgentGym, a self-improving agent framework that raised task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Work with customers to learn how AR teams actually work, and turn their edge cases into better agents.",
+				did: "He scoped a building-code agent with an architecture firm, visited their office to see how architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+		],
+	},
+	'databricks-ai-forward': {
+		short: "AI Forward Deployed Engineer",
+		questions: ["What has he built for customers?","How does he measure AI agents?"],
+		matches: [
+			{
+				asked: "design, build, and productionize first-of-its-kind AI applications",
+				did: "Built a voice AI agent for Hotel Jaro's front desk that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "emerging techniques in generative AI, machine learning, information retrieval, and AI evaluation",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "ambiguous, high-stakes customer problems",
+				did: "Scoped a building-code agent with an architecture firm, visited their office to see how architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+		],
+	},
+	'thought-machine': {
+		short: "Forward Deployed Engineer",
+		questions: ["Has he run Kubernetes and Linux in production?","How does he work directly with clients?"],
+		matches: [
+			{
+				asked: "Experience with automation/configuration management, e.g. Terraform, Puppet, Chef, Ansible",
+				did: "At Shopify Infrastructure Security he wrote Terraform to manage infrastructure as code, and shipped through a Buildkite CI/CD pipeline.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Experience with observability tools, e.g. Prometheus, Grafana",
+				did: "Wired 300+ telemetry signals through Prometheus into 9 Grafana dashboards and 50+ alerts across 10 Shop App products, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience with AWS or GCP",
+				did: "At Shopify he diagnosed and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
 }

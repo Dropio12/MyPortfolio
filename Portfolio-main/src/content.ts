@@ -3970,6 +3970,41 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["scale-ai","ia-financial","law-firm-workflow","shopify-visual-search"],
 		why: [fit.review, fit.payroll, fit.shopSpeed],
 	},
+	'mercor-member-of-3': {
+		company: "Mercor",
+		role: "Member of Technical Staff, Mercor Intelligence Index",
+		roles: ["ai"],
+		pinned: ["agentgym","cherry-blossom","scale-ai","shopify-visual-search"],
+		why: [fit.agents, fit.review, fit.shop],
+	},
+	'granted-growth-full': {
+		company: "Granted",
+		role: "Growth Engineer, Full-Stack",
+		roles: ["fullstack","frontend"],
+		pinned: ["cherry-blossom","shopify-visual-search","used-car-deal-finder","hotel-jaro-voice"],
+		why: [fit.product, fit.shop, fit.lean],
+	},
+	'stuut-ai': {
+		company: "Stuut AI",
+		role: "Member of the Technical Staff — Applied AI, Fullstack",
+		roles: ["ai","fullstack"],
+		pinned: ["cherry-blossom","agentgym","architecture-rag-agent","law-firm-workflow"],
+		why: [fit.agents, fit.product, fit.clients],
+	},
+	'databricks-ai-forward': {
+		company: "Databricks",
+		role: "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
+		roles: ["fde","ai"],
+		pinned: ["shopify-visual-search","hotel-jaro-voice","agentgym","cherry-blossom"],
+		why: [fit.shop, fit.agents, fit.clients],
+	},
+	'thought-machine': {
+		company: "Thought Machine",
+		role: "Forward Deployed Engineer - Infrastructure",
+		roles: ["fde","platform"],
+		pinned: ["shopify-infra-security","shopify-visual-search","law-firm-workflow","cherry-blossom"],
+		why: [fit.infra, fit.shopOps, fit.clients],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 
