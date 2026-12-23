@@ -9560,4 +9560,88 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'cylndr-studios': {
+		short: "Jr. Developer Intern",
+		questions: ["What has he built in React and TypeScript?","Can he work in New York this summer?"],
+		matches: [
+			{
+				asked: "Build and troubleshoot front-end components for sites, microsites, and interactive work",
+				did: "Built Cherry Blossom in TypeScript and React: an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Pair with designers and producers to get builds from prototype to production",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Support integrations across content, data, and platform tools",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
+	tapestry: {
+		short: "Backend Software Intern",
+		questions: ["How did he speed up internal requests 10x?","Has he built backend services used by many people?"],
+		matches: [
+			{
+				asked: "Design, develop, and test maintainable, production-quality software supported by automated unit and integration tests, well-defined APIs, and operational monitoring.",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals at Shopify, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Strong foundation in computer science fundamentals, including data structures, algorithms, software design, and debugging.",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Own and deliver a backend engineering project from technical design through deployment, with guidance from experienced mentors.",
+				did: "Built Cherry Blossom on a TypeScript backend on Convex, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	'amazon-early-career': {
+		short: "Software Development Engineer",
+		questions: ["How does he handle on-call and production issues?","What has he built in Python, C# or C++?"],
+		matches: [
+			{
+				asked: "Experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline at iA Financial Group.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Contribute to the design and development of scalable, reliable services",
+				did: "Cut internal request latency 10x at Shopify by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Demonstrate operational excellence through monitoring, troubleshooting, and resolving production issues.",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals at Shopify, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'wispr-flow': {
+		short: "Android Product Engineer",
+		questions: ["What has he shipped on Android?","Has he built a voice product?"],
+		matches: [
+			{
+				asked: "You know Kotlin and Android well, including app lifecycle, concurrency, performance, and debugging across devices.",
+				did: "At Shopify he wrote the Kotlin Android and Swift iOS clients for photo search, which shipped on iOS and Android to 20M+ Shop App users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Independent apps and side projects count.",
+				did: "He rebuilt Translator-AI as an Android app in Kotlin with Jetpack Compose and CameraX, and ML Kit translates the text in a photo on the phone.",
+				item: "translator-ai",
+			},
+			{
+				asked: "You’re comfortable taking an open-ended product problem, breaking it down, and getting a useful first version into people’s hands.",
+				did: "He built Cherry Blossom, an AI agent that designs circuit boards from plain English, which has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
 }

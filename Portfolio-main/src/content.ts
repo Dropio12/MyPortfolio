@@ -3865,6 +3865,34 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["neurovision","agentgym","linea","shopify-visual-search"],
 		why: [fit.multimodal, fit.agents, fit.shopSpeed],
 	},
+	'cylndr-studios': {
+		company: "CYLNDR Studios",
+		role: "CYLNDR Studios Internship - Jr. Developer",
+		roles: ["frontend","fullstack"],
+		pinned: ["cherry-blossom","shopify-visual-search","used-car-deal-finder","law-firm-workflow"],
+		why: [fit.product, fit.lean, fit.shop],
+	},
+	tapestry: {
+		company: "Tapestry",
+		role: "2027 Intern, Software Engineering (Backend)",
+		roles: ["backend","platform"],
+		pinned: ["shopify-infra-security","cherry-blossom","shopify-visual-search","ia-financial"],
+		why: [fit.infra, fit.product, fit.shopSpeed],
+	},
+	'amazon-early-career': {
+		company: "Amazon",
+		role: "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
+		roles: ["backend","platform"],
+		pinned: ["shopify-infra-security","shopify-visual-search","ia-financial","cherry-blossom"],
+		why: [fit.infra, fit.shopOps, fit.payroll],
+	},
+	'wispr-flow': {
+		company: "Wispr Flow",
+		role: "Mobile Product Engineer, Android",
+		roles: ["frontend","ai"],
+		pinned: ["shopify-visual-search","translator-ai","cherry-blossom","hotel-jaro-voice"],
+		why: [fit.shop, fit.product, fit.voice],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 
