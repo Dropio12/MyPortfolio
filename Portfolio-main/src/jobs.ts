@@ -10001,4 +10001,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'tailscale-infrastructure-tooling': {
+		short: "Infrastructure & Tooling Engineer",
+		questions: ["How did he build the Grafana dashboards and alerts?","Where has he used Go and Terraform?"],
+		matches: [
+			{
+				asked: "Improve observability through metrics, alerting, logging and telemetry integration.",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience with distributed systems and operating production workloads in a cloud environment (preferably AWS).",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Experience with the Go programming language (most of the non-front-end portions of the system are developed in Go)",
+				did: "Rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers; it has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
+	'g2i-electronic-design': {
+		short: "EDA Software Engineer",
+		questions: ["What EDA work has he done in Cherry Blossom?","Has he built coding tasks for AI models?"],
+		matches: [
+			{
+				asked: "Hands-on experience in electronic design automation, in industry or research",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Build everything a task needs: a working reference solution, usually several thousand lines of code, plus the tests and grader that check an AI agent's attempt",
+				did: "Built 200+ coding tasks as AI training data: wrote problems and ranked model answers.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Experience building tasks or benchmarks for AI",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
 }
