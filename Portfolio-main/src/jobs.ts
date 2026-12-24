@@ -10064,4 +10064,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'electronic-arts': {
+		short: "EA SPORTS Software Engineer",
+		questions: ["Has he written C++ outside of class?","How does FlightO find the cheapest trip?"],
+		matches: [
+			{
+				asked: "Use C/C++ to ship tested and high-quality technical implementations that meet design requirements.",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Proficiency in C++ programming.",
+				did: "Built FlightO, a C++17 program that finds the cheapest flights for a trip through several cities with an exact search that picks the visit order and the dates.",
+				item: "flighto",
+			},
+			{
+				asked: "Experience solving challenging engineering problems with creative technical solutions",
+				did: "Built photo search over 55M+ images in under 3 seconds with image embeddings, vector search and a self-hosted LLM writing 7 search queries per photo.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'amazon-development-machine': {
+		short: "Software Development Engineer",
+		questions: ["How did he measure the +38% in AgentGym?","What did he fine-tune at Cherry Blossom?"],
+		matches: [
+			{
+				asked: "Experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline at iA Financial Group.",
+				item: "ia-financial",
+			},
+			{
+				asked: "critically validate, verify, and integrate AI-generated code",
+				did: "Built 200+ coding tasks as AI training data at Scale AI and reviewed AI-written code in 4 languages, catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Experience from previous technical internship(s) or demonstrated project experience",
+				did: "AgentGym, his self-improving agent framework, raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
 }
