@@ -10190,4 +10190,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'deloitte-technology-and': {
+		short: "AI & Data Intern",
+		questions: ["How did he build the law-firm document workflow?","What AI agents has he put in front of real users?"],
+		matches: [
+			{
+				asked: "Participer à la mise en œuvre de plateformes de données et à des initiatives de modernisation et de migration",
+				did: "Rebuilt payroll processing as an automated Python/C# pipeline: 87% faster for 17,000+ weekly salaries.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Explorer des possibilités liées à l’IA et à l’IA générative, comme des cas d’usage concrets, des prototypes et des solutions numériques intégrant l’IA",
+				did: "Built an AI agent that designs circuit boards from plain English: 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Connaissances de SQL, Python, des API, des technologies infonuagiques",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
+	'deloitte-tech-transformation': {
+		short: "Data Migration Intern",
+		questions: ["What data pipelines has he built?","Has he worked directly with clients?"],
+		matches: [
+			{
+				asked: "Contribute to data platform implementation, modernization and migration initiatives, including analysis, planning, testing and implementation.",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Familiarity with SQL, Python, APIs, cloud technologies, data platforms or AI tools.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Explore opportunities for AI and generative AI solutions, such as practical use cases, prototypes and AI-enabled digital products.",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
 }
