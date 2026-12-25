@@ -10106,4 +10106,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	ibm: {
+		short: "Application Modernization Intern",
+		questions: ["How did he move Shopify services from HTTP/1 to gRPC?","What did he build at iA Financial in Python and C#?"],
+		matches: [
+			{
+				asked: "Understanding of API specs and knowledge of how to create and integrate with REST services",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC at Shopify.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Competent & Working Knowledge with the following programming languages:",
+				did: "At iA Financial Group he cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Computer Engineering, Computer Science students with strong API and web development skills",
+				did: "He builds whole products in TypeScript and React: Cherry Blossom, an AI agent that designs circuit boards from plain English, has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	'ibm-microsoft-agentic-2': {
+		short: "Agentic AI Engineer",
+		questions: ["How did he build and measure AgentGym?","Has he built agents that call tools through MCP?"],
+		matches: [
+			{
+				asked: "Foundational understanding of large language models: prompting, embeddings, context windows, and function/tool calling",
+				did: "Built photo search over 55M+ images in under 3 seconds with image embeddings, vector search and a self-hosted LLM.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Familiarity with agent interoperability standards such as Model Context Protocol (MCP)",
+				did: "Built an MCP server that searches 500K+ building-code and permit nodes with GraphRAG and vector search.",
+				item: "linea",
+			},
+			{
+				asked: "A demonstrable portfolio: GitHub repositories, hackathon projects, or a personal agent build",
+				did: "Built AgentGym, a self-improving agent framework that raised task success 38% over the base agent, measured on 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
 }
