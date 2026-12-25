@@ -10148,4 +10148,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	autodesk: {
+		short: "Cloud Developer Intern",
+		questions: ["How did he cut request latency 10x at Shopify?","What did he build full stack at Cherry Blossom?"],
+		matches: [
+			{
+				asked: "Collaborate with team of excellent developers to design, plan, develop and test",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Experience with large scale, distributed application design",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Experience contributing as a full-stack developer is a very strong plus",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with a TypeScript backend on Convex: 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	'autodesk-role': {
+		short: "Software Developer Intern",
+		questions: ["How did he ship photo search to 20M+ users?","Has he built backend services in Go or TypeScript?"],
+		matches: [
+			{
+				asked: "Programming experience in one or more languages such as C++, C#, Java, JavaScript/TypeScript, Python, Go, or similar",
+				did: "Rebuilt the Used-Car Deal Finder as a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers; it has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+			{
+				asked: "Exposure to cloud technologies, APIs, microservices, distributed systems, databases, data pipelines, or event-driven architectures",
+				did: "At Shopify he cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Investigate and troubleshoot technical issues using debugging tools, logs, metrics, and other available data",
+				did: "At Shopify he built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }

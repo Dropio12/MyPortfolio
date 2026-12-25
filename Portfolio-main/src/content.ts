@@ -4061,6 +4061,20 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["shopify-visual-search","agentgym","cherry-blossom","linea"],
 		why: [fit.agents, fit.shopSpeed, fit.product],
 	},
+	autodesk: {
+		company: "Autodesk",
+		role: "Cloud Developer Intern - Time Tracking",
+		roles: ["backend","platform"],
+		pinned: ["shopify-infra-security","shopify-visual-search","cherry-blossom","ia-financial"],
+		why: [fit.shop, fit.infra, fit.product],
+	},
+	'autodesk-role': {
+		company: "Autodesk",
+		role: "Software Developer Intern",
+		roles: ["backend","fullstack"],
+		pinned: ["shopify-visual-search","shopify-infra-security","cherry-blossom","used-car-deal-finder"],
+		why: [fit.shop, fit.infra, fit.product],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 
