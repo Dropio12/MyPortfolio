@@ -10232,4 +10232,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'sephora-ai-analyst': {
+		short: "AI Analyst Intern",
+		questions: ["How has he used data to find trends?","What has he built with generative AI?"],
+		matches: [
+			{
+				asked: "Analyze merchandising, sales, inventory, and customer data to identify trends and opportunities.",
+				did: "Built the Used-Car Deal Finder, which prices each listing against similar local cars to find underpriced ones, with 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+			{
+				asked: "Leverage Generative AI to automate research, business analysis, and reporting processes.",
+				did: "Built an AI document workflow used by 10+ immigration law firms, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Build dashboards, reports, and visualizations to monitor category and brand performance.",
+				did: "Built 9 Grafana dashboards and 50+ alerts from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'valley-national-bank': {
+		short: "Data Engineering Intern",
+		questions: ["How did he build the law-firm document workflow?","What did he automate at iA Financial?"],
+		matches: [
+			{
+				asked: "Independently complete tasks that contribute to larger projects relevant to the assigned department.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries, with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Strong analytical and conceptual thinking.",
+				did: "Fixed a firewall misconfiguration affecting 75+ Google Cloud resources, and cut internal request latency 10x by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Document and report on progress and results of projects and tasks.",
+				did: "Turned 300+ telemetry signals into 9 Grafana dashboards and 50+ alerts, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
