@@ -10274,4 +10274,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'clear-conversational-ai': {
+		short: "Conversational AI Intern",
+		questions: ["How does he measure whether an AI agent is doing well?","What did he learn from the hotel voice agent?"],
+		matches: [
+			{
+				asked: "Demonstrated background in analytical problem solving, AI/LLM evaluation, or process engineering",
+				did: "At Scale AI he built 200+ coding tasks as AI training data and reviewed AI-written code in 4 languages.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Design, test, and iterate AI agent training workflows and system tooling",
+				did: "AgentGym, his self-improving agent framework, raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Thriving in a fast-paced environment where software, AI technology, and human operations intersect",
+				did: "Hotel Jaro's front-desk voice AI agent handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+		],
+	},
 }
