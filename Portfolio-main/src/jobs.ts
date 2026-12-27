@@ -10295,4 +10295,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	neuroscale: {
+		short: "Founding Software Engineer",
+		questions: ["What has he built with MCP servers and AI agents?","Has he built search over very large collections?"],
+		matches: [
+			{
+				asked: "Building MCP servers and tools so AI agents, ours and our customers', can search talent, run workflows and act inside Arbi",
+				did: "Built an MCP server that lets AI agents search 500K+ building-code and permit nodes with GraphRAG and vector search.",
+				item: "linea",
+			},
+			{
+				asked: "The whole stack is TypeScript.",
+				did: "Wrote Cherry Blossom's TypeScript backend on Convex; it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "surface the strongest candidates from hundreds of millions of profiles",
+				did: "Built photo search over 55M+ images in under 3 seconds with embeddings, vector search and a self-hosted LLM, reaching 20M+ Shop App users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
