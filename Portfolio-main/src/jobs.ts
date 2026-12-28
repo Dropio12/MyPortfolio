@@ -10379,4 +10379,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	sieve: {
+		short: "Forward Deployed Engineer",
+		questions: ["What has he built directly for clients?","Has he worked with audio or video pipelines?"],
+		matches: [
+			{
+				asked: "Rapidly build and deploy full-stack applications, internal tools, APIs, and data pipelines.",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Work directly with customers and on-site teams to understand their workflows, identify bottlenecks, and define technical solutions.",
+				did: "Scoped a building-code agent with an architecture firm, visited their office to see how architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Experience with audio/video processing",
+				did: "Built a PyTorch pipeline that processes video and audio into 20,000+ neural response signals per second.",
+				item: "neurovision",
+			},
+		],
+	},
 }
