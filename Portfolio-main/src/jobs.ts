@@ -10337,4 +10337,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	arizent: {
+		short: "Front-End Product Engineer",
+		questions: ["How has he built Stripe checkout flows?","Has he turned a design into a responsive build?"],
+		matches: [
+			{
+				asked: "Proficiency in modern HTML, CSS and JavaScript",
+				did: "Builds whole products in TypeScript and React: Cherry Blossom has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "A/B tests instrumented from start to finish",
+				did: "Shipped Shop App's photo search in 6 weeks behind feature flags with an A/B test, rolling it out to millions of users step by step.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "A self-starter's drive to own projects and deliver results with minimal supervision",
+				did: "Built the Used-Car Deal Finder at Hack the North 2026, now rebuilt as a Go crawler and a Rust pricing engine on Cloudflare Workers, with 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
 }
