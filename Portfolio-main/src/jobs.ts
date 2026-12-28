@@ -10316,4 +10316,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	xylem: {
+		short: "AI & Automation Analyst",
+		questions: ["How did he automate payroll at iA Financial?","What workflows has he built for clients?"],
+		matches: [
+			{
+				asked: "Assist with building and testing simple workflows in Power Automate or comparable tools.",
+				did: "Built an AI document workflow for immigration law firms; 10+ firms use it, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Create and update basic Power BI reports, dashboards, and data extracts with guidance.",
+				did: "At Shopify he built 9 Grafana dashboards and 50+ alerts from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Write or adapt basic SQL queries, scripts, and formulas to support reporting and automation.",
+				did: "At iA Financial Group he cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline, working with SQL and MongoDB data.",
+				item: "ia-financial",
+			},
+		],
+	},
 }
