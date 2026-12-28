@@ -10358,4 +10358,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'perplexity-member-of-2': {
+		short: "MTS, AI Policy",
+		questions: ["Are you open to a 2-year minimum commitment before any law school or PhD plans?","Is this role on-site in San Francisco, and how much of it is in Washington D.C.?"],
+		matches: [
+			{
+				asked: "Harness AI agents to research high-stakes policy and regulatory issues pertaining to Perplexity.",
+				did: "He built an agent that checks building designs against the building code, using RAG over tens of thousands of rules and answering in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Work hands-on with our Legal team and outside counsel in support of high-tech litigation matters in U.S. federal court.",
+				did: "He built a document workflow used by 10+ immigration law firms, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "Engineer privacy and compliance systems that efficiently scale with our growing portfolio of frontier AI products",
+				did: "At iA Financial Group he found a critical privacy flaw in a database review and helped fix it, protecting 10,000+ clients' personal data.",
+				item: "ia-financial",
+			},
+		],
+	},
 }
