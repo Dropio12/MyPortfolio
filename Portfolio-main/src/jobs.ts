@@ -10505,4 +10505,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	altis: {
+		short: "Engineering Intern",
+		questions: ["How does he use Claude Code day to day?","What has he shipped to real users?"],
+		matches: [
+			{
+				asked: "You've built and shipped something real: a project, a startup, an internship, or an open-source contribution.",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, with help from 10 experienced engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "You already build with AI coding tools, and you can tell when the agent is wrong.",
+				did: "At Scale AI he built 200+ coding tasks as AI training data and reviewed AI-written code in 4 languages.",
+				item: "scale-ai",
+			},
+			{
+				asked: "You take ownership of outcomes, not just tasks.",
+				did: "Cherry Blossom, his AI agent that designs circuit boards from plain English, has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	'bank-of-montreal': {
+		short: "Data Science Analyst",
+		questions: ["How did he build the law-firm workflow?","Has he built RAG over documents?"],
+		matches: [
+			{
+				asked: "Strong foundation in Python and SQL, with familiarity with Git and collaborative software development practices.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline at iA Financial Group.",
+				item: "ia-financial",
+			},
+			{
+				asked: "programmatic integration of LLMs into applications or workflows",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "configuring agents, connecting knowledge sources and automating workflows",
+				did: "Built an AI agent that uses RAG over tens of thousands of building-code rules and answers an architect's question in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+		],
+	},
 }
