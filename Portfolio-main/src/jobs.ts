@@ -10442,4 +10442,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'perplexity-member-of-3': {
+		short: "Agent Engine MTS",
+		questions: ["How did he fine-tune and measure the Qwen board agent?","Has he built agents that drive a browser?"],
+		matches: [
+			{
+				asked: "Proficiency in Python (bonus points for TypeScript, Go, and/or Rust).",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with a TypeScript backend on Convex: 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Model training and reinforcement learning",
+				did: "Built AgentGym on Hindsight Experience Replay plus DPO, raising task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Designing frontier agent harnesses and systems to perform high-stakes, mission-critical work for our users",
+				did: "Built Cherry Hardware Agent, which edits, simulates and checks a circuit board before it is ordered, using 15,000 past circuits in a vector database.",
+				item: "cherry-hardware-agent",
+			},
+		],
+	},
 }
