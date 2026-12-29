@@ -10463,4 +10463,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	bny: {
+		short: "Full-Stack Engineer",
+		questions: ["What has he shipped to real users at scale?","Has he worked in financial services?"],
+		matches: [
+			{
+				asked: "Participate in the technical design, development, and implementation of application systems.",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Execute the full software development lifecycle and integrate software components into a fully functional system.",
+				did: "Built Cherry Blossom's TypeScript backend on Convex, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Partner cross-functionally with data engineers, business users, project managers, and other engineers to deliver elegant solutions.",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
 }
