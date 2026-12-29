@@ -10400,4 +10400,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	knoetic: {
+		short: "Founding Technical PM",
+		questions: ["How did he decide what to build first at Cherry Blossom?","How does he test an AI agent's answers?"],
+		matches: [
+			{
+				asked: "investigate why an AI agent produced a disappointing answer, read its execution traces",
+				did: "Built AgentGym, which logs every step of every agent run; task success rose 38% over the base agent, measured on 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "independently build working prototypes",
+				did: "Built the Used-Car Deal Finder as a Go crawler and a Rust pricing engine on Cloudflare Workers; it has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+			{
+				asked: "taking something from 1 to 10",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
