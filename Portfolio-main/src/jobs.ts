@@ -10421,4 +10421,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	xpansiv: {
+		short: "DevOps Intern",
+		questions: ["How did he ship changes through CI/CD at Shopify?","What did he build with Terraform and Grafana?"],
+		matches: [
+			{
+				asked: "Use logs, metrics, and dashboards to investigate issues in test environments and document what you find.",
+				did: "Turned 300+ telemetry signals into 9 Grafana dashboards and 50+ alerts, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Assist with reviewing and testing infrastructure-as-code changes in development or staging environments.",
+				did: "Wrote Terraform to manage infrastructure as code and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Write and test small scripts that automate repetitive setup, validation, or deployment tasks.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+		],
+	},
 }
