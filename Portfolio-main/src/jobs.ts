@@ -10484,4 +10484,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	bpcs: {
+		short: "Power Apps Developer",
+		questions: ["Has he automated business processes?","Has he worked with SQL databases?"],
+		matches: [
+			{
+				asked: "Ability to gather technical and business requirements and translate them into functional application solutions.",
+				did: "Built AI tools end to end for 4 business clients, from immigration law firms to an architecture firm and Hotel Jaro.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "implementing business process automation",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline at iA Financial Group.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Strong troubleshooting, analytical, and problem-solving skills.",
+				did: "Fixed a firewall misconfiguration affecting 75+ Google Cloud resources at Shopify.",
+				item: "shopify-infra-security",
+			},
+		],
+	},
 }
