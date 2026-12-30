@@ -10652,4 +10652,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'loop-ai': {
+		short: "AI Software Engineer",
+		questions: ["How did he take photo search to 20M+ users?","How does he measure and improve AI agents?"],
+		matches: [
+			{
+				asked: "Designing agents to solve critical workflows",
+				did: "His self-improving agent framework AgentGym raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Work across system boundaries, from full-stack development to LLM agents to foundation models",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "You can deliver a modern web app in hours, not days",
+				did: "The Used-Car Deal Finder, rebuilt as a Go crawler and a Rust pricing engine (WebAssembly) on Cloudflare Workers, has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
 }
