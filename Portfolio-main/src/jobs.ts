@@ -10694,4 +10694,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	visa: {
+		short: "Software Engineer",
+		questions: ["Has he built backend services in Java?","How did he move Shopify services to gRPC?"],
+		matches: [
+			{
+				asked: "Consistently produce high-quality code, including modular and reusable components.",
+				did: "Built 200+ coding tasks as AI training data at Scale AI and reviewed AI-written code in 4 languages, catching bugs, test gaps and Git issues.",
+				item: "scale-ai",
+			},
+			{
+				asked: "Ability to understand and author APIs.",
+				did: "Cut internal request latency 10x at Shopify by moving services from HTTP/1 to gRPC.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Troubleshooting and resolving bugs as they come up.",
+				did: "Found a critical privacy flaw in a database review at iA Financial Group and helped fix it, protecting 10,000+ clients' data.",
+				item: "ia-financial",
+			},
+		],
+	},
 }
