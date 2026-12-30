@@ -10610,4 +10610,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'robinhood-backend-credit': {
+		short: "Backend Engineer",
+		questions: ["Has he run a service in production with on-call alerts, and what did he do when one fired?","Has he worked on code that moves money, and how did he check the amounts were right?"],
+		matches: [
+			{
+				asked: "Own your services in production, including testing, monitoring, alerting, and incident response",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Working knowledge of distributed systems, and interest in building services that handle money reliably",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Build core banking capabilities, such as money movement and direct deposit, with a high bar for accuracy and reliability",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+		],
+	},
 }
