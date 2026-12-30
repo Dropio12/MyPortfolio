@@ -10631,4 +10631,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'simple-ai': {
+		short: "Forward Deployed Engineer",
+		questions: ["What voice agents has he deployed for customers?","How does he work directly with customers?"],
+		matches: [
+			{
+				asked: "deploying agents",
+				did: "Built a voice AI agent for Hotel Jaro's front desk that has handled 1,000+ guest calls, 80% of them with no staff involved.",
+				item: "hotel-jaro-voice",
+			},
+			{
+				asked: "A customer-first mindset with strong communication skills",
+				did: "Scoped a building-code agent with an architecture firm, visited their office to see how architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Previous experience with prompt engineering or working with AI/LLM-based platforms",
+				did: "Built photo search over 55M+ images in under 3 seconds, with image embeddings, vector search and a self-hosted LLM.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
