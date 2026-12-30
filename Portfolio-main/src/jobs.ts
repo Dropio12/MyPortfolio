@@ -10547,4 +10547,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	loop: {
+		short: "AI Software Engineer Intern",
+		questions: ["Has he built full-stack products with LLM agents?","What did he ship to production at Shopify?"],
+		matches: [
+			{
+				asked: "Work across system boundaries, from frontend UX to LLM agents, database schemas, and event infrastructure",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English, with a TypeScript backend on Convex and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Ship LLM-powered features and agents that automate real freight audit and payment workflows",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "You have a repo, a side hustle, or a project you built just because you are curious",
+				did: "Built the Used-Car Deal Finder at Hack the North 2026, which has 2,000+ users.",
+				item: "used-car-deal-finder",
+			},
+		],
+	},
+	egen: {
+		short: "Product Manager",
+		questions: ["What has he built for real clients?","Has he owned a product roadmap?"],
+		matches: [
+			{
+				asked: "Experience gathering business requirements and translating them into actionable user stories and technical requirements",
+				did: "Scoped a building-code agent with an architecture firm, visited their office to see how architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Experience guiding the development and delivery of user-facing applications into production",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English; it has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "supporting live operational environments",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
