@@ -10715,4 +10715,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	bland: {
+		short: "Internal Platform Engineer",
+		questions: ["Has he built internal tools or business workflow automation?","What backend has he written in TypeScript or Python?"],
+		matches: [
+			{
+				asked: "building APIs, backend services, and applications, and working with databases",
+				did: "Wrote Cherry Blossom's TypeScript backend on Convex, with 10,000+ boards built and 2,000+ monthly users.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "replacing manual workflows with software",
+				did: "Built an AI document workflow that 10+ immigration law firms use, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "automate workflows, and eliminate repetitive manual work",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+		],
+	},
 }
