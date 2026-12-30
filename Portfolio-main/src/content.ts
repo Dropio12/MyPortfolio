@@ -4236,6 +4236,13 @@ export const tailored: Record<string, Tailored> = {
 		pinned: ["cherry-blossom","agentgym","shopify-visual-search","used-car-deal-finder"],
 		why: [fit.shop, fit.agents, fit.product],
 	},
+	'royal-bank-of-canada-data-2': {
+		company: "Royal Bank of Canada",
+		role: "Data Engineer, RBC Amplify 2027",
+		roles: ["backend","platform"],
+		pinned: ["law-firm-workflow","ia-financial","shopify-visual-search","shopify-infra-security"],
+		why: [fit.law, fit.payroll, fit.shopOps],
+	},
 }
 // each view's requirement rows, short role and questions are in jobs.ts; views.ts joins the two
 

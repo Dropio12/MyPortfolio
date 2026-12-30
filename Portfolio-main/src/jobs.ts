@@ -10673,4 +10673,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'royal-bank-of-canada-data-2': {
+		short: "Data Engineer",
+		questions: ["How did he build the ETL pipelines for the law firms?","What did he automate at iA Financial Group?"],
+		matches: [
+			{
+				asked: "Contributing to defined projects or tasks under direct supervision.",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Documenting processes or upgrading existing procedure manuals.",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Developing product or service knowledge and competence in tools and business processes used in the department.",
+				did: "Built an AI document workflow used by 10+ immigration law firms, with 10,000+ documents processed and about 8 hours saved per client.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
 }
