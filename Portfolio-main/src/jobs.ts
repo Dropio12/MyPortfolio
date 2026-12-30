@@ -10589,4 +10589,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	glydways: {
+		short: "Autonomy Software Intern",
+		questions: ["Has he written C++ that shipped to production?","How does he test software that touches physical hardware?"],
+		matches: [
+			{
+				asked: "Experience writing and debugging programs in C++ or Python",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Curiosity about how software behaves in the physical world",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English and has 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "an ability to break a problem into smaller, testable pieces",
+				did: "Built photo search over 55M+ images in under 3 seconds, with image embeddings, vector search and a self-hosted LLM, and shipped it to 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
