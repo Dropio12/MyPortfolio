@@ -10799,4 +10799,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'brooks-running-ai-and': {
+		short: "AI & Data Intern",
+		questions: ["Has he built data pipelines?","What ML models has he evaluated?"],
+		matches: [
+			{
+				asked: "design data pipelines that integrate operational, senior, customer demand, and production capacity data",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline at iA Financial Group.",
+				item: "ia-financial",
+			},
+			{
+				asked: "develop and evaluate analytical or machine-learning models to surface patterns, forecast risk, or optimize decisions",
+				did: "His self-improving agent framework AgentGym raised task success 38% over the base agent, measured across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Create tools to visualize and communicate technical/complicated information to non-technical audiences.",
+				did: "At Shopify he built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
