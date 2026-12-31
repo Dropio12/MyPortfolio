@@ -10736,4 +10736,67 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'sieve-member-of': {
+		short: "Internal Platform Engineer",
+		questions: ["What has he run on Kubernetes and Google Cloud?","How did he make Shopify's services 10x faster?"],
+		matches: [
+			{
+				asked: "Build observability into the systems you ship so engineers can diagnose failures and understand performance and cost.",
+				did: "Built 50+ alerts and 9 Grafana dashboards from 300+ telemetry signals, with runbooks for on-call engineers.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Hands-on work with Kubernetes, Terraform, GitOps, or multiple cloud providers.",
+				did: "Cut internal request latency 10x by moving services from HTTP/1 to gRPC, and fixed a firewall misconfiguration affecting 75+ Google Cloud resources.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Experience building tools that other engineers use regularly.",
+				did: "Built Cherry Blossom, an AI agent that designs circuit boards from plain English: 2,000+ monthly users and 10,000+ boards built.",
+				item: "cherry-blossom",
+			},
+		],
+	},
+	kaizenlabs: {
+		short: "Applied AI Engineer",
+		questions: ["How did he build the law-firm workflow?","Has he built AI tools for non-technical teams?"],
+		matches: [
+			{
+				asked: "document parsing and analysis, agentic workflows",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+			{
+				asked: "tooling that turns hours of manual work into minutes",
+				did: "Cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "You've shipped with them, not just explored them",
+				did: "Took Shop App's photo search from his hackathon win to 20M+ users, matching each photo across 55M+ images in under 3 seconds.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'liquid-ai-member-of': {
+		short: "Distributed ML Systems",
+		questions: ["How did he fine-tune and serve models with vLLM?","What did AgentGym's DPO training change?"],
+		matches: [
+			{
+				asked: "a training method, quantization technique, optimizer change, or RL improvement you developed and tested",
+				did: "Built AgentGym, a self-improving agent framework using Hindsight Experience Replay and DPO, that raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Strong Python and PyTorch, and comfort changing large codebases",
+				did: "Built NeuroVision, a multimodal PyTorch pipeline that handles 20,000+ neural response signals per second.",
+				item: "neurovision",
+			},
+			{
+				asked: "You take a bottleneck from profiling or hypothesis through to a measured result in a real training run",
+				did: "At Shopify he ran a team of AI agents that tested search approaches overnight, hitting the under-3-second target in 1 week instead of the expected 3.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
 }
