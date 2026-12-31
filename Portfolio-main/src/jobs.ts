@@ -10820,4 +10820,46 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	nuro: {
+		short: "Embedded Software Intern",
+		questions: ["Has he written C++ for production systems?","What has he built that touches hardware?"],
+		matches: [
+			{
+				asked: "Strong programming skills in C and/or C++.",
+				did: "Got a security-feature PR merged into Redpanda's open-source C++ code, unblocking Shopify's data-streaming rollout.",
+				item: "shopify-infra-security",
+			},
+			{
+				asked: "Strong analytical and debugging skills, with an interest in solving problems at the intersection of hardware and software.",
+				did: "Cherry Blossom's board agent edits, simulates and checks a circuit board before it is ordered, drawing on 15,000 past circuits.",
+				item: "cherry-blossom",
+			},
+			{
+				asked: "Strong communication skills and an ability to collaborate across engineering disciplines.",
+				did: "Built Shop App's photo search with another intern, PMs, designers and help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+		],
+	},
+	'0g': {
+		short: "Agent Platform PM",
+		questions: ["How did he measure AgentGym's 38% gain?","What did he ship at Cherry Blossom?"],
+		matches: [
+			{
+				asked: "Experience using evaluations, experiments or performance data to make product decisions",
+				did: "AgentGym, his self-improving agent framework, raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+			{
+				asked: "Experience with agent frameworks, memory systems, retrieval, tool execution or sandboxed environments",
+				did: "Built an AI agent that uses RAG over tens of thousands of building-code rules and answers an architect's question in under 1 second.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "A track record of turning ambiguous customer needs into clear product requirements and shipped capabilities",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
 }
