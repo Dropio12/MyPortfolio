@@ -10862,4 +10862,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	eliseai: {
+		short: "Associate Product Manager",
+		questions: ["What has he built and shipped as a product owner?","Has he worked directly with customers?"],
+		matches: [
+			{
+				asked: "Conduct customer discovery and translate insights into product opportunities",
+				did: "Scoped a building-code agent with an architecture firm, visited their office to see how architects work, and iterated with them over a week.",
+				item: "architecture-rag-agent",
+			},
+			{
+				asked: "Own features and initiatives from discovery through launch and iteration",
+				did: "Took Shop App's photo search from his hackathon win to launch in 6 weeks with help from 10 experienced engineers, reaching 20M+ users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Proven ownership of complex, cross-functional initiatives",
+				did: "Built an AI workflow that reads and fills immigration forms; 10+ law firms use it, with 10,000+ documents processed.",
+				item: "law-firm-workflow",
+			},
+		],
+	},
 }
