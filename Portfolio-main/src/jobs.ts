@@ -10883,4 +10883,25 @@ export const jobs: Record<string, Pick<Tailored, 'short' | 'matches' | 'question
 			},
 		],
 	},
+	'eliseai-role': {
+		short: "Full Stack and Mobile",
+		questions: ["What did he build on the Shop App mobile clients?","Has he shipped a product to real users end to end?"],
+		matches: [
+			{
+				asked: "Shipped scalable mobile applications to the app store",
+				did: "Took Shop App's photo search from his hackathon win into the app: snap a photo, see similar products, reaching 20M+ Shop App users.",
+				item: "shopify-visual-search",
+			},
+			{
+				asked: "Has 2+ years of Java, C#, Go or Python experience",
+				did: "At iA Financial Group he cut payroll processing time 87% for 17,000+ weekly salaries with an automated Python/C# pipeline.",
+				item: "ia-financial",
+			},
+			{
+				asked: "Understanding of machine learning and data",
+				did: "AgentGym, his self-improving agent framework, raised task success 38% over the base agent across 24,000 traces.",
+				item: "agentgym",
+			},
+		],
+	},
 }
